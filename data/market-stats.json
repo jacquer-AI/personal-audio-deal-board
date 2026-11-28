@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-11-28T10:47:08.112Z",
+  "refreshedAt": "2026-11-28T19:57:02.852Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -15,7 +15,7 @@
       "n": 4,
       "confidence": "PROVISIONAL",
       "median": 864.1700000000001,
-      "min": 690,
+      "min": 620,
       "max": 2675.91
     },
     {
@@ -30,7 +30,7 @@
       "key": "Beyerdynamic DT 880|USED",
       "n": 15,
       "confidence": "ROBUST",
-      "median": 499,
+      "median": 500,
       "min": 280,
       "max": 804.11
     },
@@ -140,17 +140,17 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 6,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 1550,
+      "median": 1500,
       "min": 1206.17,
       "max": 1950
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 695,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 621.54,
       "min": 536.08,
       "max": 893.46
     },
@@ -169,14 +169,6 @@
       "median": 1742.25,
       "min": 1742.25,
       "max": 2010.29
-    },
-    {
-      "key": "Beyerdynamic DT 1990 PRO|B-STOCK",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1317.85,
-      "max": 1563.55
     },
     {
       "key": "Sennheiser HD 800|NEW",
@@ -225,6 +217,14 @@
       "median": null,
       "min": 3573.84,
       "max": 3573.84
+    },
+    {
+      "key": "Beyerdynamic DT 1990 PRO|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 1563.55,
+      "max": 1563.55
     },
     {
       "key": "Etymotic ER2SE|USED",
@@ -300,9 +300,9 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 549.5,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 550,
       "min": 250,
       "max": 550
     },
@@ -355,14 +355,6 @@
       "max": 900
     },
     {
-      "key": "HIFIMAN Edition XS|NEW",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 425,
-      "min": 100,
-      "max": 795
-    },
-    {
       "key": "Dan Clark Audio Noire X|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -377,6 +369,14 @@
       "median": null,
       "min": 150,
       "max": 150
+    },
+    {
+      "key": "HIFIMAN Edition XS|NEW",
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 100,
+      "min": 100,
+      "max": 795
     },
     {
       "key": "Focal Clear MG|NEW",
