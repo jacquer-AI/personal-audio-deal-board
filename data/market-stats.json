@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-11-29T10:53:44.038Z",
+  "refreshedAt": "2026-11-29T12:43:16.007Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,15 +12,15 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 864.1700000000001,
-      "min": 620,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 750,
+      "min": 599,
       "max": 2675.91
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 15,
+      "n": 17,
       "confidence": "ROBUST",
       "median": 491.4,
       "min": 280,
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 18,
+      "n": 23,
       "confidence": "ROBUST",
-      "median": 446.73,
+      "median": 440,
       "min": 210,
       "max": 625.42
     },
@@ -196,11 +196,11 @@
     },
     {
       "key": "Sennheiser HD 800|USED",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 2859.07,
-      "max": 2859.07
+      "max": 3499
     },
     {
       "key": "Sennheiser HD 800|B-STOCK",
@@ -433,6 +433,14 @@
       "median": null,
       "min": 6490,
       "max": 6490
+    },
+    {
+      "key": "Unique Melody MEST MkII|USED",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 1550,
+      "max": 1550
     }
   ]
 }
