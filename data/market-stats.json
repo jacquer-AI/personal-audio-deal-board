@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-11-29T12:43:16.007Z",
+  "refreshedAt": "2026-11-29T20:26:32.029Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,7 +20,7 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 17,
+      "n": 16,
       "confidence": "ROBUST",
       "median": 491.4,
       "min": 280,
@@ -28,7 +28,7 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 16,
+      "n": 15,
       "confidence": "ROBUST",
       "median": 500,
       "min": 280,
@@ -47,7 +47,7 @@
       "n": 3,
       "confidence": "PROVISIONAL",
       "median": 1018.54,
-      "min": 900,
+      "min": 850,
       "max": 1250.84
     },
     {
@@ -140,11 +140,11 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 1500,
+      "median": 1499.5,
       "min": 1072.15,
-      "max": 1950
+      "max": 1600
     },
     {
       "key": "HIFIMAN Edition XS|USED",
@@ -172,10 +172,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 402.06,
+      "min": 4377.95,
       "max": 4377.95
     },
     {
@@ -201,14 +201,6 @@
       "median": null,
       "min": 2859.07,
       "max": 3499
-    },
-    {
-      "key": "Sennheiser HD 800|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 536.08,
-      "max": 536.08
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -347,14 +339,6 @@
       "max": 600
     },
     {
-      "key": "Marshall Middleton II|NEW",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 888.99,
-      "max": 900
-    },
-    {
       "key": "Dan Clark Audio Noire X|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -392,15 +376,15 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 424.39,
-      "max": 446.73
+      "max": 424.39
     },
     {
-      "key": "Sennheiser IE 900|USED",
+      "key": "Marshall Middleton II|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1742.25,
-      "max": 1742.25
+      "min": 888.99,
+      "max": 888.99
     },
     {
       "key": "Sennheiser IE 600|NEW",
