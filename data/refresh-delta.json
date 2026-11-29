@@ -1,85 +1,50 @@
 {
-  "new": 1,
-  "priceChanged": 2,
+  "new": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 4,
+  "stale": 0,
   "changes": [
     {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2436480559-beyerdynamic-dt-1990-pro-studio-koptelefoon-v1"
-    },
-    {
       "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 450,
-      "to": 500,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt880-pro-torba-CID99-ID1cRARs.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 880",
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-250-ohm-latina-662266220.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-hifiman-edition-xs-nowe-fabrycznie-zapakowane-planarne-CID99-ID1dlfAw.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/audiofilskie-sluchawki-planarne-hifiman-edition-xs-stan-igla-pasek-pod-palak-CID99-ID1dp6Nh.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Technics EAH-AZ100",
-      "from": 690,
-      "to": 620,
-      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-bezprzewodowe-sluchawki-tws-hi-res-dolby-atmos-CID99-ID1cf5HZ.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "NEW",
-      "model": "Technics EAH-AZ100",
-      "price": 550,
-      "url": "https://www.olx.pl/d/oferta/technics-az100-czarne-sluchawki-douszne-CID99-ID1d1bAd.html?search_reason=search%7Corganic"
+      "model": "Beyerdynamic DT 900 PRO X",
+      "from": 668.39,
+      "to": 580.75,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-900-pro-x-bari-668956957.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-11-28T19:57:02.852Z",
+  "refreshedAt": "2026-11-29T07:16:36.207Z",
   "mode": "quick",
-  "runId": "46183731122",
+  "runId": "46237187112",
   "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 17,
+  "observationChanges": 2,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 279,
     "directVerified": 148,
-    "accessRestricted": 5,
+    "accessRestricted": 6,
     "ambiguous": 13,
     "dead": 111,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 1,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "ebay-pl": 1,
-      "allegro-pl": 2
+      "allegro-pl": 3,
+      "ebay-pl": 1
     },
     "researchSelection": {
-      "eligible": 14,
-      "selected": 14,
+      "eligible": 13,
+      "selected": 13,
       "skippedOnBoard": 114,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 14,
+    "researchRechecked": 13,
     "researchReverified": 13,
-    "researchDowngraded": 1,
     "researchPromotionBlocked": {
       "NO_FRESH_FIXED_SELLER_EVIDENCE": 7,
-      "RED_TEAM_BLOCKED": 6,
-      "NOT_VERIFIED_IN_THIS_RUN": 1
+      "RED_TEAM_BLOCKED": 6
     },
     "researchPromoted": 0
   }
