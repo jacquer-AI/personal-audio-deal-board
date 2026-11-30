@@ -1,83 +1,63 @@
 {
-  "new": 0,
-  "priceChanged": 2,
+  "new": 2,
+  "priceChanged": 0,
   "sold": 0,
-  "stale": 5,
+  "stale": 2,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "Bowers & Wilkins Pi8",
-      "from": 900,
-      "to": 850,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-bluetooth-bowers-wilkins-b-w-pi8-CID99-ID1d3SID.html?search_reason=search%7Cpromoted"
+      "type": "NEW",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "price": 1950,
+      "url": "https://www.olx.pl/d/oferta/mod-zbalansowane-beyerdynamic-dt-1990-pro-250-ohm-4-pady-stan-idealny-CID99-ID1b1aD8.html?search_reason=search%7Corganic"
     },
     {
-      "type": "PRICE",
+      "type": "NEW",
+      "model": "Beyerdynamic DT 880",
+      "price": 500,
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt880-pro-torba-CID99-ID1cRARs.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Bose SoundLink Max",
+      "url": "https://www.olx.pl/d/oferta/bose-soundlink-max-CID99-ID1duwWV.html?search_reason=search%7Cpromoted"
+    },
+    {
+      "type": "STALE",
       "model": "JBL Charge 6",
-      "from": 448.02,
-      "to": 424.39,
       "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2469672261-jbl-charge-6-zo-goed-als-nieuw-krachtig-geluid"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-altoparlante-bluetooth-portatile-milano-665155663.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "Marshall Middleton II",
-      "url": "https://www.olx.pl/d/oferta/nowy-glosnik-bluetooth-marshall-middleton-ii-czarny-CID99-ID1cni0F.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2455212249-kabel-voor-sennheiser-hd-800-hd-820-koptelefoon"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2435638347-sennheiser-hd-800-series-kabel-566275-3m"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser IE 900",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2471370219-sennheiser-ie-900-high-end-in-ear-hoofdtelefoon-occasion"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-11-29T20:26:32.029Z",
+  "refreshedAt": "2026-11-30T08:06:48.966Z",
   "mode": "quick",
-  "runId": "46306466790",
-  "candidates": 500,
+  "runId": "46378802193",
+  "candidates": 497,
   "verifiedAdditions": 0,
-  "observationChanges": 27,
+  "observationChanges": 10,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 311,
-    "directVerified": 171,
-    "accessRestricted": 10,
-    "ambiguous": 15,
-    "dead": 113,
+    "directVerified": 174,
+    "accessRestricted": 6,
+    "ambiguous": 13,
+    "dead": 117,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 1,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
-      "ebay-pl": 1,
-      "marktplaats-nl": 5
+      "allegro-pl": 3,
+      "ebay-pl": 1
     },
     "researchSelection": {
-      "eligible": 13,
-      "selected": 13,
+      "eligible": 9,
+      "selected": 9,
       "skippedOnBoard": 146,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 13,
-    "researchDowngraded": 4,
+    "researchRechecked": 9,
     "researchReverified": 9,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 4,
       "RED_TEAM_BLOCKED": 9
     },
     "researchPromoted": 0
