@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-11-30T12:08:59.843Z",
+  "refreshedAt": "2026-12-01T01:53:30.878Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 8575.03,
-      "max": 8575.03
+      "min": 9527.83,
+      "max": 9527.83
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 750,
-      "min": 599,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 864.815,
+      "min": 620,
       "max": 2679.45
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 17,
+      "n": 16,
       "confidence": "ROBUST",
-      "median": 492.05,
+      "median": 471.025,
       "min": 280,
       "max": 894.64
     },
@@ -30,7 +30,7 @@
       "key": "Beyerdynamic DT 880|USED",
       "n": 16,
       "confidence": "ROBUST",
-      "median": 500,
+      "median": 499.5,
       "min": 280,
       "max": 805.18
     },
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 22,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 430,
+      "median": 433.65999999999997,
       "min": 210,
       "max": 626.25
     },
@@ -148,9 +148,9 @@
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 6,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 621.89,
+      "median": 707,
       "min": 29,
       "max": 894.64
     },
@@ -200,14 +200,14 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 2862.85,
-      "max": 3499
+      "max": 3450
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 3243.07,
+      "min": 2907.58,
       "max": 3578.56
     },
     {
@@ -236,9 +236,9 @@
     },
     {
       "key": "Bose SoundLink Max|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 999,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 979.63,
       "max": 1250
     },
@@ -369,14 +369,6 @@
       "median": null,
       "min": 6999,
       "max": 6999
-    },
-    {
-      "key": "JBL Charge 6|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 424.95,
-      "max": 424.95
     },
     {
       "key": "Marshall Middleton II|NEW",
