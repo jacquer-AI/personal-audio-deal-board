@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-01T19:49:40.798Z",
+  "refreshedAt": "2026-12-02T02:09:18.893Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 7568.74,
-      "max": 9483.1
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 4,
@@ -172,10 +164,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 400.7,
+      "min": 4363.16,
       "max": 4363.16
     },
     {
@@ -201,14 +193,6 @@
       "median": null,
       "min": 2849.41,
       "max": 3699
-    },
-    {
-      "key": "Sennheiser HD 800|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 534.26,
-      "max": 534.26
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -409,6 +393,14 @@
       "median": null,
       "min": 6490,
       "max": 6490
+    },
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 7568.74,
+      "max": 7568.74
     },
     {
       "key": "7Hz Timeless|USED",
