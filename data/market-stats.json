@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-03T00:58:46.976Z",
+  "refreshedAt": "2026-12-03T07:03:24.171Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -172,10 +172,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 398.88,
+      "min": 4343.36,
       "max": 4343.36
     },
     {
@@ -201,14 +201,6 @@
       "median": null,
       "min": 2836.48,
       "max": 3599
-    },
-    {
-      "key": "Sennheiser HD 800|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 531.84,
-      "max": 531.84
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
