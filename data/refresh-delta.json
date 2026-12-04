@@ -1,54 +1,79 @@
 {
-  "new": 0,
-  "priceChanged": 0,
-  "sold": 0,
-  "stale": 2,
+  "new": 1,
+  "priceChanged": 3,
+  "sold": 1,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-stan-idealny-CID99-ID1dytQo.html?search_reason=search%7Corganic"
+      "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9460.95,
+      "to": 9476.28,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "STALE",
-      "model": "Neumann NDH 30",
-      "url": "https://www.olx.pl/d/oferta/neumann-ndh-30-black-edition-otwarte-sluchawki-studyjne-CID99-ID1c1Amc.html?search_reason=search%7Corganic"
+      "model": "Beyerdynamic DT 900 PRO X",
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-super-stan-CID99-ID1dwZei.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "SOLD",
+      "model": "Dan Clark Audio E3",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2437308762-dan-clark-audio-e3-6-35mm-2m-vivo-kabel"
+    },
+    {
+      "type": "PRICE",
+      "model": "JBL Charge 6",
+      "from": 370,
+      "to": 364,
+      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-jbl-charge-6-CID99-ID1d808K.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "JBL Charge 6",
+      "price": 399,
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-fioletowy-jak-nowy-CID99-ID1dvqAo.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Sennheiser HD 800",
+      "from": 3599,
+      "to": 3499,
+      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-kabel-xlr-dekoni-2-pady-CID99-ID1cWWmA.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-04T07:51:41.338Z",
+  "refreshedAt": "2026-12-04T20:44:50.307Z",
   "mode": "quick",
-  "runId": "47292511861",
-  "candidates": 499,
+  "runId": "47421556005",
+  "candidates": 451,
   "verifiedAdditions": 0,
-  "observationChanges": 42,
+  "observationChanges": 102,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 340,
-    "directVerified": 180,
-    "accessRestricted": 13,
-    "ambiguous": 15,
-    "dead": 130,
-    "soldOrOut": 1,
+    "directVerified": 182,
+    "accessRestricted": 11,
+    "ambiguous": 14,
+    "dead": 131,
+    "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 1,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 7
+      "marktplaats-nl": 5
     },
     "researchSelection": {
-      "eligible": 25,
-      "selected": 25,
+      "eligible": 7,
+      "selected": 7,
       "skippedOnBoard": 175,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 25,
-    "researchDowngraded": 18,
+    "researchRechecked": 7,
     "researchReverified": 7,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 18,
       "RED_TEAM_BLOCKED": 7
     },
     "researchPromoted": 0
