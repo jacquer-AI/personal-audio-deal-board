@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-04T03:30:59.313Z",
+  "refreshedAt": "2026-12-04T07:51:41.338Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 28,
+      "n": 26,
       "confidence": "ROBUST",
-      "median": 430,
+      "median": 435,
       "min": 210,
       "max": 621.85
     },
@@ -140,9 +140,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 10,
       "confidence": "ROBUST",
-      "median": 1499,
+      "median": 1499.5,
       "min": 1066.03,
       "max": 1950
     },
@@ -313,14 +313,6 @@
       "median": 1050,
       "min": 950,
       "max": 1300
-    },
-    {
-      "key": "Neumann NDH 30|USED",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1449,
-      "max": 1449
     },
     {
       "key": "HIFIMAN Svanar Wireless|USED",
