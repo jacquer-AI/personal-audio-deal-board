@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-05T11:05:31.635Z",
+  "refreshedAt": "2026-12-05T20:23:40.988Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,7 +20,7 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 20,
+      "n": 19,
       "confidence": "ROBUST",
       "median": 444.9,
       "min": 280,
@@ -28,19 +28,19 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 14,
+      "n": 15,
       "confidence": "ROBUST",
-      "median": 516.94,
-      "min": 350,
+      "median": 500,
+      "min": 280,
       "max": 800.82
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 7,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 1334.7,
+      "median": 1109.5,
       "min": 867.56,
-      "max": 1574.1
+      "max": 1557.15
     },
     {
       "key": "Bowers & Wilkins Pi8|USED",
@@ -52,7 +52,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 26,
+      "n": 25,
       "confidence": "ROBUST",
       "median": 430,
       "min": 210,
@@ -140,9 +140,9 @@
     },
     {
       "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 7,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 667.35,
+      "median": 689.595,
       "min": 440.45,
       "max": 934.29
     },
@@ -150,8 +150,8 @@
       "key": "Neumann NDH 30|NEW",
       "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 1735.11,
-      "min": 1735.11,
+      "median": 1646.13,
+      "min": 1646.13,
       "max": 2002.05
     },
     {
@@ -284,11 +284,11 @@
     },
     {
       "key": "Moondrop Blessing 3|NEW",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 1200,
-      "max": 1200
+      "max": 1245.72
     },
     {
       "key": "HIFIMAN Ananda Nano|USED",
