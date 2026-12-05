@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-05T07:36:37.254Z",
+  "refreshedAt": "2026-12-05T11:05:31.635Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,7 +20,7 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 19,
+      "n": 20,
       "confidence": "ROBUST",
       "median": 444.9,
       "min": 280,
@@ -28,17 +28,17 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 15,
+      "n": 14,
       "confidence": "ROBUST",
-      "median": 500,
-      "min": 280,
+      "median": 516.94,
+      "min": 350,
       "max": 800.82
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 8,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 1216.85,
+      "median": 1334.7,
       "min": 867.56,
       "max": 1574.1
     },
@@ -140,9 +140,9 @@
     },
     {
       "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 6,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 689.595,
+      "median": 667.35,
       "min": 440.45,
       "max": 934.29
     },
@@ -244,9 +244,9 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 3,
+      "n": 4,
       "confidence": "PROVISIONAL",
-      "median": 3300,
+      "median": 3900,
       "min": 250,
       "max": 5000
     },
@@ -284,11 +284,11 @@
     },
     {
       "key": "Moondrop Blessing 3|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 1200,
-      "max": 1245.72
+      "max": 1200
     },
     {
       "key": "HIFIMAN Ananda Nano|USED",
@@ -323,6 +323,14 @@
       "max": 6700
     },
     {
+      "key": "Dan Clark Audio Noire X|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 39,
+      "max": 39
+    },
+    {
       "key": "7Hz Timeless|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -331,20 +339,20 @@
       "max": 150
     },
     {
+      "key": "HIFIMAN Edition XS|NEW",
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 100,
+      "min": 100,
+      "max": 785
+    },
+    {
       "key": "Focal Clear MG|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 6999,
       "max": 6999
-    },
-    {
-      "key": "HIFIMAN Edition XS|NEW",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 100,
-      "max": 100
     },
     {
       "key": "Marshall Middleton II|NEW",
@@ -409,6 +417,14 @@
       "median": null,
       "min": 39,
       "max": 39
+    },
+    {
+      "key": "Sony MDR-M1|USED",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 707.39,
+      "max": 707.39
     }
   ]
 }
