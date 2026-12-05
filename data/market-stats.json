@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-04T20:44:50.307Z",
+  "refreshedAt": "2026-12-05T07:36:37.254Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -52,7 +52,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 27,
+      "n": 26,
       "confidence": "ROBUST",
       "median": 430,
       "min": 210,
@@ -65,14 +65,6 @@
       "median": null,
       "min": 1112.25,
       "max": 1112.25
-    },
-    {
-      "key": "Sony MDR-M1|USED",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 667.35,
-      "max": 667.35
     },
     {
       "key": "Focal Clear OG|USED",
@@ -331,14 +323,6 @@
       "max": 6700
     },
     {
-      "key": "Dan Clark Audio Noire X|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 39,
-      "max": 39
-    },
-    {
       "key": "7Hz Timeless|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -347,20 +331,20 @@
       "max": 150
     },
     {
-      "key": "HIFIMAN Edition XS|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 100,
-      "min": 100,
-      "max": 785
-    },
-    {
       "key": "Focal Clear MG|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 6999,
       "max": 6999
+    },
+    {
+      "key": "HIFIMAN Edition XS|NEW",
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 100,
+      "max": 100
     },
     {
       "key": "Marshall Middleton II|NEW",

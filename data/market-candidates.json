@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "refreshedAt": "2026-12-04T20:44:50.307Z",
+  "refreshedAt": "2026-12-05T07:36:37.254Z",
   "mode": "quick",
   "candidates": [
     {
@@ -269,7 +269,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -292,7 +292,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -353,7 +353,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
@@ -376,7 +376,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T10:53:44.038Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -480,7 +480,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -504,7 +504,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T12:43:16.007Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -817,7 +817,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
@@ -840,7 +840,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T12:43:16.007Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1235,7 +1235,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1259,7 +1259,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1741,7 +1741,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1765,7 +1765,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2576,7 +2576,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-04T20:44:50.307Z",
+      "verifiedAt": "2026-12-05T07:36:37.254Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2600,7 +2600,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-04T20:44:50.307Z",
+      "lastSeenAt": "2026-12-05T07:36:37.254Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -17637,47 +17637,6 @@
       ],
       "firstSeenAt": "2026-11-21T10:06:50.712Z",
       "lastSeenAt": "2026-11-21T10:06:50.712Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2455569415-jbl-charge-6-zo-goed-als-nieuw-met-originele-verpakking",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-10-24T07:33:28.300Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_404",
-      "http": 404,
-      "condition": "B-STOCK",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
-      "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-11-20",
-      "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
-      ],
-      "firstSeenAt": "2026-10-20T07:53:08.003Z",
-      "lastSeenAt": "2026-11-21T06:59:14.872Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     }

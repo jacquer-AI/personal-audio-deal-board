@@ -1,64 +1,42 @@
 {
-  "new": 1,
-  "priceChanged": 3,
-  "sold": 1,
-  "stale": 1,
+  "new": 0,
+  "priceChanged": 0,
+  "sold": 0,
+  "stale": 3,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9460.95,
-      "to": 9476.28,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+      "type": "STALE",
+      "model": "Dan Clark Audio Noire X",
+      "url": "https://www.olx.pl/d/oferta/la-noire-xbox360-jak-nowa-CID99-IDNz1BS.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "Beyerdynamic DT 900 PRO X",
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-super-stan-CID99-ID1dwZei.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "SOLD",
-      "model": "Dan Clark Audio E3",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2437308762-dan-clark-audio-e3-6-35mm-2m-vivo-kabel"
-    },
-    {
-      "type": "PRICE",
       "model": "JBL Charge 6",
-      "from": 370,
-      "to": 364,
-      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-jbl-charge-6-CID99-ID1d808K.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-bialy-stan-jak-nowy-nietrafiony-prezent-200-jbl-portable-one-CID99-ID1cC5Ce.html?search_reason=search%7Cpromoted"
     },
     {
-      "type": "NEW",
-      "model": "JBL Charge 6",
-      "price": 399,
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-fioletowy-jak-nowy-CID99-ID1dvqAo.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sennheiser HD 800",
-      "from": 3599,
-      "to": 3499,
-      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-kabel-xlr-dekoni-2-pady-CID99-ID1cWWmA.html?search_reason=search%7Corganic"
+      "type": "STALE",
+      "model": "Sony MDR-M1",
+      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-trento-656522340.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-04T20:44:50.307Z",
+  "refreshedAt": "2026-12-05T07:36:37.254Z",
   "mode": "quick",
-  "runId": "47421556005",
-  "candidates": 451,
+  "runId": "47494846705",
+  "candidates": 450,
   "verifiedAdditions": 0,
-  "observationChanges": 102,
+  "observationChanges": 4,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 340,
-    "directVerified": 182,
+    "directVerified": 178,
     "accessRestricted": 11,
-    "ambiguous": 14,
-    "dead": 131,
+    "ambiguous": 16,
+    "dead": 132,
     "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
@@ -68,7 +46,7 @@
     "researchSelection": {
       "eligible": 7,
       "selected": 7,
-      "skippedOnBoard": 175,
+      "skippedOnBoard": 160,
       "skippedDuplicates": 0
     },
     "researchRechecked": 7,
