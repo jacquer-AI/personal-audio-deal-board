@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-06T12:41:44.135Z",
+  "refreshedAt": "2026-12-06T20:25:16.459Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 19,
+      "n": 18,
       "confidence": "ROBUST",
-      "median": 444.9,
+      "median": 447.45,
       "min": 280,
       "max": 889.8
     },
@@ -36,9 +36,9 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 7,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 1120,
+      "median": 1109.5,
       "min": 867.56,
       "max": 1557.15
     },
@@ -139,6 +139,14 @@
       "max": 1001.03
     },
     {
+      "key": "Beyerdynamic DT 900 PRO X|USED",
+      "n": 7,
+      "confidence": "ROBUST",
+      "median": 578.37,
+      "min": 440.45,
+      "max": 934.29
+    },
+    {
       "key": "Neumann NDH 30|NEW",
       "n": 3,
       "confidence": "PROVISIONAL",
@@ -148,10 +156,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 400.41,
+      "min": 4360.02,
       "max": 4360.02
     },
     {
@@ -175,24 +183,8 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 349,
+      "min": 429,
       "max": 2847.36
-    },
-    {
-      "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 6,
-      "confidence": "ROBUST",
-      "median": 578.37,
-      "min": 440.45,
-      "max": 845.31
-    },
-    {
-      "key": "Sennheiser HD 800|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 533.88,
-      "max": 533.88
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -244,10 +236,10 @@
     },
     {
       "key": "HIFIMAN Arya Stealth|B-STOCK",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1779.6,
+      "min": 2002.05,
       "max": 2002.05
     },
     {
@@ -431,8 +423,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 707.39,
-      "max": 707.39
+      "min": 662.9,
+      "max": 662.9
     }
   ]
 }
