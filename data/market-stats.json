@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-06T10:46:24.495Z",
+  "refreshedAt": "2026-12-06T12:41:44.135Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -36,9 +36,9 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 8,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 1109.5,
+      "median": 1120,
       "min": 867.56,
       "max": 1557.15
     },
@@ -139,14 +139,6 @@
       "max": 1001.03
     },
     {
-      "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 7,
-      "confidence": "ROBUST",
-      "median": 578.37,
-      "min": 440.45,
-      "max": 934.29
-    },
-    {
       "key": "Neumann NDH 30|NEW",
       "n": 3,
       "confidence": "PROVISIONAL",
@@ -156,10 +148,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 4360.02,
+      "min": 400.41,
       "max": 4360.02
     },
     {
@@ -185,6 +177,22 @@
       "median": null,
       "min": 349,
       "max": 2847.36
+    },
+    {
+      "key": "Beyerdynamic DT 900 PRO X|USED",
+      "n": 6,
+      "confidence": "ROBUST",
+      "median": 578.37,
+      "min": 440.45,
+      "max": 845.31
+    },
+    {
+      "key": "Sennheiser HD 800|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 533.88,
+      "max": 533.88
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -236,17 +244,17 @@
     },
     {
       "key": "HIFIMAN Arya Stealth|B-STOCK",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 2002.05,
+      "min": 1779.6,
       "max": 2002.05
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 3300,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 3900,
       "min": 250,
       "max": 5000
     },
@@ -284,11 +292,11 @@
     },
     {
       "key": "Moondrop Blessing 3|NEW",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 1200,
-      "max": 1200
+      "max": 1245.72
     },
     {
       "key": "HIFIMAN Ananda Nano|USED",
@@ -388,10 +396,10 @@
     },
     {
       "key": "Sennheiser HD 800 S|NEW",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 6490,
+      "min": 550,
       "max": 6490
     },
     {
