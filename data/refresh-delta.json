@@ -1,45 +1,59 @@
 {
-  "new": 0,
+  "new": 4,
   "priceChanged": 0,
   "sold": 0,
-  "stale": 3,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "Dan Clark Audio E3",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2437308762-dan-clark-audio-e3-6-35mm-2m-vivo-kabel"
+      "type": "NEW",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "price": 1950,
+      "url": "https://www.olx.pl/d/oferta/mod-zbalansowane-beyerdynamic-dt-1990-pro-250-ohm-4-pady-stan-idealny-CID99-ID1b1aD8.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "Beyerdynamic DT 900 PRO X",
+      "price": 533.88,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-900-pro-x-napoli-670886967.htm"
+    },
+    {
+      "type": "NEW",
+      "model": "Focal Clear MG",
+      "price": 3203.28,
+      "url": "https://www.subito.it/audio-video/focal-clear-mg-bolzano-670849006.htm"
+    },
+    {
+      "type": "NEW",
+      "model": "Sennheiser HD 800 S",
+      "price": 1690.62,
+      "url": "https://www.subito.it/audio-video/sennheiser-hd-800-s-potenza-670771873.htm"
     },
     {
       "type": "STALE",
-      "model": "Moondrop Blessing 3",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2472604867-moondrop-blessing-3-in-ear-monitor-nieuw-in-doos"
-    },
-    {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-CID99-ID1dsPvD.html?search_reason=search%7Corganic"
+      "model": "Sennheiser HD 800",
+      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-kabel-xlr-dekoni-2-pady-CID99-ID1cWWmA.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-06T07:23:50.383Z",
-  "mode": "quick",
-  "runId": "47622596525",
+  "refreshedAt": "2026-12-06T10:46:24.495Z",
+  "mode": "full",
+  "runId": "47640154971",
   "candidates": 500,
-  "verifiedAdditions": 0,
-  "observationChanges": 6,
-  "freshnessRenewal": true,
+  "verifiedAdditions": 3,
+  "observationChanges": 31,
+  "freshnessRenewal": false,
   "receipt": {
     "directUrlsAttempted": 343,
     "directVerified": 178,
-    "accessRestricted": 13,
+    "accessRestricted": 12,
     "ambiguous": 16,
     "dead": 135,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
+      "allegro-pl": 2,
       "ebay-pl": 1,
       "marktplaats-nl": 7
     },
@@ -54,6 +68,118 @@
     "researchPromotionBlocked": {
       "RED_TEAM_BLOCKED": 7
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 188,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "mediaexpert-outlet"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 4,
+      "sources": {
+        "allegro-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 6,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        },
+        "mediaexpert-outlet": {
+          "requested": 60,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 60,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 23,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 23,
+          "verifiedUrls": 15,
+          "unverifiedUrls": 7,
+          "sellerPriceOnly": 1
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 7,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 7,
+          "unverifiedUrls": 4,
+          "verifiedUrls": 3
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 261,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 255,
+      "selectedUrls": 42,
+      "selectedBySource": {
+        "marktplaats-nl": 23,
+        "subito-it": 7,
+        "vinted-pl": 6,
+        "hifishark": 6
+      },
+      "modelsSelected": 22
+    }
   }
 }

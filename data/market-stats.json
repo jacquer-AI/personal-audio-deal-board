@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-06T07:23:50.383Z",
+  "refreshedAt": "2026-12-06T10:46:24.495Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -108,10 +108,10 @@
     },
     {
       "key": "Focal Clear MG|USED",
-      "n": 3,
+      "n": 4,
       "confidence": "PROVISIONAL",
       "median": 3514.71,
-      "min": 3514.71,
+      "min": 3203.28,
       "max": 3900
     },
     {
@@ -124,11 +124,11 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 10,
       "confidence": "ROBUST",
-      "median": 1499,
+      "median": 1499.5,
       "min": 1067.76,
-      "max": 1600
+      "max": 1950
     },
     {
       "key": "HIFIMAN Edition XS|USED",
@@ -140,9 +140,9 @@
     },
     {
       "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 6,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 689.595,
+      "median": 578.37,
       "min": 440.45,
       "max": 934.29
     },
@@ -180,11 +180,11 @@
     },
     {
       "key": "Sennheiser HD 800|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 2847.36,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 349,
-      "max": 3499
+      "max": 2847.36
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -244,9 +244,9 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 3900,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 3300,
       "min": 250,
       "max": 5000
     },
