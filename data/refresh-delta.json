@@ -1,93 +1,58 @@
 {
-  "new": 2,
-  "priceChanged": 3,
+  "new": 0,
+  "priceChanged": 0,
   "sold": 0,
   "stale": 3,
   "changes": [
     {
-      "type": "NEW",
-      "model": "Beyerdynamic DT 880",
-      "price": 280,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt880-kolekcjonerskie-CID99-ID1dcPkI.html?search_reason=search%7Corganic"
+      "type": "STALE",
+      "model": "Dan Clark Audio E3",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2437308762-dan-clark-audio-e3-6-35mm-2m-vivo-kabel"
     },
     {
       "type": "STALE",
-      "model": "Beyerdynamic DT 900 PRO X",
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-900-pro-x-cuffie-torino-670763608.htm"
-    },
-    {
-      "type": "NEW",
-      "model": "Bose SoundLink Max",
-      "price": 950,
-      "url": "https://www.olx.pl/d/oferta/bose-soundlink-max-CID99-ID1dvq9n.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Bose SoundLink Max",
-      "from": 1574.1,
-      "to": 1120,
-      "url": "https://www.olx.pl/d/oferta/media-markt-bose-glosnik-bluetooth-bose-soundlink-max-czarny-CID99-ID1coMEI.html?search_reason=search%7Corganic"
+      "model": "Moondrop Blessing 3",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2472604867-moondrop-blessing-3-in-ear-monitor-nieuw-in-doos"
     },
     {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-jbl-charge-6-CID99-ID1d808K.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-fioletowy-CID99-ID1cYlOy.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Neumann NDH 30",
-      "from": 1719.47,
-      "to": 1646.13,
-      "url": "https://www.subito.it/audio-video/neumann-ndh-30-cuffie-professionali-aperte-mix-milano-667901343.htm"
-    },
-    {
-      "type": "PRICE",
-      "model": "Neumann NDH 30",
-      "from": 1722.44,
-      "to": 1646.13,
-      "url": "https://www.subito.it/audio-video/neumann-ndh-30-garanzia-2-anni-milano-667901343.htm"
+      "model": "Technics EAH-AZ100",
+      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-CID99-ID1dsPvD.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-05T20:23:40.988Z",
+  "refreshedAt": "2026-12-06T07:23:50.383Z",
   "mode": "quick",
-  "runId": "47565065866",
+  "runId": "47622596525",
   "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 19,
+  "observationChanges": 6,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 343,
-    "directVerified": 181,
-    "accessRestricted": 11,
-    "ambiguous": 15,
-    "dead": 134,
-    "soldOrOut": 2,
+    "directVerified": 178,
+    "accessRestricted": 13,
+    "ambiguous": 16,
+    "dead": 135,
+    "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 5
+      "marktplaats-nl": 7
     },
     "researchSelection": {
-      "eligible": 14,
-      "selected": 14,
+      "eligible": 7,
+      "selected": 7,
       "skippedOnBoard": 162,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 14,
+    "researchRechecked": 7,
     "researchReverified": 7,
-    "researchDowngraded": 7,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 7,
-      "NOT_VERIFIED_IN_THIS_RUN": 7
+      "RED_TEAM_BLOCKED": 7
     },
     "researchPromoted": 0
   }
