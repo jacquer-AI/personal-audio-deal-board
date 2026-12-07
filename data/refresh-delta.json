@@ -1,92 +1,57 @@
 {
-  "new": 1,
-  "priceChanged": 3,
+  "new": 0,
+  "priceChanged": 2,
   "sold": 0,
-  "stale": 4,
+  "stale": 0,
   "changes": [
     {
-      "type": "NEW",
-      "model": "Bose SoundLink Max",
-      "price": 950,
-      "url": "https://www.olx.pl/d/oferta/bose-soundlink-max-CID99-ID1dvq9n.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Arya Stealth",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2474151335-hifiman-arya-stealth-planar-hoofdtelefoon-high-end"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/czerwony-glosnik-jbl-charge-6-CID99-ID1dfA8I.html?search_reason=search%7Corganic"
+      "type": "PRICE",
+      "model": "HIFIMAN Ananda Nano",
+      "from": 1050,
+      "to": 915,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-hifiman-ananda-nano-2-pary-padow-CID99-ID1bYe4g.html?search_reason=search%7Corganic"
     },
     {
       "type": "PRICE",
-      "model": "JBL Charge 6",
-      "from": 420,
-      "to": 430,
-      "url": "https://www.olx.pl/d/oferta/glosnik-bezprzewodowy-jbl-charge-6-oryginal-by-harman-40w-rms-wodoodporny-CID99-ID1cZDC3.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2455212249-kabel-voor-sennheiser-hd-800-hd-820-koptelefoon"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2435638347-sennheiser-hd-800-series-kabel-566275-3m"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sennheiser HD 800",
-      "from": 349,
-      "to": 429,
-      "url": "https://www.olx.pl/d/oferta/kabel-sluchawkowy-dekoni-audio-do-sennheiser-hd-800-xlr-4-pin-CID99-ID1cYCdN.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sony MDR-M1",
-      "from": 707.39,
-      "to": 662.9,
-      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
+      "model": "Neumann NDH 30",
+      "from": 1449,
+      "to": 1399,
+      "url": "https://www.olx.pl/d/oferta/neumann-ndh-30-black-edition-otwarte-sluchawki-studyjne-CID99-ID1c1Amc.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-06T20:25:16.459Z",
+  "refreshedAt": "2026-12-07T07:57:53.691Z",
   "mode": "quick",
-  "runId": "47697448468",
+  "runId": "47776023481",
   "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 14,
+  "observationChanges": 5,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 348,
     "directVerified": 181,
-    "accessRestricted": 10,
-    "ambiguous": 16,
-    "dead": 138,
+    "accessRestricted": 12,
+    "ambiguous": 17,
+    "dead": 137,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 5
+      "marktplaats-nl": 6
     },
     "researchSelection": {
-      "eligible": 8,
-      "selected": 8,
+      "eligible": 7,
+      "selected": 7,
       "skippedOnBoard": 160,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 8,
-    "researchDowngraded": 1,
+    "researchRechecked": 7,
     "researchReverified": 7,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 7,
-      "NOT_VERIFIED_IN_THIS_RUN": 1
+      "RED_TEAM_BLOCKED": 7
     },
     "researchPromoted": 0
   }
