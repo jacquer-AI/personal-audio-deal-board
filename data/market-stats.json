@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-07T11:59:13.766Z",
+  "refreshedAt": "2026-12-08T01:54:36.947Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,9 +12,9 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 772.5550000000001,
+      "median": 750,
       "min": 620,
       "max": 2659.26
     },
@@ -36,9 +36,9 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 8,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 1109.5,
+      "median": 1120,
       "min": 865.7,
       "max": 1553.82
     },
@@ -52,7 +52,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 26,
+      "n": 24,
       "confidence": "ROBUST",
       "median": 430,
       "min": 210,
@@ -127,14 +127,14 @@
       "n": 10,
       "confidence": "ROBUST",
       "median": 1499.5,
-      "min": 1065.48,
+      "min": 932.3,
       "max": 1950
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 8,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 750.835,
+      "median": 850,
       "min": 29,
       "max": 998.89
     },
@@ -211,14 +211,6 @@
       "max": 532.74
     },
     {
-      "key": "Bowers & Wilkins Pi8|B-STOCK",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 887.86,
-      "max": 1243.02
-    },
-    {
       "key": "Bose SoundLink Max|NEW",
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -284,19 +276,11 @@
     },
     {
       "key": "Moondrop Blessing 3|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 1200,
-      "max": 1243.06
-    },
-    {
-      "key": "HIFIMAN Ananda Nano|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 950,
-      "min": 915,
-      "max": 1300
+      "max": 1200
     },
     {
       "key": "Neumann NDH 30|USED",
@@ -323,6 +307,14 @@
       "max": 6700
     },
     {
+      "key": "HIFIMAN Ananda Nano|USED",
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 950,
+      "max": 1300
+    },
+    {
       "key": "Dan Clark Audio Noire X|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -340,9 +332,9 @@
     },
     {
       "key": "HIFIMAN Edition XS|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 100,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 100,
       "max": 785
     },
@@ -353,6 +345,14 @@
       "median": null,
       "min": 6999,
       "max": 6999
+    },
+    {
+      "key": "Bowers & Wilkins Pi8|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 887.86,
+      "max": 887.86
     },
     {
       "key": "Marshall Middleton II|NEW",
@@ -425,14 +425,6 @@
       "median": null,
       "min": 661.49,
       "max": 661.49
-    },
-    {
-      "key": "Sennheiser HD 800 S|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 4439.5,
-      "max": 4439.5
     }
   ]
 }
