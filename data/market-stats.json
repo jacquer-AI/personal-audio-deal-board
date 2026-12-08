@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-08T13:37:55.734Z",
+  "refreshedAt": "2026-12-08T18:10:54.554Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -52,7 +52,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 24,
+      "n": 23,
       "confidence": "ROBUST",
       "median": 430,
       "min": 210,
@@ -124,9 +124,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 11,
+      "n": 10,
       "confidence": "ROBUST",
-      "median": 1499,
+      "median": 1474.5,
       "min": 932.02,
       "max": 1950
     },
@@ -268,11 +268,11 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 8,
+      "n": 7,
       "confidence": "ROBUST",
       "median": 550,
       "min": 250,
-      "max": 700
+      "max": 600
     },
     {
       "key": "Moondrop Blessing 3|NEW",
@@ -369,14 +369,6 @@
       "median": null,
       "min": 1500,
       "max": 1500
-    },
-    {
-      "key": "Etymotic ER2SE|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 395,
-      "max": 395
     },
     {
       "key": "Marshall Middleton II|USED",
