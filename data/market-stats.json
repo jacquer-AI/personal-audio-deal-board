@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-08T01:54:36.947Z",
+  "refreshedAt": "2026-12-08T13:37:55.734Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 9456.05,
-      "max": 9456.05
+      "min": 9453.28,
+      "max": 9453.28
     },
     {
       "key": "Technics EAH-AZ100|NEW",
@@ -16,15 +16,15 @@
       "confidence": "ROBUST",
       "median": 750,
       "min": 620,
-      "max": 2659.26
+      "max": 2214.66
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 17,
+      "n": 18,
       "confidence": "ROBUST",
-      "median": 450,
+      "median": 446.90999999999997,
       "min": 280,
-      "max": 887.9
+      "max": 887.64
     },
     {
       "key": "Beyerdynamic DT 880|USED",
@@ -32,23 +32,23 @@
       "confidence": "ROBUST",
       "median": 500,
       "min": 280,
-      "max": 799.11
+      "max": 798.88
     },
     {
       "key": "Bose SoundLink Max|USED",
       "n": 7,
       "confidence": "ROBUST",
       "median": 1120,
-      "min": 865.7,
-      "max": 1553.82
+      "min": 865.45,
+      "max": 1553.37
     },
     {
       "key": "Bowers & Wilkins Pi8|USED",
       "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 1012.21,
+      "median": 1011.91,
       "min": 850,
-      "max": 1243.06
+      "max": 1242.7
     },
     {
       "key": "JBL Charge 6|USED",
@@ -56,15 +56,15 @@
       "confidence": "ROBUST",
       "median": 430,
       "min": 210,
-      "max": 621.53
+      "max": 621.35
     },
     {
       "key": "HIFIMAN Ananda Nano|B-STOCK",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1109.88,
-      "max": 1109.88
+      "min": 1109.55,
+      "max": 1109.55
     },
     {
       "key": "Focal Clear OG|USED",
@@ -72,46 +72,46 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 2800,
-      "max": 2974.46
+      "max": 2973.59
     },
     {
       "key": "AKG K702|USED",
-      "n": 11,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 466.15,
-      "min": 266.37,
-      "max": 532.74
+      "median": 488.2,
+      "min": 266.29,
+      "max": 532.58
     },
     {
       "key": "Austrian Audio Hi-X60|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 887.9,
-      "max": 887.9
+      "min": 887.64,
+      "max": 887.64
     },
     {
       "key": "Bowers & Wilkins Pi8|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1331.85,
-      "max": 1331.85
+      "min": 1331.46,
+      "max": 1331.46
     },
     {
       "key": "Etymotic ER4XR|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 665.93,
-      "max": 665.93
+      "min": 665.73,
+      "max": 665.73
     },
     {
       "key": "Focal Clear MG|USED",
       "n": 4,
       "confidence": "PROVISIONAL",
-      "median": 3507.21,
-      "min": 3196.44,
+      "median": 3506.18,
+      "min": 3195.5,
       "max": 3900
     },
     {
@@ -119,15 +119,15 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 976.69,
+      "min": 976.4,
       "max": 1200
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 10,
+      "n": 11,
       "confidence": "ROBUST",
-      "median": 1499.5,
-      "min": 932.3,
+      "median": 1499,
+      "min": 932.02,
       "max": 1950
     },
     {
@@ -136,37 +136,37 @@
       "confidence": "ROBUST",
       "median": 850,
       "min": 29,
-      "max": 998.89
+      "max": 998.6
     },
     {
       "key": "Beyerdynamic DT 900 PRO X|USED",
       "n": 7,
       "confidence": "ROBUST",
-      "median": 577.14,
-      "min": 439.51,
-      "max": 932.3
+      "median": 576.97,
+      "min": 439.38,
+      "max": 932.02
     },
     {
       "key": "Neumann NDH 30|NEW",
       "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 1642.62,
-      "min": 1642.62,
-      "max": 1997.78
+      "median": 1642.13,
+      "min": 1642.13,
+      "max": 1997.19
     },
     {
       "key": "Sennheiser HD 800|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 4350.71,
-      "max": 4350.71
+      "min": 4349.44,
+      "max": 4349.44
     },
     {
       "key": "Audio-Technica ATH-M70x|USED",
       "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 710.32,
+      "median": 710.11,
       "min": 99,
       "max": 760
     },
@@ -175,8 +175,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 621.53,
-      "max": 621.53
+      "min": 621.35,
+      "max": 621.35
     },
     {
       "key": "Sennheiser HD 800|USED",
@@ -184,38 +184,38 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 429,
-      "max": 2841.28
+      "max": 2840.45
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 3551.6,
-      "max": 3551.6
+      "min": 3550.56,
+      "max": 3550.56
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|B-STOCK",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1553.82,
-      "max": 1553.82
+      "min": 1553.37,
+      "max": 1553.37
     },
     {
       "key": "Etymotic ER2SE|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 532.74,
-      "max": 532.74
+      "min": 532.58,
+      "max": 532.58
     },
     {
       "key": "Bose SoundLink Max|NEW",
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 972.25,
+      "min": 971.97,
       "max": 1250
     },
     {
@@ -223,16 +223,16 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1997.78,
-      "max": 1997.78
+      "min": 1997.19,
+      "max": 1997.19
     },
     {
       "key": "HIFIMAN Arya Stealth|B-STOCK",
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1775.8,
-      "max": 1997.78
+      "min": 1775.28,
+      "max": 1997.19
     },
     {
       "key": "Sennheiser HD 800 S|USED",
@@ -263,8 +263,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 7547.15,
-      "max": 7547.15
+      "min": 7544.94,
+      "max": 7544.94
     },
     {
       "key": "Technics EAH-AZ100|USED",
@@ -351,16 +351,16 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 887.86,
-      "max": 887.86
+      "min": 887.6,
+      "max": 887.6
     },
     {
       "key": "Marshall Middleton II|NEW",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 883.46,
-      "max": 883.46
+      "min": 883.2,
+      "max": 883.2
     },
     {
       "key": "Sennheiser IE 600|NEW",
@@ -375,8 +375,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 395.12,
-      "max": 395.12
+      "min": 395,
+      "max": 395
     },
     {
       "key": "Marshall Middleton II|USED",
@@ -399,8 +399,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 244.17,
-      "max": 244.17
+      "min": 244.1,
+      "max": 244.1
     },
     {
       "key": "Sennheiser IE 600|USED",
@@ -423,8 +423,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 661.49,
-      "max": 661.49
+      "min": 661.29,
+      "max": 661.29
     }
   ]
 }

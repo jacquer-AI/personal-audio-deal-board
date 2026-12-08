@@ -1,91 +1,67 @@
 {
-  "new": 0,
-  "priceChanged": 1,
+  "new": 2,
+  "priceChanged": 3,
   "sold": 0,
-  "stale": 12,
+  "stale": 2,
   "changes": [
     {
       "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9456.05,
+      "to": 9453.28,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "AKG K702",
+      "url": "https://www.olx.pl/d/oferta/slychawki-akg-k702-CID99-ID1dpk1A.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "AKG K702",
+      "url": "https://www.olx.pl/d/oferta/slychawki-akg-k702-CID99-ID1dpk1A.html?search_reason=search%7Cpromoted"
+    },
+    {
+      "type": "NEW",
       "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1072.15,
-      "to": 932.3,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2470283672-beyerdynamic-dt-1990-pro-studio-koptelefoon"
+      "price": 1109.55,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-1990-pro-roma-671109749.htm"
     },
     {
-      "type": "STALE",
-      "model": "Bose SoundLink Max",
-      "url": "https://www.olx.pl/d/oferta/bose-soundlink-max-CID99-ID1dvq9n.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Bowers & Wilkins Pi8",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2462531009-bowers-wilkins-pi8-zwart-nette-staat"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Ananda Nano",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-hifiman-ananda-nano-2-pary-padow-CID99-ID1bYe4g.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/podstawka-pod-sluchawki-planarne-hifiman-edition-xs-he-arya-filcowe-nozki-CID99-ID1d9q2V.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-hifiman-edition-xs-CID99-ID1digMm.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.subito.it/audio-video/cuffie-planari-hifiman-edition-xs-frosinone-669726594.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.subito.it/audio-video/hifiman-edition-xs-frosinone-669726594.htm"
-    },
-    {
-      "type": "STALE",
+      "type": "NEW",
       "model": "JBL Charge 6",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-biella-671016019.htm"
+      "price": 421.63,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2474873820-jbl-charge-6-zwart-nieuw"
     },
     {
-      "type": "STALE",
+      "type": "PRICE",
       "model": "JBL Charge 6",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-pisa-668061333.htm"
+      "from": 430,
+      "to": 429,
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-oryginalna-CID99-ID1dyTbd.html?search_reason=search%7Corganic"
     },
     {
-      "type": "STALE",
-      "model": "Moondrop Blessing 3",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2472604867-moondrop-blessing-3-in-ear-monitor-nieuw-in-doos"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800 S",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2474506738-sennheiser-hd800s-null-cable"
-    },
-    {
-      "type": "STALE",
+      "type": "PRICE",
       "model": "Technics EAH-AZ100",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2474387875-technics-eah-az100-draadloze-oordopjes-nieuw-zwart"
+      "from": 2622.12,
+      "to": 2214.66,
+      "url": "https://www.subito.it/audio-video/cuffie-bluetooth-technics-eah-az100-rolling-stones-torino-656061036.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-08T01:54:36.947Z",
-  "mode": "quick",
-  "runId": "47966384008",
+  "refreshedAt": "2026-12-08T13:37:55.734Z",
+  "mode": "full",
+  "runId": "48072091979",
   "candidates": 500,
-  "verifiedAdditions": 0,
-  "observationChanges": 23,
+  "verifiedAdditions": 2,
+  "observationChanges": 125,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 352,
-    "directVerified": 172,
+    "directVerified": 170,
     "accessRestricted": 15,
     "ambiguous": 17,
-    "dead": 147,
+    "dead": 149,
     "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 0,
@@ -96,18 +72,128 @@
       "marktplaats-nl": 9
     },
     "researchSelection": {
-      "eligible": 14,
-      "selected": 14,
+      "eligible": 7,
+      "selected": 7,
       "skippedOnBoard": 161,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 14,
+    "researchRechecked": 7,
     "researchReverified": 7,
-    "researchDowngraded": 7,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 7,
-      "NOT_VERIFIED_IN_THIS_RUN": 7
+      "RED_TEAM_BLOCKED": 7
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 42,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "allegro-pl"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 4,
+      "sources": {
+        "allegro-pl": {
+          "requested": 60,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 53,
+          "errors": 7
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 29,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 29,
+          "unverifiedUrls": 29
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 27,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 27,
+          "verifiedUrls": 19,
+          "sellerPriceOnly": 1,
+          "unverifiedUrls": 7
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 6,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 4,
+          "verifiedUrls": 2
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 261,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 255,
+      "selectedUrls": 68,
+      "selectedBySource": {
+        "vinted-pl": 29,
+        "marktplaats-nl": 27,
+        "subito-it": 6,
+        "hifishark": 6
+      },
+      "modelsSelected": 24
+    }
   }
 }
