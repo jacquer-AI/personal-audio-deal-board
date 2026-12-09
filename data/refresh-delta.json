@@ -1,47 +1,61 @@
 {
-  "new": 0,
-  "priceChanged": 0,
-  "sold": 1,
+  "new": 2,
+  "priceChanged": 1,
+  "sold": 0,
   "stale": 3,
   "changes": [
     {
-      "type": "SOLD",
+      "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9453.28,
+      "to": 9206,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "HIFIMAN Arya Stealth",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2474151335-hifiman-arya-stealth-planar-hoofdtelefoon-vaste-prijs"
+    },
+    {
+      "type": "NEW",
+      "model": "JBL Charge 6",
+      "price": 399,
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-fioletowy-jak-nowy-CID99-ID1dvqAo.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "Sennheiser HD 800 S",
+      "price": 109.72,
+      "url": "https://www.subito.it/audio-video/cuffia-sennheiser-hd-800-s-cavo-bilanciato-4-4-mm-monza-650431376.htm"
+    },
+    {
+      "type": "STALE",
       "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
-    },
-    {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt1990-pro-CID99-ID19tAKP.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Etymotic ER2SE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2470602338-etymotic-er2se-oortjes-zwart"
-    },
-    {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az-100-CID99-ID1du2oW.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-bezprzewodowe-sluchawki-tws-hi-res-dolby-atmos-CID99-ID1cf5HZ.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-08T18:10:54.554Z",
+  "refreshedAt": "2026-12-09T03:45:47.756Z",
   "mode": "quick",
-  "runId": "48126949910",
-  "candidates": 500,
+  "runId": "48223205812",
+  "candidates": 495,
   "verifiedAdditions": 0,
-  "observationChanges": 26,
+  "observationChanges": 9,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 354,
     "directVerified": 168,
     "accessRestricted": 15,
-    "ambiguous": 17,
-    "dead": 149,
+    "ambiguous": 14,
+    "dead": 154,
     "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 3,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
@@ -49,16 +63,14 @@
       "marktplaats-nl": 9
     },
     "researchSelection": {
-      "eligible": 26,
-      "selected": 26,
+      "eligible": 8,
+      "selected": 8,
       "skippedOnBoard": 86,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 26,
-    "researchDowngraded": 18,
+    "researchRechecked": 8,
     "researchReverified": 8,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 18,
       "RED_TEAM_BLOCKED": 8
     },
     "researchPromoted": 0
