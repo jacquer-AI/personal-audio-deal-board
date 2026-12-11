@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-10T17:11:22.463Z",
+  "refreshedAt": "2026-12-11T09:10:51.891Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 19,
+      "n": 18,
       "confidence": "ROBUST",
-      "median": 450,
+      "median": 469.83500000000004,
       "min": 280,
       "max": 890.3
     },
@@ -68,10 +68,10 @@
     },
     {
       "key": "Focal Clear OG|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 2800,
-      "min": 2800,
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 2982.51,
       "max": 2982.51
     },
     {
@@ -223,8 +223,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 2003.18,
-      "max": 2003.18
+      "min": 1869.63,
+      "max": 1869.63
     },
     {
       "key": "HIFIMAN Arya Stealth|B-STOCK",
@@ -273,14 +273,6 @@
       "median": 550,
       "min": 250,
       "max": 700
-    },
-    {
-      "key": "Moondrop Blessing 3|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1200,
-      "max": 1200
     },
     {
       "key": "Neumann NDH 30|USED",
@@ -407,8 +399,8 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 650,
-      "max": 663.27
+      "min": 600.95,
+      "max": 650
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",
