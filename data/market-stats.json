@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-12T17:14:44.285Z",
+  "refreshedAt": "2026-12-12T22:00:27.020Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -156,10 +156,10 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 403.09,
+      "min": 4389.22,
       "max": 4389.22
     },
     {
@@ -268,9 +268,9 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 550,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 525,
       "min": 250,
       "max": 700
     },
@@ -363,6 +363,14 @@
       "max": 849
     },
     {
+      "key": "Sennheiser HD 800 S|NEW",
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 550,
+      "max": 6490
+    },
+    {
       "key": "7Hz Timeless|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -377,14 +385,6 @@
       "median": null,
       "min": 650,
       "max": 667.34
-    },
-    {
-      "key": "Sennheiser HD 800 S|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 550,
-      "max": 550
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",
