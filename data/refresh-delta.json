@@ -1,53 +1,196 @@
 {
-  "new": 0,
+  "new": 2,
   "priceChanged": 1,
   "sold": 0,
-  "stale": 0,
+  "stale": 4,
   "changes": [
     {
+      "type": "STALE",
+      "model": "Audio-Technica ATH-M70x",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-audio-technica-ath-m70x-CID99-ID1ciA2I.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "url": "https://www.olx.pl/d/oferta/mod-zbalansowane-beyerdynamic-dt-1990-pro-250-ohm-4-pady-stan-idealny-CID99-ID1b1aD8.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "Bowers & Wilkins Pi8",
+      "price": 1007.73,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476249431-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw"
+    },
+    {
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2470060199-jbl-charge-6"
+    },
+    {
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/glosnik-przenosny-jbl-charge-6-niebieski-45-w-CID99-ID1dpse3.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "Sennheiser HD 800",
+      "price": 403.09,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2475761869-sennheiser-hd-800-series-kabel-566275-3m"
+    },
+    {
       "type": "PRICE",
-      "model": "Sony MDR-M1",
-      "from": 600.95,
-      "to": 667.34,
-      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
+      "model": "Sennheiser HD 800",
+      "from": 2999,
+      "to": 3199,
+      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-2-komplety-padow-CID99-ID1cWWmA.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-12T05:48:03.394Z",
-  "mode": "quick",
-  "runId": "48938078553",
+  "refreshedAt": "2026-12-12T17:14:44.285Z",
+  "mode": "full",
+  "runId": "49002436338",
   "candidates": 500,
-  "verifiedAdditions": 0,
-  "observationChanges": 12,
+  "verifiedAdditions": 2,
+  "observationChanges": 20,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 374,
-    "directVerified": 170,
-    "accessRestricted": 15,
-    "ambiguous": 15,
-    "dead": 172,
-    "soldOrOut": 2,
+    "directVerified": 166,
+    "accessRestricted": 14,
+    "ambiguous": 16,
+    "dead": 175,
+    "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
+      "allegro-pl": 2,
       "ebay-pl": 1,
       "marktplaats-nl": 9
     },
     "researchSelection": {
-      "eligible": 15,
-      "selected": 15,
+      "eligible": 8,
+      "selected": 8,
       "skippedOnBoard": 99,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 15,
-    "researchReverified": 8,
-    "researchDowngraded": 7,
+    "researchRechecked": 8,
+    "researchReverified": 7,
+    "researchDowngraded": 1,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 8,
-      "NOT_VERIFIED_IN_THIS_RUN": 7
+      "RED_TEAM_BLOCKED": 7,
+      "NOT_VERIFIED_IN_THIS_RUN": 1
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 133,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "ebay-de"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 4,
+      "sources": {
+        "allegro-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 26,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 26,
+          "unverifiedUrls": 26
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 11,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 11,
+          "unverifiedUrls": 6,
+          "verifiedUrls": 4,
+          "sellerPriceOnly": 1
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 4,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 4,
+          "unverifiedUrls": 4
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 60,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 60,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 262,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 256,
+      "selectedUrls": 47,
+      "selectedBySource": {
+        "vinted-pl": 26,
+        "marktplaats-nl": 11,
+        "subito-it": 4,
+        "hifishark": 6
+      },
+      "modelsSelected": 21
+    }
   }
 }

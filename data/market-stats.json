@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-12T05:48:03.394Z",
+  "refreshedAt": "2026-12-12T17:14:44.285Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 27,
+      "n": 26,
       "confidence": "ROBUST",
-      "median": 429,
+      "median": 434.5,
       "min": 210,
       "max": 627.03
     },
@@ -124,11 +124,11 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 10,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 1450,
+      "median": 1400,
       "min": 940.55,
-      "max": 1950
+      "max": 1600
     },
     {
       "key": "HIFIMAN Edition XS|USED",
@@ -156,19 +156,19 @@
     },
     {
       "key": "Sennheiser HD 800|NEW",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 4389.22,
+      "min": 403.09,
       "max": 4389.22
     },
     {
       "key": "Audio-Technica ATH-M70x|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 716.61,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 99,
-      "max": 760
+      "max": 716.61
     },
     {
       "key": "Beyerdynamic DT 880|B-STOCK",
@@ -184,7 +184,7 @@
       "confidence": "PROVISIONAL",
       "median": 2866.43,
       "min": 429,
-      "max": 2999
+      "max": 3199
     },
     {
       "key": "Dan Clark Audio Noire X|USED",
@@ -363,14 +363,6 @@
       "max": 849
     },
     {
-      "key": "Sennheiser HD 800 S|NEW",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 550,
-      "max": 6490
-    },
-    {
       "key": "7Hz Timeless|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -387,12 +379,28 @@
       "max": 667.34
     },
     {
+      "key": "Sennheiser HD 800 S|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 550,
+      "max": 550
+    },
+    {
       "key": "Etymotic ER2SE|B-STOCK",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 398.61,
       "max": 398.61
+    },
+    {
+      "key": "Bowers & Wilkins Pi8|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 1007.73,
+      "max": 1007.73
     }
   ]
 }
