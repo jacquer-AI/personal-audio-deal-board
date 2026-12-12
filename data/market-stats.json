@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-11T18:35:42.883Z",
+  "refreshedAt": "2026-12-12T05:48:03.394Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -180,10 +180,10 @@
     },
     {
       "key": "Sennheiser HD 800|USED",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 2866.43,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 2866.43,
+      "min": 429,
       "max": 2999
     },
     {
@@ -383,8 +383,8 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 604.64,
-      "max": 650
+      "min": 650,
+      "max": 667.34
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",
