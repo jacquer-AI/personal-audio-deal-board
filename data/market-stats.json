@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-12T22:00:27.020Z",
+  "refreshedAt": "2026-12-13T13:17:52.252Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 18,
+      "n": 17,
       "confidence": "ROBUST",
-      "median": 471.33500000000004,
+      "median": 492.67,
       "min": 280,
       "max": 895.76
     },
@@ -76,9 +76,9 @@
     },
     {
       "key": "AKG K702|USED",
-      "n": 9,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 492.67,
+      "median": 494.90999999999997,
       "min": 268.73,
       "max": 537.46
     },
@@ -164,11 +164,11 @@
     },
     {
       "key": "Audio-Technica ATH-M70x|USED",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 716.61,
       "min": 99,
-      "max": 716.61
+      "max": 760
     },
     {
       "key": "Beyerdynamic DT 880|B-STOCK",
@@ -225,14 +225,6 @@
       "median": null,
       "min": 1881.1,
       "max": 1881.1
-    },
-    {
-      "key": "HIFIMAN Arya Stealth|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1948.28,
-      "max": 1948.28
     },
     {
       "key": "Sennheiser HD 800 S|USED",
@@ -359,8 +351,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 849,
-      "max": 849
+      "min": 799,
+      "max": 799
     },
     {
       "key": "Sennheiser HD 800 S|NEW",
@@ -384,7 +376,7 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 650,
-      "max": 667.34
+      "max": 712.13
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",

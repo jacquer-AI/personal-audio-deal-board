@@ -1,68 +1,72 @@
 {
-  "new": 1,
-  "priceChanged": 1,
+  "new": 0,
+  "priceChanged": 2,
   "sold": 0,
-  "stale": 2,
+  "stale": 3,
   "changes": [
     {
-      "type": "NEW",
-      "model": "Sennheiser HD 800 S",
-      "price": 6490,
-      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-s-audiofilskie-referencyjne-sluchawki-przewodowe-CID99-ID16RILU.html?search_reason=search%7Corganic"
+      "type": "STALE",
+      "model": "AKG K702",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-akg-k702-bass-mod-CID99-ID1cLspP.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2475761869-sennheiser-hd-800-series-kabel-566275-3m"
+      "model": "HIFIMAN Arya Stealth",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2468718497-hifiman-arya-stealth-uitstekende-staat-garantie"
     },
     {
       "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100-CID99-ID1dePfY.html?search_reason=search%7Corganic"
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-glosnik-CID99-ID1dtZvx.html?search_reason=search%7Corganic"
     },
     {
       "type": "PRICE",
-      "model": "Technics EAH-AZ100",
-      "from": 550,
-      "to": 500,
-      "url": "https://www.olx.pl/d/oferta/technics-az100-czarne-sluchawki-douszne-CID99-ID1d1bAd.html?search_reason=search%7Corganic"
+      "model": "Marshall Middleton II",
+      "from": 849,
+      "to": 799,
+      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-marshall-middleton-ii-czarno-miedziany-nr-art-1494786-CID99-ID1dr0mk.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Sony MDR-M1",
+      "from": 667.34,
+      "to": 712.13,
+      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-12T22:00:27.020Z",
+  "refreshedAt": "2026-12-13T13:17:52.252Z",
   "mode": "quick",
-  "runId": "49031584090",
-  "candidates": 499,
+  "runId": "49114326657",
+  "candidates": 455,
   "verifiedAdditions": 0,
-  "observationChanges": 9,
+  "observationChanges": 8,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 376,
-    "directVerified": 167,
-    "accessRestricted": 16,
+    "directVerified": 165,
+    "accessRestricted": 14,
     "ambiguous": 15,
-    "dead": 177,
+    "dead": 179,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
       "ebay-pl": 1,
+      "allegro-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 9,
-      "selected": 9,
+      "eligible": 7,
+      "selected": 7,
       "skippedOnBoard": 97,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 9,
-    "researchDowngraded": 2,
+    "researchRechecked": 7,
     "researchReverified": 7,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 7,
-      "NOT_VERIFIED_IN_THIS_RUN": 2
+      "RED_TEAM_BLOCKED": 7
     },
     "researchPromoted": 0
   }
