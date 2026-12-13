@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-13T16:33:14.932Z",
+  "refreshedAt": "2026-12-13T18:33:38.253Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -169,14 +169,6 @@
       "median": 716.61,
       "min": 99,
       "max": 760
-    },
-    {
-      "key": "Beyerdynamic DT 880|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 627.03,
-      "max": 627.03
     },
     {
       "key": "Sennheiser HD 800|USED",
@@ -356,10 +348,10 @@
     },
     {
       "key": "Sennheiser HD 800 S|NEW",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 550,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 550,
+      "min": 400,
       "max": 6490
     },
     {
