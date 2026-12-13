@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-13T13:17:52.252Z",
+  "refreshedAt": "2026-12-13T16:33:14.932Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -28,10 +28,10 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 15,
+      "n": 14,
       "confidence": "ROBUST",
-      "median": 500,
-      "min": 280,
+      "median": 518.73,
+      "min": 250,
       "max": 806.18
     },
     {
@@ -124,17 +124,17 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 10,
       "confidence": "ROBUST",
-      "median": 1400,
+      "median": 1416.6100000000001,
       "min": 940.55,
       "max": 1600
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 5,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 850,
+      "median": 825.855,
       "min": 29,
       "max": 1007.73
     },
@@ -387,12 +387,12 @@
       "max": 398.61
     },
     {
-      "key": "Bowers & Wilkins Pi8|B-STOCK",
+      "key": "HIFIMAN Arya Stealth|B-STOCK",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1007.73,
-      "max": 1007.73
+      "min": 1948.28,
+      "max": 1948.28
     }
   ]
 }

@@ -1,66 +1,72 @@
 {
-  "new": 0,
-  "priceChanged": 2,
+  "new": 3,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 3,
+  "stale": 2,
   "changes": [
     {
-      "type": "STALE",
-      "model": "AKG K702",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-akg-k702-bass-mod-CID99-ID1cLspP.html?search_reason=search%7Corganic"
+      "type": "NEW",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "price": 1433.22,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-1990-pro-torino-671673331.htm"
     },
     {
       "type": "STALE",
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-880-pro-250-ohm-stan-idealny-CID99-ID1bBmWa.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 280,
+      "to": 250,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt880-kolekcjonerskie-CID99-ID1dcPkI.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Bowers & Wilkins Pi8",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476249431-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw"
+    },
+    {
+      "type": "NEW",
       "model": "HIFIMAN Arya Stealth",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2468718497-hifiman-arya-stealth-uitstekende-staat-garantie"
+      "price": 1948.28,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476500215-hifiman-arya-stealth-uitstekende-staat-garantie"
     },
     {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-glosnik-CID99-ID1dtZvx.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Marshall Middleton II",
-      "from": 849,
-      "to": 799,
-      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-marshall-middleton-ii-czarno-miedziany-nr-art-1494786-CID99-ID1dr0mk.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sony MDR-M1",
-      "from": 667.34,
-      "to": 712.13,
-      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
+      "type": "NEW",
+      "model": "HIFIMAN Edition XS",
+      "price": 492.67,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476438665-hifiman-edition-xs-planar-magnetic-hoofdtelefoon"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-13T13:17:52.252Z",
-  "mode": "quick",
-  "runId": "49114326657",
-  "candidates": 455,
-  "verifiedAdditions": 0,
-  "observationChanges": 8,
-  "freshnessRenewal": true,
+  "refreshedAt": "2026-12-13T16:33:14.932Z",
+  "mode": "full",
+  "runId": "49134695291",
+  "candidates": 500,
+  "verifiedAdditions": 3,
+  "observationChanges": 31,
+  "freshnessRenewal": false,
   "receipt": {
     "directUrlsAttempted": 376,
-    "directVerified": 165,
-    "accessRestricted": 14,
-    "ambiguous": 15,
-    "dead": 179,
+    "directVerified": 163,
+    "accessRestricted": 15,
+    "ambiguous": 16,
+    "dead": 180,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
+      "allegro-pl": 2,
       "ebay-pl": 1,
-      "allegro-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
       "eligible": 7,
       "selected": 7,
-      "skippedOnBoard": 97,
+      "skippedOnBoard": 65,
       "skippedDuplicates": 0
     },
     "researchRechecked": 7,
@@ -68,6 +74,118 @@
     "researchPromotionBlocked": {
       "RED_TEAM_BLOCKED": 7
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 139,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "allegro-pl"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 4,
+      "sources": {
+        "allegro-pl": {
+          "requested": 60,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 51,
+          "errors": 9
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 4,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 4,
+          "unverifiedUrls": 4
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 24,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 24,
+          "verifiedUrls": 16,
+          "unverifiedUrls": 7,
+          "sellerPriceOnly": 1
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 5,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 4,
+          "unverifiedUrls": 3,
+          "verifiedUrls": 1
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 263,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 257,
+      "selectedUrls": 38,
+      "selectedBySource": {
+        "marktplaats-nl": 24,
+        "vinted-pl": 4,
+        "subito-it": 4,
+        "hifishark": 6
+      },
+      "modelsSelected": 24
+    }
   }
 }
