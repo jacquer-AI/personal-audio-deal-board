@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-13T18:33:38.253Z",
+  "refreshedAt": "2026-12-14T07:47:03.131Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -14,7 +14,7 @@
       "key": "Technics EAH-AZ100|NEW",
       "n": 6,
       "confidence": "ROBUST",
-      "median": 685,
+      "median": 675,
       "min": 500,
       "max": 2234.92
     },
@@ -28,9 +28,9 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 14,
+      "n": 15,
       "confidence": "ROBUST",
-      "median": 518.73,
+      "median": 500,
       "min": 250,
       "max": 806.18
     },
@@ -44,9 +44,9 @@
     },
     {
       "key": "Bowers & Wilkins Pi8|USED",
-      "n": 4,
+      "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 935.585,
+      "median": 1021.17,
       "min": 671.82,
       "max": 1254.06
     },
@@ -124,9 +124,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 10,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 1416.6100000000001,
+      "median": 1466.6100000000001,
       "min": 940.55,
       "max": 1600
     },
@@ -140,9 +140,9 @@
     },
     {
       "key": "Beyerdynamic DT 900 PRO X|USED",
-      "n": 7,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 582.24,
+      "median": 694.21,
       "min": 443.4,
       "max": 940.55
     },
@@ -177,14 +177,6 @@
       "median": 2866.43,
       "min": 429,
       "max": 3199
-    },
-    {
-      "key": "Dan Clark Audio Noire X|USED",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 3583.04,
-      "max": 3583.04
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|B-STOCK",
