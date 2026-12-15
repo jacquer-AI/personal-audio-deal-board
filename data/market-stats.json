@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-14T17:55:16.025Z",
+  "refreshedAt": "2026-12-15T10:00:30.116Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 21,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 450,
+      "median": 460,
       "min": 280,
       "max": 892.42
     },
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 28,
+      "n": 27,
       "confidence": "ROBUST",
-      "median": 424.5,
+      "median": 429,
       "min": 267.73,
       "max": 624.69
     },
@@ -231,8 +231,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1400,
-      "max": 1400
+      "min": 1350,
+      "max": 1350
     },
     {
       "key": "64 Audio U12t|B-STOCK",
@@ -244,10 +244,10 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 574.5,
-      "min": 250,
+      "median": 550,
+      "min": 220,
       "max": 700
     },
     {
@@ -348,11 +348,11 @@
     },
     {
       "key": "Sony MDR-M1|USED",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 625,
-      "max": 709.47
+      "min": 664.85,
+      "max": 664.85
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",
