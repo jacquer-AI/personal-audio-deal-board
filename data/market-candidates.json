@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "refreshedAt": "2026-12-16T13:42:10.220Z",
-  "mode": "full",
+  "refreshedAt": "2026-12-16T17:06:28.624Z",
+  "mode": "quick",
   "candidates": [
     {
       "model": "AKG K702",
@@ -144,7 +144,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -167,7 +167,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -228,7 +228,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
@@ -251,7 +251,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T10:53:44.038Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -313,7 +313,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -337,7 +337,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-09T15:22:34.165Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -598,23 +598,23 @@
       "category": "Głośniki BT",
       "quality": "B+",
       "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2477610739-nieuw-jbl-charge-6-draagbare-bluetooth",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-16T13:42:10.220Z",
-      "status": "PRICE VERIFIED LIVE",
+      "sourceId": "olx-pl",
+      "source": "OLX",
+      "region": "Polska",
+      "url": "https://www.olx.pl/d/oferta/puste-pudelko-po-jbl-charge-6-CID628-ID1dtoJC.html?search_reason=search%7Corganic",
+      "query": "JBL Charge 6 używane",
+      "discoveredAt": "2026-12-14T17:55:16.025Z",
+      "status": "VERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "country": "Polska",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
-      "pricePln": 446.77,
-      "originalPrice": 100,
-      "currency": "EUR",
+      "pricePln": 10,
+      "originalPrice": 10,
+      "currency": "PLN",
       "availability": "InStock",
       "priceBasis": "SELLER_PAGE_PRICE",
       "shippingToPoland": "PL_SHIPPING_UNKNOWN",
@@ -626,11 +626,12 @@
       "fxSource": "NBP_TABLE_A",
       "fxEffectiveDate": "2026-12-16",
       "redTeam": [
+        "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "PL_SHIPPING_COST_UNKNOWN",
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
-      "firstSeenAt": "2026-12-16T13:42:10.220Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "firstSeenAt": "2026-11-29T12:43:16.007Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1152,7 +1153,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1176,7 +1177,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1310,23 +1311,23 @@
       "category": "Głośniki BT",
       "quality": "B+",
       "fit": 3,
-      "sourceId": "olx-pl",
-      "source": "OLX",
-      "region": "Polska",
-      "url": "https://www.olx.pl/d/oferta/puste-pudelko-po-jbl-charge-6-CID628-ID1dtoJC.html?search_reason=search%7Corganic",
-      "query": "JBL Charge 6 używane",
-      "discoveredAt": "2026-12-14T17:55:16.025Z",
-      "status": "VERIFIED LEAD",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2477610739-nieuw-jbl-charge-6-draagbare-bluetooth",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-16T13:42:10.220Z",
+      "status": "PRICE VERIFIED LIVE",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Polska",
-      "locationEvidence": "LOCAL_MARKETPLACE",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
       "verifiedAt": "2026-12-16T13:42:10.220Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
-      "pricePln": 10,
-      "originalPrice": 10,
-      "currency": "PLN",
+      "pricePln": 446.77,
+      "originalPrice": 100,
+      "currency": "EUR",
       "availability": "InStock",
       "priceBasis": "SELLER_PAGE_PRICE",
       "shippingToPoland": "PL_SHIPPING_UNKNOWN",
@@ -1338,14 +1339,13 @@
       "fxSource": "NBP_TABLE_A",
       "fxEffectiveDate": "2026-12-16",
       "redTeam": [
-        "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "PL_SHIPPING_COST_UNKNOWN",
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
-      "firstSeenAt": "2026-11-29T12:43:16.007Z",
+      "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -1741,7 +1741,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1765,7 +1765,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T12:43:16.007Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2245,7 +2245,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2269,7 +2269,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2623,7 +2623,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2647,7 +2647,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2919,7 +2919,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
+      "verifiedAt": "2026-12-16T17:06:28.624Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2943,7 +2943,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -4425,49 +4425,6 @@
       "retained": true
     },
     {
-      "model": "Sennheiser HD 540 Reference II",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477596671-sennheiser-hd-540-reference-ii-hoofdtelefoon",
-      "query": "Sennheiser HD 540 Reference II",
-      "discoveredAt": "2026-12-16T13:42:10.220Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "USED",
-      "pricePln": 536.12,
-      "originalPrice": 120,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-16",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-16T13:42:10.220Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
       "model": "AKG K501",
       "category": "Open",
       "quality": "UNRATED",
@@ -5064,8 +5021,8 @@
       "fxEffectiveDate": "2026-12-16",
       "firstSeenAt": "2026-12-04T03:30:59.313Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -12530,8 +12487,8 @@
       ],
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 900 PRO X",
@@ -12642,8 +12599,8 @@
       ],
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -13017,6 +12974,47 @@
       "retained": true
     },
     {
+      "model": "Sennheiser HD 540 Reference II",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477596671-sennheiser-hd-540-reference-ii-hoofdtelefoon",
+      "query": "Sennheiser HD 540 Reference II",
+      "discoveredAt": "2026-12-16T13:42:10.220Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "USED",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-16",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-16T17:06:28.624Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
       "model": "Sennheiser HD 800",
       "category": "Open",
       "quality": "UNRATED",
@@ -13043,8 +13041,8 @@
       ],
       "firstSeenAt": "2026-10-13T09:41:39.213Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -13211,8 +13209,8 @@
       ],
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K501",
@@ -13461,8 +13459,8 @@
       ],
       "firstSeenAt": "2026-12-08T13:37:55.734Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -16069,8 +16067,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_471671836/b867bf14-f956-11f1-aa5b-303263363134",
@@ -16110,8 +16108,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1cmn0d/b96e06ca-f956-11f1-9bf2-303263363134",
@@ -16151,8 +16149,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1cnvRh/b5fe7498-f956-11f1-86d6-303263363134",
@@ -16192,8 +16190,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_94d623cb-60fb-4d50-ad13-65d309577577/ba3b4360-f956-11f1-9985-633836633334",
@@ -16233,8 +16231,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/43_18356/b7637c0c-f956-11f1-8686-303263363134",
@@ -16274,8 +16272,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/17_258767/b535f31a-f956-11f1-8d7c-303263363134",
@@ -16315,8 +16313,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/346_audio-technica-ath-adx5000/b5502cee-f956-11f1-a340-303263363134",
@@ -16356,8 +16354,8 @@
       "fxEffectiveDate": "2026-12-16",
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1ciA2I/b5fc1fae-f956-11f1-84b3-343732323231",
@@ -16397,8 +16395,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_b62f445d-cbd3-412a-846f-9c2ff0d06cf2/b5b3521a-f956-11f1-8edb-303263363134",
@@ -16438,8 +16436,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1afSTh/b5978288-f956-11f1-816e-303263363134",
@@ -16479,8 +16477,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/10_8550011795/b9b862ce-f956-11f1-b666-303263363134",
@@ -16520,8 +16518,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/34_m1668486504/9fd0d5b6-f3e4-11f1-9dd4-303839336232",
@@ -16602,8 +16600,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dHzGZ/b9c6422c-f956-11f1-a400-633836633334",
@@ -16643,8 +16641,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/241_54046041/ba4de178-f956-11f1-8794-343732323231",
@@ -16684,8 +16682,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dEDXF/b7a57f6c-f956-11f1-a6c3-633836633334",
@@ -16725,8 +16723,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dBBnI/b6b4db8e-f956-11f1-b9bd-303263363134",
@@ -16766,8 +16764,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/34_m2476067081/b762b66e-f956-11f1-8ce8-343732323231",
@@ -16807,8 +16805,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1bNO32/b8cac0e6-f956-11f1-b69b-303263363134",
@@ -16848,8 +16846,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/222_1767357811/b7629c6a-f956-11f1-af8d-343732323231",
@@ -16889,8 +16887,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-IDXaJP5/b92681f6-f956-11f1-aaea-633836633334",
@@ -16930,8 +16928,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c119575/b56b04c4-f956-11f1-83b4-633836633334",
@@ -16971,8 +16969,8 @@
       "fxEffectiveDate": "2026-12-16",
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_4acda254-3296-4d11-905a-0b612cb865dd/b7b923dc-f956-11f1-88ca-633836633334",
@@ -17012,8 +17010,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_a44d4dcf-94f0-4567-9917-11920586268f/b9188204-f956-11f1-8562-343732323231",
@@ -17053,8 +17051,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_f5e77fe0-7362-4ff4-81e2-09333e29af49/b5fe5dd2-f956-11f1-a35a-343732323231",
@@ -17094,8 +17092,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1br9yM/b9fa8294-f956-11f1-9fb1-633836633334",
@@ -17135,8 +17133,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_482080183/b8beffc2-f956-11f1-bc58-633836633334",
@@ -17176,8 +17174,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/165_81335143/ba1fd062-f956-11f1-9712-303263363134",
@@ -17217,8 +17215,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID19mRRc/b7177802-f956-11f1-b3f9-343732323231",
@@ -17258,8 +17256,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3585891064-172-16333/b7b60f6c-f956-11f1-96f8-303263363134",
@@ -17299,8 +17297,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3553910282-172-7522/b7adc4a6-f956-11f1-9958-303263363134",
@@ -17340,8 +17338,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1bXdQH/b9617bd0-f956-11f1-8fb0-343732323231",
@@ -17381,8 +17379,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/ebay_376754513904/b88dedb0-f956-11f1-807b-303263363134",
@@ -17422,8 +17420,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1c1Amc/b5e8a3de-f956-11f1-a0f8-633836633334",
@@ -17463,8 +17461,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3589669519-172-9336/b75f29f4-f956-11f1-9eb9-633836633334",
@@ -17504,8 +17502,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dBBGe/b71f11a2-f956-11f1-a86c-633836633334",
@@ -17545,8 +17543,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_2770506589-172-4383/b542fccc-f956-11f1-9dae-633836633334",
@@ -17586,8 +17584,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID13hnmg/b64a21c2-f956-11f1-a6d8-343732323231",
@@ -17627,8 +17625,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID13hnmg/b9d90a4c-f956-11f1-bf34-343732323231",
@@ -17668,8 +17666,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_453891621/b821ff88-f956-11f1-9a43-633836633334",
@@ -17709,8 +17707,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_2cc885ba-0086-43a0-afb0-2888906f3595/b858f66e-f956-11f1-8d70-633836633334",
@@ -17750,8 +17748,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/264_10F154/e8d83ed0-f591-11f1-a553-356131363735",
@@ -17832,8 +17830,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3582304648-172-1902/b57ddd92-f956-11f1-ba38-303263363134",
@@ -17873,8 +17871,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dAWoO/b58902a8-f956-11f1-b391-633836633334",
@@ -17914,8 +17912,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dF0kR/b5075992-f956-11f1-9336-633836633334",
@@ -17955,8 +17953,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID15Kv8P/b6b056fe-f956-11f1-ac50-303263363134",
@@ -17996,8 +17994,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_478962441/b811d8b0-f956-11f1-8cf7-303263363134",
@@ -18037,8 +18035,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3543007585-172-7494/b819ec3a-f956-11f1-80f7-633836633334",
@@ -18078,8 +18076,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/264_11rL5j/b97f5376-f956-11f1-8500-343732323231",
@@ -18119,8 +18117,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/34_m2463846946/b64b9afc-f956-11f1-b170-343732323231",
@@ -18160,8 +18158,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_471671836/6c9e8b7c-f8d3-11f1-b57f-313839653138",
@@ -18242,8 +18240,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_482470756/b5fe7498-f956-11f1-86d6-303263363134",
@@ -18283,8 +18281,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/222_2123948225/ba3b4360-f956-11f1-9985-633836633334",
@@ -18324,8 +18322,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/43_18356/6bea9054-f8d3-11f1-af20-643936663538",
@@ -18406,8 +18404,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/346_audio-technica-ath-adx5000/6a201dc0-f8d3-11f1-b92d-643936663538",
@@ -18488,8 +18486,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/222_1368312808/b5b3521a-f956-11f1-8edb-303263363134",
@@ -18529,8 +18527,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3491629270-172-6929/b5978288-f956-11f1-816e-303263363134",
@@ -18570,8 +18568,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_443555277/b9b862ce-f956-11f1-b666-303263363134",
@@ -18611,8 +18609,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/222_1763991415/b7fe00a6-f956-11f1-b952-343732323231",
@@ -18652,8 +18650,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dIh0j/b9c6422c-f956-11f1-a400-633836633334",
@@ -18693,8 +18691,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/241_54046041/6e3b8408-f8d3-11f1-af49-313839653138",
@@ -18775,8 +18773,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dEzHk/b6b4db8e-f956-11f1-b9bd-303263363134",
@@ -18816,8 +18814,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/596_162907633/b762b66e-f956-11f1-8ce8-343732323231",
@@ -18857,8 +18855,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_470344629/b8cac0e6-f956-11f1-b69b-303263363134",
@@ -18898,8 +18896,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3584405943-172-1105/b7629c6a-f956-11f1-af8d-343732323231",
@@ -18939,8 +18937,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_26be2185-fc57-4418-9e03-cd1fbf91121f/b92681f6-f956-11f1-aaea-633836633334",
@@ -18980,8 +18978,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c119575/6a198dc0-f8d3-11f1-82b2-313839653138",
@@ -19062,8 +19060,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3579509178-172-1401/b9188204-f956-11f1-8562-343732323231",
@@ -19103,8 +19101,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/248_198144508/b5fe5dd2-f956-11f1-a35a-343732323231",
@@ -19144,8 +19142,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c120012/b9fa8294-f956-11f1-9fb1-633836633334",
@@ -19185,8 +19183,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/197_322689/b8beffc2-f956-11f1-bc58-633836633334",
@@ -19226,8 +19224,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3595460762-172-1329/ba1fd062-f956-11f1-9712-303263363134",
@@ -19267,8 +19265,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_e5a9c11d-da81-4302-9b3b-3e2339ea8752/b7177802-f956-11f1-b3f9-343732323231",
@@ -19308,8 +19306,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3589674896-172-3602/b7b60f6c-f956-11f1-96f8-303263363134",
@@ -19349,8 +19347,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/305_9ZHvc/b7adc4a6-f956-11f1-9958-303263363134",
@@ -19390,8 +19388,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_479586716/b9617bd0-f956-11f1-8fb0-343732323231",
@@ -19431,8 +19429,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/ebay_376754513904/6ccaa4dc-f8d3-11f1-a67d-313839653138",
@@ -19513,8 +19511,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/264_11LHhD/b75f29f4-f956-11f1-9eb9-633836633334",
@@ -19554,8 +19552,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c115762/b71f11a2-f956-11f1-a86c-633836633334",
@@ -19595,8 +19593,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3490502578-172-3111/b542fccc-f956-11f1-9dae-633836633334",
@@ -19636,8 +19634,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_477446390/b64a21c2-f956-11f1-a6d8-343732323231",
@@ -19677,8 +19675,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     }
   ]
 }
