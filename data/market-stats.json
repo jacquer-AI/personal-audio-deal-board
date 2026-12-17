@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-16T17:06:28.624Z",
+  "refreshedAt": "2026-12-16T23:59:12.902Z",
   "stats": [
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9516.11,
+      "max": 9516.11
+    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 6,
@@ -12,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 18,
+      "n": 17,
       "confidence": "ROBUST",
-      "median": 460,
+      "median": 450,
       "min": 280,
       "max": 893.54
     },
@@ -156,10 +164,10 @@
     },
     {
       "key": "Audio-Technica ATH-M70x|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 714.83,
-      "min": 99,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 714.83,
       "max": 760
     },
     {
@@ -300,9 +308,9 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 4,
+      "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 574.5,
+      "median": 570,
       "min": 500,
       "max": 700
     },

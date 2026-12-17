@@ -1,49 +1,63 @@
 {
   "new": 0,
-  "priceChanged": 1,
-  "sold": 1,
-  "stale": 2,
+  "priceChanged": 3,
+  "sold": 0,
+  "stale": 3,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9516.11,
-      "to": 9206,
+      "from": 9206,
+      "to": 9516.11,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+      "model": "Audio-Technica ATH-M70x",
+      "url": "https://www.olx.pl/d/oferta/audio-technica-ath-m50x-ath-m70x-case-futeral-etui-oryginalne-CID99-ID1c96Py.html?search_reason=search%7Corganic"
     },
     {
-      "type": "SOLD",
-      "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+      "type": "PRICE",
+      "model": "HIFIMAN Edition XS",
+      "from": 492.67,
+      "to": 446.77,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476438665-hifiman-edition-xs-planar-magnetic-hoofdtelefoon"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-malo-uzywany-CID99-ID1dBwcE.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/glosnik-przenosny-jbl-charge-6-czarny-45w-poznan-dluga-14-CID99-ID19vp33.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Technics EAH-AZ100",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-az100-stan-idealny-zakup-12-2025-media-expert-CID99-ID1dioJb.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Technics EAH-AZ100",
+      "from": 599,
+      "to": 570,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100e-k-z-anc-czarne-niemal-nowe-sklepowy-stan-i-komplet-gwarancja-okazja-CID99-ID1dHzog.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-16T17:06:28.624Z",
+  "refreshedAt": "2026-12-16T23:59:12.902Z",
   "mode": "quick",
-  "runId": "49854524619",
+  "runId": "49936772710",
   "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 154,
-  "freshnessRenewal": false,
+  "observationChanges": 6,
+  "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 414,
-    "directVerified": 180,
+    "directVerified": 178,
     "accessRestricted": 16,
     "ambiguous": 17,
-    "dead": 199,
+    "dead": 202,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 1,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
@@ -51,16 +65,14 @@
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 10,
-      "selected": 10,
+      "eligible": 9,
+      "selected": 9,
       "skippedOnBoard": 96,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 10,
-    "researchDowngraded": 1,
+    "researchRechecked": 9,
     "researchReverified": 9,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 1,
       "RED_TEAM_BLOCKED": 9
     },
     "researchPromoted": 0
