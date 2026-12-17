@@ -1,23 +1,36 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 0,
-  "changes": [],
+  "stale": 1,
+  "changes": [
+    {
+      "type": "PRICE",
+      "model": "Technics EAH-AZ100",
+      "from": 600,
+      "to": 580,
+      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-czarne-sluchawki-CID99-ID1dDZP8.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Technics EAH-AZ100",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100e-k-z-anc-czarne-niemal-nowe-sklepowy-stan-i-komplet-gwarancja-okazja-CID99-ID1dHzog.html?search_reason=search%7Corganic"
+    }
+  ],
   "schema": 1,
-  "refreshedAt": "2026-12-17T05:44:01.680Z",
-  "mode": "quick",
-  "runId": "49985921466",
-  "candidates": 497,
+  "refreshedAt": "2026-12-17T08:47:13.939Z",
+  "mode": "full",
+  "runId": "50013425362",
+  "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 0,
-  "freshnessRenewal": true,
+  "observationChanges": 16,
+  "freshnessRenewal": false,
   "receipt": {
     "directUrlsAttempted": 414,
-    "directVerified": 178,
+    "directVerified": 177,
     "accessRestricted": 16,
     "ambiguous": 17,
-    "dead": 202,
+    "dead": 203,
     "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 0,
@@ -30,7 +43,7 @@
     "researchSelection": {
       "eligible": 9,
       "selected": 9,
-      "skippedOnBoard": 96,
+      "skippedOnBoard": 95,
       "skippedDuplicates": 0
     },
     "researchRechecked": 9,
@@ -38,6 +51,116 @@
     "researchPromotionBlocked": {
       "RED_TEAM_BLOCKED": 9
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 258,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "ebay-de"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 4,
+      "sources": {
+        "allegro-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 25,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 25,
+          "unverifiedUrls": 25
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 11,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 11,
+          "verifiedUrls": 7,
+          "unverifiedUrls": 4
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 2,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 2,
+          "unverifiedUrls": 2
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 60,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 60,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 260,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 254,
+      "selectedUrls": 44,
+      "selectedBySource": {
+        "vinted-pl": 25,
+        "marktplaats-nl": 11,
+        "subito-it": 2,
+        "hifishark": 6
+      },
+      "modelsSelected": 20
+    }
   }
 }
