@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-17T12:54:21.459Z",
+  "refreshedAt": "2026-12-17T21:59:30.966Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,9 +12,9 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 675,
+      "median": 680,
       "min": 500,
       "max": 2220.75
     },
@@ -52,9 +52,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 24,
+      "n": 23,
       "confidence": "ROBUST",
-      "median": 424.5,
+      "median": 429,
       "min": 267.02,
       "max": 623.06
     },
@@ -124,9 +124,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 1424.13,
+      "median": 1462.065,
       "min": 890.08,
       "max": 1600
     },
@@ -164,10 +164,10 @@
     },
     {
       "key": "Audio-Technica ATH-M70x|USED",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 712.06,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 712.06,
+      "min": 99,
       "max": 760
     },
     {
@@ -359,8 +359,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 663.11,
-      "max": 663.11
+      "min": 707.61,
+      "max": 707.61
     },
     {
       "key": "JBL Charge 6|B-STOCK",
@@ -407,8 +407,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1449.99,
-      "max": 1449.99
+      "min": 1249.99,
+      "max": 1249.99
     }
   ]
 }
