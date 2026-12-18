@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-18T05:10:57.686Z",
+  "refreshedAt": "2026-12-18T08:41:35.924Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -212,9 +212,9 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 3900,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 3300,
       "min": 250,
       "max": 5000
     },
@@ -292,11 +292,11 @@
     },
     {
       "key": "HIFIMAN Edition XS|NEW",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 442.5,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 785,
       "min": 26,
-      "max": 819
+      "max": 890.08
     },
     {
       "key": "Focal Clear MG|NEW",
