@@ -1,76 +1,47 @@
 {
   "new": 0,
-  "priceChanged": 3,
-  "sold": 2,
-  "stale": 3,
+  "priceChanged": 1,
+  "sold": 0,
+  "stale": 2,
   "changes": [
     {
-      "type": "SOLD",
-      "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+      "type": "PRICE",
+      "model": "AKG K702",
+      "from": 370,
+      "to": 340,
+      "url": "https://www.olx.pl/d/oferta/akg-k702-kabel-stan-bdb-CID99-ID1dGTjv.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "url": "https://www.olx.pl/d/oferta/byerdynamic-dt-1990-pro-CID99-ID1dG1Vh.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 900 PRO X",
-      "from": 1449.99,
-      "to": 1249.99,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-studyjne-beyerdynamic-dt-900-pro-x-black-limited-edition-CID99-ID1dHLqb.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "SOLD",
-      "model": "Bowers & Wilkins Pi8",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476249431-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw"
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-chrome-special-edition-250-ohm-futeral-jak-nowe-CID99-ID1cPwhH.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dIqyr.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sony MDR-M1",
-      "from": 664.85,
-      "to": 707.61,
-      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
-    },
-    {
-      "type": "PRICE",
-      "model": "Technics EAH-AZ100",
-      "from": 750,
-      "to": 680,
-      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-CID99-ID15Kv8P.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-czarne-sluchawki-CID99-ID1dDZP8.html?search_reason=search%7Corganic"
+      "model": "Dan Clark Audio Noire X",
+      "url": "https://www.olx.pl/d/oferta/la-noire-xbox360-jak-nowa-CID99-IDNz1BS.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-17T21:59:30.966Z",
+  "refreshedAt": "2026-12-18T05:10:57.686Z",
   "mode": "quick",
-  "runId": "50167629974",
-  "candidates": 500,
+  "runId": "50230133892",
+  "candidates": 478,
   "verifiedAdditions": 0,
-  "observationChanges": 10,
+  "observationChanges": 5,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 414,
-    "directVerified": 175,
-    "accessRestricted": 15,
-    "ambiguous": 17,
-    "dead": 204,
+    "directVerified": 173,
+    "accessRestricted": 16,
+    "ambiguous": 16,
+    "dead": 206,
     "soldOrOut": 2,
     "notDirect": 2,
     "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
       "marktplaats-nl": 10
     },

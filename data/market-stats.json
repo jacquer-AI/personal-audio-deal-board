@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-17T21:59:30.966Z",
+  "refreshedAt": "2026-12-18T05:10:57.686Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -28,9 +28,9 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 21,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 500,
+      "median": 515,
       "min": 250,
       "max": 900
     },
@@ -281,14 +281,6 @@
       "median": 1199,
       "min": 950,
       "max": 1300
-    },
-    {
-      "key": "Dan Clark Audio Noire X|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 39,
-      "max": 39
     },
     {
       "key": "7Hz Timeless|NEW",
