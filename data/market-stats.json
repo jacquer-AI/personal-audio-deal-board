@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-18T12:34:15.700Z",
+  "refreshedAt": "2026-12-18T21:54:27.466Z",
   "stats": [
     {
       "key": "Technics EAH-AZ100|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 21,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 500,
+      "median": 499.5,
       "min": 250,
       "max": 900
     },
@@ -36,9 +36,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 23,
+      "n": 22,
       "confidence": "ROBUST",
-      "median": 429,
+      "median": 424.5,
       "min": 266.82,
       "max": 622.58
     },
@@ -108,9 +108,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 8,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 1461.52,
+      "median": 1423.04,
       "min": 889.4,
       "max": 1600
     },
@@ -204,10 +204,10 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 3300,
-      "min": 250,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 3900,
+      "min": 1774.35,
       "max": 5000
     },
     {
@@ -233,14 +233,6 @@
       "median": null,
       "min": 7337.55,
       "max": 7337.55
-    },
-    {
-      "key": "Moondrop Blessing 3|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1200,
-      "max": 1200
     },
     {
       "key": "Neumann NDH 30|USED",
@@ -284,10 +276,10 @@
     },
     {
       "key": "HIFIMAN Edition XS|NEW",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 785,
-      "min": 26,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 819,
+      "min": 775,
       "max": 889.4
     },
     {

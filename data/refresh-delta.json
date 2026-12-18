@@ -1,81 +1,84 @@
 {
   "new": 0,
-  "priceChanged": 3,
+  "priceChanged": 2,
   "sold": 0,
-  "stale": 3,
+  "stale": 5,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9479.26,
-      "to": 9206,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
       "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "STALE",
-      "model": "Bose SoundLink Max",
-      "url": "https://www.subito.it/audio-video/bose-soundlink-max-blu-salerno-628578189.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "Bose SoundLink Max",
-      "url": "https://www.subito.it/audio-video/bose-soundlink-max-napoli-628578057.htm"
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/beyerdymamic-dt-880-pro-CID99-ID14ZGGD.html?search_reason=search%7Corganic"
     },
     {
       "type": "PRICE",
-      "model": "Dan Clark Audio E3",
-      "from": 6700,
-      "to": 6500,
-      "url": "https://www.olx.pl/d/oferta/dan-clark-audio-e3-CID99-ID1bNO32.html?search_reason=search%7Corganic"
+      "model": "HIFIMAN Edition XS",
+      "from": 785,
+      "to": 775,
+      "url": "https://www.olx.pl/d/oferta/nowe-planarne-sluchawki-hifiman-edition-xs-CID99-ID1dhTy5.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "HIFIMAN Edition XS",
+      "url": "https://www.olx.pl/d/oferta/pasek-pod-palak-hifiman-edition-xs-he400se-deva-miekki-tpu-komfort-CID99-ID1dka4X.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "HIFIMAN Edition XS",
+      "url": "https://www.olx.pl/d/oferta/podstawka-pod-sluchawki-planarne-hifiman-edition-xs-he-arya-filcowe-nozki-CID99-ID1d9XBR.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-od-loombard-milicz-CID99-ID1dCnff.html?search_reason=search%7Corganic"
     },
     {
       "type": "PRICE",
-      "model": "Sony MDR-M1",
-      "from": 707.61,
-      "to": 662.6,
-      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
+      "model": "JBL Charge 6",
+      "from": 469,
+      "to": 460,
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-nowa-oryginalna-CID99-ID1dyTLZ.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Moondrop Blessing 3",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-douszne-moondrop-blessing-3-CID99-ID1bJcH9.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-18T12:34:15.700Z",
+  "refreshedAt": "2026-12-18T21:54:27.466Z",
   "mode": "quick",
-  "runId": "50296091425",
+  "runId": "50396154145",
   "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 108,
-  "freshnessRenewal": false,
+  "observationChanges": 12,
+  "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 416,
-    "directVerified": 173,
-    "accessRestricted": 15,
-    "ambiguous": 17,
-    "dead": 207,
+    "directVerified": 168,
+    "accessRestricted": 16,
+    "ambiguous": 18,
+    "dead": 211,
     "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 23,
-      "selected": 23,
+      "eligible": 11,
+      "selected": 11,
       "skippedOnBoard": 76,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 23,
-    "researchDowngraded": 12,
-    "researchReverified": 11,
+    "researchRechecked": 11,
+    "researchReverified": 9,
+    "researchDowngraded": 2,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 12,
-      "RED_TEAM_BLOCKED": 11
+      "RED_TEAM_BLOCKED": 9,
+      "NOT_VERIFIED_IN_THIS_RUN": 2
     },
     "researchPromoted": 0
   }
