@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-19T08:26:58.560Z",
+  "refreshedAt": "2026-12-19T11:56:05.449Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 22,
+      "n": 21,
       "confidence": "ROBUST",
-      "median": 447.35,
+      "median": 450,
       "min": 280,
       "max": 889.4
     },
@@ -355,14 +355,6 @@
       "max": 395.78
     },
     {
-      "key": "HIFIMAN Arya Stealth|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1934.45,
-      "max": 1934.45
-    },
-    {
       "key": "Austrian Audio Hi-X65|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -401,14 +393,6 @@
       "median": null,
       "min": 1700,
       "max": 1700
-    },
-    {
-      "key": "AKG K702|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 450,
-      "max": 450
     }
   ]
 }
