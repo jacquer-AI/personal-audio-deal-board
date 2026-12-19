@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-18T21:54:27.466Z",
+  "refreshedAt": "2026-12-19T05:00:51.268Z",
   "stats": [
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9472.02,
+      "max": 9472.02
+    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 5,
@@ -111,7 +119,7 @@
       "n": 9,
       "confidence": "ROBUST",
       "median": 1423.04,
-      "min": 889.4,
+      "min": 978.34,
       "max": 1600
     },
     {
@@ -156,9 +164,9 @@
     },
     {
       "key": "Sennheiser HD 800|USED",
-      "n": 4,
+      "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 2922.54,
+      "median": 2846.08,
       "min": 399,
       "max": 2999
     },
@@ -195,20 +203,12 @@
       "max": 1349
     },
     {
-      "key": "Beyerdynamic DT 1990 PRO|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1867.74,
-      "max": 1867.74
-    },
-    {
       "key": "Sennheiser HD 800 S|USED",
       "n": 4,
       "confidence": "PROVISIONAL",
-      "median": 3900,
-      "min": 1774.35,
-      "max": 5000
+      "median": 2537.175,
+      "min": 250,
+      "max": 4500
     },
     {
       "key": "Sony MDR-CD900ST|NEW",
@@ -276,9 +276,9 @@
     },
     {
       "key": "HIFIMAN Edition XS|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 819,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 775,
       "max": 889.4
     },
