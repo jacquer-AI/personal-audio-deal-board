@@ -1,43 +1,36 @@
 {
   "new": 0,
-  "priceChanged": 1,
+  "priceChanged": 0,
   "sold": 0,
   "stale": 1,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 350,
-      "to": 300,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-pro-250-ohm-CID99-ID1dEJST.html?search_reason=search%7Corganic"
-    },
-    {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-gwarancja-2027-CID99-ID1bBk85.html?search_reason=search%7Corganic"
+      "model": "Bowers & Wilkins Pi8",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476249431-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-19T16:57:52.423Z",
+  "refreshedAt": "2026-12-19T21:12:59.382Z",
   "mode": "quick",
-  "runId": "50514108533",
-  "candidates": 462,
+  "runId": "50540294022",
+  "candidates": 460,
   "verifiedAdditions": 0,
-  "observationChanges": 5,
+  "observationChanges": 4,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 434,
-    "directVerified": 185,
-    "accessRestricted": 14,
+    "directVerified": 186,
+    "accessRestricted": 16,
     "ambiguous": 19,
     "dead": 212,
-    "soldOrOut": 2,
+    "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
-      "allegro-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
