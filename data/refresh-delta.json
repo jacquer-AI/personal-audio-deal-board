@@ -1,59 +1,54 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 3,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "AKG K702",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-profesjonalne-akg-k702-otwarte-sluchawki-referencyjne-CID99-ID1dLW9J.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Arya Stealth",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476500215-hifiman-arya-stealth-uitstekende-staat-garantie"
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 350,
+      "to": 300,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-pro-250-ohm-CID99-ID1dEJST.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dLnYh.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-gwarancja-2027-CID99-ID1bBk85.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-19T11:56:05.449Z",
+  "refreshedAt": "2026-12-19T16:57:52.423Z",
   "mode": "quick",
-  "runId": "50484228085",
+  "runId": "50514108533",
   "candidates": 462,
   "verifiedAdditions": 0,
-  "observationChanges": 29,
-  "freshnessRenewal": false,
+  "observationChanges": 5,
+  "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 434,
     "directVerified": 185,
-    "accessRestricted": 16,
+    "accessRestricted": 14,
     "ambiguous": 19,
     "dead": 212,
     "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
       "ebay-pl": 1,
+      "allegro-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 19,
-      "selected": 19,
-      "skippedOnBoard": 94,
+      "eligible": 11,
+      "selected": 11,
+      "skippedOnBoard": 91,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 19,
-    "researchDowngraded": 8,
+    "researchRechecked": 11,
     "researchReverified": 11,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 8,
       "RED_TEAM_BLOCKED": 11
     },
     "researchPromoted": 0
