@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-20T08:40:19.070Z",
+  "refreshedAt": "2026-12-20T09:47:34.460Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -28,9 +28,9 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 21,
+      "n": 22,
       "confidence": "ROBUST",
-      "median": 500,
+      "median": 499.5,
       "min": 250,
       "max": 900
     },
@@ -204,7 +204,7 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 5,
+      "n": 7,
       "confidence": "ROBUST",
       "median": 3300,
       "min": 250,
