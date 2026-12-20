@@ -1,30 +1,47 @@
 {
-  "new": 0,
+  "new": 2,
   "priceChanged": 0,
   "sold": 0,
-  "stale": 0,
-  "changes": [],
+  "stale": 1,
+  "changes": [
+    {
+      "type": "STALE",
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt880-250ohm-edition-CID99-ID1b0TzK.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "NEW",
+      "model": "JBL Charge 6",
+      "price": 533.64,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478757403-te-koop-mooie-nieuwe-jbl-charge-6-ongeopend"
+    },
+    {
+      "type": "NEW",
+      "model": "Sennheiser HD 800",
+      "price": 444.7,
+      "url": "https://www.subito.it/audio-video/cavo-sbilanciato-originale-sennheiser-hd800-monza-672439632.htm"
+    }
+  ],
   "schema": 1,
-  "refreshedAt": "2026-12-20T04:51:56.203Z",
-  "mode": "quick",
-  "runId": "50582842520",
-  "candidates": 460,
-  "verifiedAdditions": 0,
-  "observationChanges": 2,
-  "freshnessRenewal": true,
+  "refreshedAt": "2026-12-20T08:40:19.070Z",
+  "mode": "full",
+  "runId": "50603005730",
+  "candidates": 500,
+  "verifiedAdditions": 2,
+  "observationChanges": 62,
+  "freshnessRenewal": false,
   "receipt": {
     "directUrlsAttempted": 434,
-    "directVerified": 186,
-    "accessRestricted": 18,
-    "ambiguous": 18,
-    "dead": 211,
+    "directVerified": 185,
+    "accessRestricted": 16,
+    "ambiguous": 19,
+    "dead": 212,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
-      "thomann-pl": 2,
       "ebay-pl": 1,
       "marktplaats-nl": 10
     },
@@ -39,6 +56,122 @@
     "researchPromotionBlocked": {
       "RED_TEAM_BLOCKED": 11
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 144,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "kleinanzeigen-de"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 5,
+      "sources": {
+        "allegro-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 5,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 5,
+          "unverifiedUrls": 5
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 124,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 124,
+          "sellerPriceOnly": 115,
+          "unverifiedUrls": 9
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 21,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 21,
+          "unverifiedUrls": 7,
+          "verifiedUrls": 12,
+          "sellerPriceOnly": 2
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 5,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 5,
+          "verifiedUrls": 1,
+          "unverifiedUrls": 4
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 236,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 230,
+      "selectedUrls": 161,
+      "selectedBySource": {
+        "kleinanzeigen-de": 124,
+        "subito-it": 5,
+        "marktplaats-nl": 21,
+        "vinted-pl": 5,
+        "hifishark": 6
+      },
+      "modelsSelected": 36
+    }
   }
 }
