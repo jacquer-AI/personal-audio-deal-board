@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-20T17:15:40.401Z",
+  "refreshedAt": "2026-12-20T21:30:39.108Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -196,9 +196,9 @@
     },
     {
       "key": "Bose SoundLink Max|NEW",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 1175,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 1150,
       "min": 973.89,
       "max": 1349
     },
