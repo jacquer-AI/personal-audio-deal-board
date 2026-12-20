@@ -1,30 +1,59 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 2,
   "sold": 0,
-  "stale": 1,
+  "stale": 4,
   "changes": [
     {
       "type": "STALE",
       "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-az100-liliowe-CID99-ID1dAcfd.html?search_reason=search%7Corganic"
+      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+    },
+    {
+      "type": "STALE",
+      "model": "AKG K702",
+      "url": "https://www.subito.it/audio-video/akg-k702-cuffie-over-ear-aperte-come-nuove-novara-660405294.htm"
+    },
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "from": 1150,
+      "to": 1099,
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-nowy-CID99-ID1dJ6Cn.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Marshall Middleton II",
+      "from": 799,
+      "to": 699,
+      "url": "https://www.olx.pl/d/oferta/glosnik-przenosny-marshall-middleton-ii-CID99-ID1dLi7z.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Sennheiser HD 800 S",
+      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-s-sluchawki-CID99-ID1dMNn9.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-20T12:02:13.463Z",
+  "refreshedAt": "2026-12-20T17:15:40.401Z",
   "mode": "quick",
-  "runId": "50622378042",
-  "candidates": 496,
+  "runId": "50655312591",
+  "candidates": 493,
   "verifiedAdditions": 0,
-  "observationChanges": 3,
-  "freshnessRenewal": false,
+  "observationChanges": 6,
+  "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 438,
-    "directVerified": 189,
+    "directVerified": 186,
     "accessRestricted": 16,
-    "ambiguous": 19,
-    "dead": 213,
-    "soldOrOut": 1,
+    "ambiguous": 21,
+    "dead": 215,
+    "soldOrOut": 0,
     "notDirect": 2,
     "remoteErrors": 0,
     "sourcesRestricted": {
@@ -36,7 +65,7 @@
     "researchSelection": {
       "eligible": 11,
       "selected": 11,
-      "skippedOnBoard": 95,
+      "skippedOnBoard": 92,
       "skippedDuplicates": 0
     },
     "researchRechecked": 11,

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-20T12:02:13.463Z",
+  "refreshedAt": "2026-12-20T17:15:40.401Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,7 +20,7 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 22,
+      "n": 21,
       "confidence": "ROBUST",
       "median": 450,
       "min": 280,
@@ -68,9 +68,9 @@
     },
     {
       "key": "AKG K702|USED",
-      "n": 9,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 489.17,
+      "median": 478.055,
       "min": 266.82,
       "max": 533.64
     },
@@ -204,9 +204,9 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 7,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 3300,
+      "median": 3750,
       "min": 250,
       "max": 5000
     },
@@ -303,7 +303,7 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 799,
+      "min": 699,
       "max": 884.95
     },
     {
