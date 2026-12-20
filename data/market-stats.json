@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-20T09:47:34.460Z",
+  "refreshedAt": "2026-12-20T12:02:13.463Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,10 +12,10 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 680,
-      "min": 500,
+      "n": 4,
+      "confidence": "PROVISIONAL",
+      "median": 826.9449999999999,
+      "min": 600,
       "max": 2219.05
     },
     {
