@@ -1,80 +1,70 @@
 {
-  "new": 6,
-  "priceChanged": 1,
+  "new": 0,
+  "priceChanged": 4,
   "sold": 0,
-  "stale": 2,
+  "stale": 3,
   "changes": [
     {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
-    },
-    {
-      "type": "NEW",
+      "type": "PRICE",
       "model": "64 Audio U12t",
-      "price": 7337.55,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479205891-64-audio-u12t-high-end-in-ear-monitors"
-    },
-    {
-      "type": "NEW",
-      "model": "AKG K702",
-      "price": 533.64,
-      "url": "https://www.subito.it/audio-video/akg-k702-cuffie-over-ear-aperte-come-nuove-novara-672587223.htm"
+      "from": 9472.02,
+      "to": 9433.68,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "PRICE",
       "model": "Beyerdynamic DT 880",
-      "from": 300,
-      "to": 250,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-pro-250-ohm-CID99-ID1dEJST.html?search_reason=search%7Corganic"
+      "from": 550,
+      "to": 490,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-edition-CID99-ID1ckU82.html?search_reason=search%7Corganic"
     },
     {
-      "type": "NEW",
+      "type": "PRICE",
       "model": "Beyerdynamic DT 880",
-      "price": 444.7,
+      "from": 444.7,
+      "to": 420.76,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-e-dc04-pro-roma-671908180.htm"
+    },
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 444.7,
+      "to": 420.76,
       "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-roma-671908180.htm"
-    },
-    {
-      "type": "NEW",
-      "model": "Bowers & Wilkins Pi8",
-      "price": 1111.75,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479124401-bowers-wilkins-pi8-true-wireless-in-ear-oortjes-wit"
-    },
-    {
-      "type": "NEW",
-      "model": "HIFIMAN Edition XS",
-      "price": 333.53,
-      "url": "https://www.subito.it/audio-video/cuffie-planari-hifiman-edition-xs-open-back-novara-672630086.htm"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-bezprzewodowy-jbl-charge-6-new-tomland-eu-sklep-CID99-ID1dMike.html?search_reason=search%7Corganic"
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475188848-jbl-charge-6-nieuw-nu-voor-maar-99-99"
     },
     {
-      "type": "NEW",
+      "type": "STALE",
       "model": "JBL Charge 6",
-      "price": 200.12,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478991037-jbl-charge-6"
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-nowy-CID99-ID1dEK2Y.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Marshall Middleton II",
+      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-marshall-middleton-ii-twoj-lombard-katowice-CID99-ID1dMk6b.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-21T09:31:11.755Z",
-  "mode": "full",
-  "runId": "50770439117",
-  "candidates": 500,
-  "verifiedAdditions": 6,
-  "observationChanges": 26,
+  "refreshedAt": "2026-12-21T15:00:06.767Z",
+  "mode": "quick",
+  "runId": "50828318059",
+  "candidates": 495,
+  "verifiedAdditions": 0,
+  "observationChanges": 106,
   "freshnessRenewal": true,
   "receipt": {
-    "directUrlsAttempted": 438,
-    "directVerified": 185,
+    "directUrlsAttempted": 444,
+    "directVerified": 188,
     "accessRestricted": 16,
-    "ambiguous": 19,
-    "dead": 218,
+    "ambiguous": 18,
+    "dead": 221,
     "soldOrOut": 0,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
@@ -82,128 +72,18 @@
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 11,
-      "selected": 11,
-      "skippedOnBoard": 90,
+      "eligible": 17,
+      "selected": 17,
+      "skippedOnBoard": 96,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 11,
+    "researchRechecked": 17,
+    "researchDowngraded": 6,
     "researchReverified": 11,
     "researchPromotionBlocked": {
+      "NOT_VERIFIED_IN_THIS_RUN": 6,
       "RED_TEAM_BLOCKED": 11
     },
-    "researchPromoted": 0,
-    "recentResearchUrlsSkipped": 267,
-    "discovery": {
-      "plannedJobs": 300,
-      "coreSources": [
-        "subito-it",
-        "marktplaats-nl",
-        "hifishark",
-        "vinted-pl",
-        "mediaexpert-outlet"
-      ],
-      "plannedSources": 5,
-      "reachableSources": 4,
-      "sources": {
-        "allegro-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "olx-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "vinted-pl": {
-          "requested": 60,
-          "reachable": 30,
-          "candidateUrls": 28,
-          "restricted": 30,
-          "errors": 0,
-          "checkedUrls": 28,
-          "unverifiedUrls": 28
-        },
-        "mediaexpert-outlet": {
-          "requested": 60,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 60,
-          "errors": 0
-        },
-        "kleinanzeigen-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "marktplaats-nl": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 13,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 13,
-          "sellerPriceOnly": 2,
-          "verifiedUrls": 9,
-          "unverifiedUrls": 2
-        },
-        "subito-it": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 5,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 5,
-          "unverifiedUrls": 2,
-          "verifiedUrls": 3
-        },
-        "wallapop-es": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "amazon-de-resale": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "ebay-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "hifishark": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 255,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 6
-        }
-      },
-      "indexedPricesRetainedWithoutGoto": 249,
-      "selectedUrls": 52,
-      "selectedBySource": {
-        "vinted-pl": 28,
-        "marktplaats-nl": 13,
-        "subito-it": 5,
-        "hifishark": 6
-      },
-      "modelsSelected": 22
-    }
+    "researchPromoted": 0
   }
 }
