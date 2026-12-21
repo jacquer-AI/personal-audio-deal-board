@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-21T05:26:47.783Z",
+  "refreshedAt": "2026-12-21T09:31:11.755Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,17 +20,17 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 21,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 450,
+      "median": 469.58500000000004,
       "min": 280,
       "max": 889.4
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 22,
+      "n": 23,
       "confidence": "ROBUST",
-      "median": 489.5,
+      "median": 480,
       "min": 250,
       "max": 900
     },
@@ -44,10 +44,10 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 25,
+      "n": 26,
       "confidence": "ROBUST",
-      "median": 429,
-      "min": 266.82,
+      "median": 424.5,
+      "min": 200.12,
       "max": 622.58
     },
     {
@@ -68,9 +68,9 @@
     },
     {
       "key": "AKG K702|USED",
-      "n": 8,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 478.055,
+      "median": 489.17,
       "min": 266.82,
       "max": 533.64
     },
@@ -124,9 +124,9 @@
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 8,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 758.005,
+      "median": 720,
       "min": 26,
       "max": 1000.58
     },
@@ -356,9 +356,9 @@
     },
     {
       "key": "Bowers & Wilkins Pi8|B-STOCK",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 1111.75,
       "min": 844.89,
       "max": 1245.12
     },
@@ -385,6 +385,14 @@
       "median": null,
       "min": 1700,
       "max": 1700
+    },
+    {
+      "key": "64 Audio U12t|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 7337.55,
+      "max": 7337.55
     }
   ]
 }
