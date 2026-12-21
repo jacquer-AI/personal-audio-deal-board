@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-20T21:30:39.108Z",
+  "refreshedAt": "2026-12-21T05:26:47.783Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -30,7 +30,7 @@
       "key": "Beyerdynamic DT 880|USED",
       "n": 22,
       "confidence": "ROBUST",
-      "median": 499.5,
+      "median": 489.5,
       "min": 250,
       "max": 900
     },
@@ -225,14 +225,6 @@
       "median": null,
       "min": 1250,
       "max": 1250
-    },
-    {
-      "key": "64 Audio U12t|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 7337.55,
-      "max": 7337.55
     },
     {
       "key": "Neumann NDH 30|USED",

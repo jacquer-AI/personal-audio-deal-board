@@ -1,29 +1,36 @@
 {
   "new": 0,
-  "priceChanged": 0,
-  "sold": 1,
-  "stale": 0,
+  "priceChanged": 1,
+  "sold": 0,
+  "stale": 1,
   "changes": [
     {
-      "type": "SOLD",
-      "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+      "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2463846946-64-audio-u12t-high-end-in-ear-monitors"
+    },
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 668.93,
+      "to": 444.7,
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-e-dc04-pro-roma-671908180.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-20T21:30:39.108Z",
+  "refreshedAt": "2026-12-21T05:26:47.783Z",
   "mode": "quick",
-  "runId": "50682426621",
+  "runId": "50735179023",
   "candidates": 492,
   "verifiedAdditions": 0,
-  "observationChanges": 2,
+  "observationChanges": 3,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 438,
-    "directVerified": 187,
+    "directVerified": 186,
     "accessRestricted": 16,
-    "ambiguous": 20,
-    "dead": 214,
+    "ambiguous": 19,
+    "dead": 216,
     "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 0,
