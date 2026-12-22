@@ -1,87 +1,90 @@
 {
   "new": 0,
   "priceChanged": 4,
-  "sold": 0,
+  "sold": 1,
   "stale": 3,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9472.02,
-      "to": 9433.68,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+      "type": "SOLD",
+      "model": "Technics EAH-AZ100",
+      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
     },
     {
       "type": "PRICE",
       "model": "Beyerdynamic DT 880",
-      "from": 550,
-      "to": 490,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-edition-CID99-ID1ckU82.html?search_reason=search%7Corganic"
+      "from": 499,
+      "to": 480,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-chrome-special-edition-250-ohm-futeral-jak-nowe-CID99-ID1cPwhH.html?search_reason=search%7Corganic"
     },
     {
       "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 444.7,
-      "to": 420.76,
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-e-dc04-pro-roma-671908180.htm"
+      "model": "Bowers & Wilkins Pi8",
+      "from": 1111.75,
+      "to": 841.51,
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479124401-bowers-wilkins-pi8-true-wireless-in-ear-oortjes-wit"
     },
     {
       "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 444.7,
-      "to": 420.76,
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-roma-671908180.htm"
+      "model": "JBL Charge 6",
+      "from": 450,
+      "to": 420,
+      "url": "https://www.olx.pl/d/oferta/kolumna-jbl-charge-6-niebieski-CID99-ID1bYxuN.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475188848-jbl-charge-6-nieuw-nu-voor-maar-99-99"
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478991037-jbl-charge-6"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-nowy-CID99-ID1dEK2Y.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-super-stan-okazja-gwarancja-CID99-ID1dDO5b.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "Marshall Middleton II",
-      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-marshall-middleton-ii-twoj-lombard-katowice-CID99-ID1dMk6b.html?search_reason=search%7Corganic"
+      "model": "JBL Charge 6",
+      "url": "https://www.subito.it/audio-video/cassa-jbl-charge-6-pari-al-nuovo-milano-671483068.htm"
+    },
+    {
+      "type": "PRICE",
+      "model": "Technics EAH-AZ100",
+      "from": 600,
+      "to": 500,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-az100-CID99-ID1dAciL.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-21T15:00:06.767Z",
+  "refreshedAt": "2026-12-22T00:27:46.986Z",
   "mode": "quick",
-  "runId": "50828318059",
+  "runId": "50935045108",
   "candidates": 495,
   "verifiedAdditions": 0,
-  "observationChanges": 106,
+  "observationChanges": 9,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 444,
-    "directVerified": 188,
-    "accessRestricted": 16,
-    "ambiguous": 18,
-    "dead": 221,
-    "soldOrOut": 0,
+    "directVerified": 185,
+    "accessRestricted": 15,
+    "ambiguous": 19,
+    "dead": 223,
+    "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
+      "allegro-pl": 2,
       "ebay-pl": 1,
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 17,
-      "selected": 17,
-      "skippedOnBoard": 96,
+      "eligible": 11,
+      "selected": 11,
+      "skippedOnBoard": 92,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 17,
-    "researchDowngraded": 6,
+    "researchRechecked": 11,
     "researchReverified": 11,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 6,
       "RED_TEAM_BLOCKED": 11
     },
     "researchPromoted": 0
