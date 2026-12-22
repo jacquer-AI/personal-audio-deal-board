@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-22T00:27:46.986Z",
+  "refreshedAt": "2026-12-22T09:27:14.099Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 9433.68,
-      "max": 9433.68
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 4,
@@ -28,7 +20,7 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 23,
+      "n": 22,
       "confidence": "ROBUST",
       "median": 480,
       "min": 250,
@@ -44,9 +36,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 23,
+      "n": 24,
       "confidence": "ROBUST",
-      "median": 429,
+      "median": 424.5,
       "min": 265.74,
       "max": 620.06
     },
@@ -172,9 +164,9 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 5,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 974.38,
+      "median": 994.31,
       "min": 700,
       "max": 1550.15
     },
