@@ -1,193 +1,73 @@
 {
-  "new": 1,
-  "priceChanged": 3,
+  "new": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 2,
+  "stale": 4,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9433.68,
-      "to": 9206,
+      "from": 9206,
+      "to": 9439.22,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+      "model": "Technics EAH-AZ100",
+      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
     },
     {
       "type": "STALE",
-      "model": "Beyerdynamic DT 880",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt880-250ohm-edition-CID99-ID1b0TzK.html?search_reason=search%7Corganic"
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dClpS.html?search_reason=search%7Corganic"
     },
     {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 420.76,
-      "to": 398.61,
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-e-dc04-pro-roma-671908180.htm"
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-oryginalna-CID99-ID1doInl.html?search_reason=search%7Corganic"
     },
     {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 880",
-      "from": 420.76,
-      "to": 398.61,
-      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-black-edition-roma-671908180.htm"
-    },
-    {
-      "type": "NEW",
-      "model": "Bose SoundLink Max",
-      "price": 1014.24,
-      "url": "https://www.subito.it/audio-video/cassa-bose-soundlink-max-frosinone-672734090.htm"
+      "type": "STALE",
+      "model": "Sennheiser HD 800 S",
+      "url": "https://www.subito.it/audio-video/sennheiser-hd800s-udine-672290499.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-22T09:27:14.099Z",
-  "mode": "full",
-  "runId": "51021918772",
-  "candidates": 500,
-  "verifiedAdditions": 1,
-  "observationChanges": 35,
+  "refreshedAt": "2026-12-22T13:53:55.168Z",
+  "mode": "quick",
+  "runId": "51074681102",
+  "candidates": 495,
+  "verifiedAdditions": 0,
+  "observationChanges": 114,
   "freshnessRenewal": true,
   "receipt": {
-    "directUrlsAttempted": 444,
-    "directVerified": 184,
+    "directUrlsAttempted": 445,
+    "directVerified": 183,
     "accessRestricted": 16,
-    "ambiguous": 18,
-    "dead": 223,
-    "soldOrOut": 1,
+    "ambiguous": 19,
+    "dead": 226,
+    "soldOrOut": 0,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 11
+      "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 11,
-      "selected": 11,
-      "skippedOnBoard": 92,
+      "eligible": 26,
+      "selected": 26,
+      "skippedOnBoard": 93,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 11,
+    "researchRechecked": 26,
+    "researchDowngraded": 15,
     "researchReverified": 11,
     "researchPromotionBlocked": {
+      "NOT_VERIFIED_IN_THIS_RUN": 15,
       "RED_TEAM_BLOCKED": 11
     },
-    "researchPromoted": 0,
-    "recentResearchUrlsSkipped": 122,
-    "discovery": {
-      "plannedJobs": 300,
-      "coreSources": [
-        "subito-it",
-        "marktplaats-nl",
-        "hifishark",
-        "vinted-pl",
-        "ebay-de"
-      ],
-      "plannedSources": 5,
-      "reachableSources": 4,
-      "sources": {
-        "allegro-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "olx-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "vinted-pl": {
-          "requested": 60,
-          "reachable": 30,
-          "candidateUrls": 5,
-          "restricted": 30,
-          "errors": 0,
-          "checkedUrls": 5,
-          "unverifiedUrls": 5
-        },
-        "mediaexpert-outlet": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "kleinanzeigen-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "marktplaats-nl": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 24,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 24,
-          "verifiedUrls": 14,
-          "unverifiedUrls": 8,
-          "sellerPriceOnly": 2
-        },
-        "subito-it": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 5,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 5,
-          "unverifiedUrls": 3,
-          "verifiedUrls": 2
-        },
-        "wallapop-es": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "amazon-de-resale": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "ebay-de": {
-          "requested": 60,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 60,
-          "errors": 0
-        },
-        "hifishark": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 255,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 6
-        }
-      },
-      "indexedPricesRetainedWithoutGoto": 249,
-      "selectedUrls": 40,
-      "selectedBySource": {
-        "marktplaats-nl": 24,
-        "vinted-pl": 5,
-        "subito-it": 5,
-        "hifishark": 6
-      },
-      "modelsSelected": 23
-    }
+    "researchPromoted": 0
   }
 }
