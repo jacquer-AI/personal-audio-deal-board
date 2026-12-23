@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-23T13:38:11.305Z",
+  "refreshedAt": "2026-12-23T22:52:10.636Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -44,7 +44,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 23,
+      "n": 22,
       "confidence": "ROBUST",
       "median": 430,
       "min": 266.33,
@@ -164,11 +164,11 @@
     },
     {
       "key": "Sennheiser HD 800|USED",
-      "n": 5,
-      "confidence": "ROBUST",
-      "median": 2840.83,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 443.88,
       "min": 399,
-      "max": 2999
+      "max": 2840.83
     },
     {
       "key": "Bose SoundLink Max|USED",
