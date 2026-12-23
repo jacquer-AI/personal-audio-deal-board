@@ -1,55 +1,46 @@
 {
-  "new": 3,
-  "priceChanged": 1,
-  "sold": 1,
+  "new": 0,
+  "priceChanged": 3,
+  "sold": 0,
   "stale": 0,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9206,
-      "to": 9439.22,
+      "from": 9439.22,
+      "to": 9454.56,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
-      "type": "SOLD",
-      "model": "Technics EAH-AZ100",
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 300,
+      "to": 250,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-600-mini-xlr-mod-opis-CID99-ID1dCJVX.html?search_reason=search%7Corganic"
     },
     {
-      "type": "NEW",
-      "model": "HIFIMAN Arya Stealth",
-      "price": 1856.84,
-      "url": "https://www.subito.it/audio-video/hifiman-arya-stealth-magnets-cuffie-hi-fi-nuove-milano-672826572.htm"
-    },
-    {
-      "type": "NEW",
-      "model": "JBL Charge 6",
-      "price": 438.73,
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-milano-672822260.htm"
-    },
-    {
-      "type": "NEW",
-      "model": "JBL Charge 6",
-      "price": 398.84,
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-palermo-672840164.htm"
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 880",
+      "from": 300,
+      "to": 250,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-600-mini-xlr-mod-opis-CID99-ID1dCJVX.html?search_reason=search%7Cpromoted"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-23T09:00:58.029Z",
-  "mode": "full",
-  "runId": "51292564251",
+  "refreshedAt": "2026-12-23T13:38:11.305Z",
+  "mode": "quick",
+  "runId": "51345756570",
   "candidates": 500,
-  "verifiedAdditions": 3,
-  "observationChanges": 24,
-  "freshnessRenewal": false,
+  "verifiedAdditions": 0,
+  "observationChanges": 106,
+  "freshnessRenewal": true,
   "receipt": {
-    "directUrlsAttempted": 445,
-    "directVerified": 179,
+    "directUrlsAttempted": 448,
+    "directVerified": 183,
     "accessRestricted": 16,
     "ambiguous": 18,
     "dead": 230,
-    "soldOrOut": 1,
+    "soldOrOut": 0,
     "notDirect": 2,
     "remoteErrors": 1,
     "sourcesRestricted": {
@@ -59,128 +50,18 @@
       "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 10,
-      "selected": 10,
-      "skippedOnBoard": 91,
+      "eligible": 18,
+      "selected": 18,
+      "skippedOnBoard": 94,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 10,
-    "researchReverified": 10,
+    "researchRechecked": 18,
+    "researchDowngraded": 9,
+    "researchReverified": 9,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 10
+      "RED_TEAM_BLOCKED": 9,
+      "NOT_VERIFIED_IN_THIS_RUN": 9
     },
-    "researchPromoted": 0,
-    "recentResearchUrlsSkipped": 132,
-    "discovery": {
-      "plannedJobs": 300,
-      "coreSources": [
-        "subito-it",
-        "marktplaats-nl",
-        "hifishark",
-        "vinted-pl",
-        "allegro-pl"
-      ],
-      "plannedSources": 5,
-      "reachableSources": 4,
-      "sources": {
-        "allegro-pl": {
-          "requested": 60,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 53,
-          "errors": 7
-        },
-        "olx-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "vinted-pl": {
-          "requested": 60,
-          "reachable": 30,
-          "candidateUrls": 6,
-          "restricted": 30,
-          "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 6
-        },
-        "mediaexpert-outlet": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "kleinanzeigen-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "marktplaats-nl": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 12,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 12,
-          "verifiedUrls": 8,
-          "unverifiedUrls": 3,
-          "sellerPriceOnly": 1
-        },
-        "subito-it": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 5,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 5,
-          "unverifiedUrls": 2,
-          "verifiedUrls": 3
-        },
-        "wallapop-es": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "amazon-de-resale": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "ebay-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "hifishark": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 254,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 6
-        }
-      },
-      "indexedPricesRetainedWithoutGoto": 248,
-      "selectedUrls": 29,
-      "selectedBySource": {
-        "vinted-pl": 6,
-        "marktplaats-nl": 12,
-        "subito-it": 5,
-        "hifishark": 6
-      },
-      "modelsSelected": 18
-    }
+    "researchPromoted": 0
   }
 }
