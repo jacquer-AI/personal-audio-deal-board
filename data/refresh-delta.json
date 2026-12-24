@@ -1,75 +1,54 @@
 {
-  "new": 1,
-  "priceChanged": 0,
+  "new": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 5,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-CID99-ID1dq5nH.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 880",
-      "url": "https://www.olx.pl/d/oferta/uzywane-beyerdynamic-dt-880-pro-250-ohm-stan-dobry-CID99-ID1bGTsk.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Bose SoundLink Max",
-      "url": "https://www.olx.pl/d/oferta/media-markt-bose-glosnik-bluetooth-bose-soundlink-max-czarny-CID99-ID1coMEI.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
+      "type": "PRICE",
       "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/pasek-pod-palak-hifiman-edition-xs-he400se-deva-miekki-tpu-komfort-CID99-ID1dMfZm.html?search_reason=search%7Corganic"
+      "from": 1900,
+      "to": 1740,
+      "url": "https://www.olx.pl/d/oferta/zestaw-hifiman-edition-xs-z-ifi-zen-can-signature-hfm-oraz-ifi-zen-dac-signature-v2-CID99-ID1dO88F.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/na-sprzedaz-jbl-charge-6-nowy-CID99-ID1dPwJE.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "NEW",
-      "model": "Sennheiser HD 800 S",
-      "price": 4200,
-      "url": "https://www.olx.pl/d/oferta/sennheiser-hd800s-CID99-ID1dLW4p.html?search_reason=search%7Corganic"
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2477610739-nieuw-jbl-charge-6-draagbare-bluetooth"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-24T13:43:46.820Z",
+  "refreshedAt": "2026-12-24T22:48:24.408Z",
   "mode": "quick",
-  "runId": "51597185318",
-  "candidates": 500,
+  "runId": "51680944761",
+  "candidates": 474,
   "verifiedAdditions": 0,
-  "observationChanges": 45,
+  "observationChanges": 7,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 468,
     "directVerified": 193,
     "accessRestricted": 16,
-    "ambiguous": 17,
-    "dead": 239,
+    "ambiguous": 16,
+    "dead": 242,
     "soldOrOut": 0,
     "notDirect": 2,
-    "remoteErrors": 3,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
+      "allegro-pl": 2,
       "ebay-pl": 1,
-      "marktplaats-nl": 10
+      "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 28,
-      "selected": 28,
+      "eligible": 12,
+      "selected": 12,
       "skippedOnBoard": 96,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 28,
-    "researchDowngraded": 16,
+    "researchRechecked": 12,
     "researchReverified": 12,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 16,
       "RED_TEAM_BLOCKED": 12
     },
     "researchPromoted": 0
