@@ -1,52 +1,59 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 1,
   "sold": 0,
   "stale": 3,
   "changes": [
     {
+      "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9454.56,
+      "to": 9206,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "Bowers & Wilkins Pi8",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479124401-bowers-wilkins-pi8-true-wireless-in-ear-oortjes-wit"
+    },
+    {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-bluetooth-jbl-charge-6-rozowy-CID99-ID1deKwi.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-2-komplety-padow-CID99-ID1cWWmA.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Sennheiser HD 800",
-      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800-2-komplety-padow-CID99-ID1cWWmA.html?search_reason=search%7Cpromoted"
+      "url": "https://www.marktplaats.nl/v/computers-en-software/pc-speakers/m2450565666-jbl-charge-6"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-23T22:52:10.636Z",
+  "refreshedAt": "2026-12-24T05:57:23.854Z",
   "mode": "quick",
-  "runId": "51457381381",
+  "runId": "51522012662",
   "candidates": 479,
   "verifiedAdditions": 0,
-  "observationChanges": 7,
+  "observationChanges": 5,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 448,
-    "directVerified": 180,
+    "directVerified": 177,
     "accessRestricted": 16,
-    "ambiguous": 17,
-    "dead": 235,
+    "ambiguous": 16,
+    "dead": 237,
     "soldOrOut": 0,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 10
+      "allegro-pl": 2,
+      "marktplaats-nl": 11
     },
     "researchSelection": {
       "eligible": 9,
       "selected": 9,
-      "skippedOnBoard": 94,
+      "skippedOnBoard": 76,
       "skippedDuplicates": 0
     },
     "researchRechecked": 9,

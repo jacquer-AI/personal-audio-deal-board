@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-23T22:52:10.636Z",
+  "refreshedAt": "2026-12-24T05:57:23.854Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 9454.56,
-      "max": 9454.56
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 5,
@@ -17,14 +9,6 @@
       "median": 972.1,
       "min": 500,
       "max": 2214.96
-    },
-    {
-      "key": "JBL Charge 6|NEW",
-      "n": 17,
-      "confidence": "ROBUST",
-      "median": 488.27,
-      "min": 280,
-      "max": 887.76
     },
     {
       "key": "Beyerdynamic DT 880|USED",
@@ -41,6 +25,14 @@
       "median": 906.025,
       "min": 665.82,
       "max": 1242.86
+    },
+    {
+      "key": "JBL Charge 6|NEW",
+      "n": 16,
+      "confidence": "ROBUST",
+      "median": 488.27,
+      "min": 280,
+      "max": 887.76
     },
     {
       "key": "JBL Charge 6|USED",
@@ -356,9 +348,9 @@
     },
     {
       "key": "Bowers & Wilkins Pi8|B-STOCK",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 843.37,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 843.33,
       "max": 1242.82
     },
