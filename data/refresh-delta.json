@@ -1,31 +1,46 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 2,
   "sold": 0,
   "stale": 0,
-  "changes": [],
+  "changes": [
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 900 PRO X",
+      "from": 800,
+      "to": 750,
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-CID99-ID1dIh0j.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "PRICE",
+      "model": "Beyerdynamic DT 900 PRO X",
+      "from": 800,
+      "to": 750,
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-CID99-ID1dIh0j.html?search_reason=search%7Cpromoted"
+    }
+  ],
   "schema": 1,
-  "refreshedAt": "2026-12-25T05:52:04.690Z",
-  "mode": "quick",
-  "runId": "51734887945",
-  "candidates": 474,
+  "refreshedAt": "2026-12-25T09:24:51.853Z",
+  "mode": "full",
+  "runId": "51762474033",
+  "candidates": 500,
   "verifiedAdditions": 0,
-  "observationChanges": 1,
-  "freshnessRenewal": true,
+  "observationChanges": 66,
+  "freshnessRenewal": false,
   "receipt": {
     "directUrlsAttempted": 468,
-    "directVerified": 193,
-    "accessRestricted": 17,
-    "ambiguous": 16,
+    "directVerified": 192,
+    "accessRestricted": 14,
+    "ambiguous": 18,
     "dead": 242,
     "soldOrOut": 0,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 11
+      "allegro-pl": 1,
+      "marktplaats-nl": 10
     },
     "researchSelection": {
       "eligible": 12,
@@ -38,6 +53,121 @@
     "researchPromotionBlocked": {
       "RED_TEAM_BLOCKED": 12
     },
-    "researchPromoted": 0
+    "researchPromoted": 0,
+    "recentResearchUrlsSkipped": 131,
+    "discovery": {
+      "plannedJobs": 300,
+      "coreSources": [
+        "subito-it",
+        "marktplaats-nl",
+        "hifishark",
+        "vinted-pl",
+        "kleinanzeigen-de"
+      ],
+      "plannedSources": 5,
+      "reachableSources": 5,
+      "sources": {
+        "allegro-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "olx-pl": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "vinted-pl": {
+          "requested": 60,
+          "reachable": 30,
+          "candidateUrls": 2,
+          "restricted": 30,
+          "errors": 0,
+          "checkedUrls": 2,
+          "unverifiedUrls": 2
+        },
+        "mediaexpert-outlet": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "kleinanzeigen-de": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 148,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 143,
+          "sellerPriceOnly": 129,
+          "unverifiedUrls": 14
+        },
+        "marktplaats-nl": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 12,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 12,
+          "verifiedUrls": 8,
+          "sellerPriceOnly": 1,
+          "unverifiedUrls": 3
+        },
+        "subito-it": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 2,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 2,
+          "unverifiedUrls": 2
+        },
+        "wallapop-es": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "amazon-de-resale": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "ebay-de": {
+          "requested": 0,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "hifishark": {
+          "requested": 60,
+          "reachable": 60,
+          "candidateUrls": 256,
+          "restricted": 0,
+          "errors": 0,
+          "checkedUrls": 6,
+          "unverifiedUrls": 6
+        }
+      },
+      "indexedPricesRetainedWithoutGoto": 250,
+      "selectedUrls": 165,
+      "selectedBySource": {
+        "kleinanzeigen-de": 143,
+        "subito-it": 2,
+        "vinted-pl": 2,
+        "marktplaats-nl": 12,
+        "hifishark": 6
+      },
+      "modelsSelected": 33
+    }
   }
 }
