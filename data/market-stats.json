@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-26T05:44:53.966Z",
+  "refreshedAt": "2026-12-26T08:57:58.121Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -116,9 +116,9 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 9,
+      "n": 10,
       "confidence": "ROBUST",
-      "median": 1198.48,
+      "median": 1220.67,
       "min": 976.54,
       "max": 1600
     },
@@ -180,10 +180,10 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|B-STOCK",
-      "n": 1,
+      "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1553.58,
+      "min": 1331.64,
       "max": 1553.58
     },
     {
@@ -231,8 +231,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1399,
-      "max": 1399
+      "min": 1349,
+      "max": 1349
     },
     {
       "key": "HIFIMAN Svanar Wireless|USED",
@@ -407,8 +407,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 3200,
-      "max": 3200
+      "min": 2800,
+      "max": 2800
     }
   ]
 }
