@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "refreshedAt": "2026-12-26T12:54:09.536Z",
+  "refreshedAt": "2026-12-26T21:44:01.642Z",
   "mode": "quick",
   "candidates": [
     {
@@ -355,7 +355,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-26T12:54:09.536Z",
+      "verifiedAt": "2026-12-26T21:44:01.642Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -379,7 +379,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-08T13:37:55.734Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "lastSeenAt": "2026-12-26T21:44:01.642Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -606,7 +606,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-26T12:54:09.536Z",
+      "verifiedAt": "2026-12-26T21:44:01.642Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
@@ -628,7 +628,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-22T09:27:14.099Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "lastSeenAt": "2026-12-26T21:44:01.642Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1768,47 +1768,6 @@
       "retained": true
     },
     {
-      "model": "Sennheiser HD 800",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2475761869-sennheiser-hd-800-series-kabel-566275-3m",
-      "query": "Sennheiser HD 800",
-      "discoveredAt": "2026-12-12T17:14:44.285Z",
-      "status": "PRICE VERIFIED LIVE",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-12T17:14:44.285Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 403.09,
-      "originalPrice": 90,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "SELLER_PAGE_PRICE",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-11",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES"
-      ],
-      "firstSeenAt": "2026-12-12T17:14:44.285Z",
-      "lastSeenAt": "2026-12-12T17:14:44.285Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
       "model": "Sennheiser HD 800 S",
       "category": "Open",
       "quality": "UNRATED",
@@ -2688,49 +2647,6 @@
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
       "lastSeenAt": "2026-12-14T17:55:16.025Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Bowers & Wilkins Pi8",
-      "category": "TWS",
-      "quality": "A-",
-      "fit": 4,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476249431-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw",
-      "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-12T17:14:44.285Z",
-      "status": "PRICE VERIFIED LIVE",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-12T17:14:44.285Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 1007.73,
-      "originalPrice": 225,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "SELLER_PAGE_PRICE",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-11",
-      "redTeam": [
-        "BATTERY_HEALTH_UNVERIFIED",
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES"
-      ],
-      "firstSeenAt": "2026-12-12T17:14:44.285Z",
-      "lastSeenAt": "2026-12-12T17:14:44.285Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -13359,8 +13275,8 @@
       ],
       "firstSeenAt": "2026-11-25T11:39:17.520Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -13512,8 +13428,8 @@
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -13635,8 +13551,8 @@
       ],
       "firstSeenAt": "2026-12-09T15:22:34.165Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -13676,8 +13592,8 @@
       ],
       "firstSeenAt": "2026-12-22T09:27:14.099Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Edition XS",
@@ -13717,8 +13633,8 @@
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Svanar Wireless",
@@ -13786,8 +13702,8 @@
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -13868,8 +13784,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Noble FoKus Prestige Encore",
@@ -13909,8 +13825,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Noble FoKus REX5",
@@ -13978,8 +13894,8 @@
       ],
       "firstSeenAt": "2026-12-16T13:42:10.220Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -14019,8 +13935,8 @@
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -14312,8 +14228,8 @@
       ],
       "firstSeenAt": "2026-12-04T03:30:59.313Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -14592,8 +14508,8 @@
       ],
       "firstSeenAt": "2026-12-26T08:57:58.121Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -14633,8 +14549,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -14674,8 +14590,8 @@
       ],
       "firstSeenAt": "2026-10-30T08:53:45.117Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sony MDR-CD900ST",
@@ -15038,8 +14954,8 @@
       ],
       "firstSeenAt": "2026-12-26T08:57:58.121Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -15079,8 +14995,8 @@
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -15357,8 +15273,8 @@
       ],
       "firstSeenAt": "2026-12-26T08:57:58.121Z",
       "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -16919,34 +16835,6 @@
       "retained": true
     },
     {
-      "model": "Bowers & Wilkins Pi8",
-      "category": "TWS",
-      "quality": "A-",
-      "fit": 4,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/10472948645-bowers-wilkins-pi8-langattomat-nappikuulokkeet?referrer=catalog",
-      "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-12T17:14:44.285Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-10-22T07:53:26.198Z",
-      "lastSeenAt": "2026-12-12T17:14:44.285Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
       "model": "JBL Charge 6",
       "category": "Głośniki BT",
       "quality": "B+",
@@ -17012,34 +16900,6 @@
       ],
       "firstSeenAt": "2026-12-21T09:31:11.755Z",
       "lastSeenAt": "2026-12-21T09:31:11.755Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Bowers & Wilkins Pi8",
-      "category": "TWS",
-      "quality": "A-",
-      "fit": 4,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/10815906979-cutie-casti-bowerswilkins-pi8?referrer=catalog",
-      "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-12T17:14:44.285Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-11-20T10:22:47.784Z",
-      "lastSeenAt": "2026-12-12T17:14:44.285Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },

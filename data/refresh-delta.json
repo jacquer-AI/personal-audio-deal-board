@@ -1,68 +1,64 @@
 {
   "new": 0,
-  "priceChanged": 2,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 2,
+  "stale": 3,
   "changes": [
     {
       "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1099,
-      "to": 1050,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1099,
-      "to": 1050,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Cpromoted"
-    },
-    {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 880",
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-880-pro-250-ohm-polotwarte-customowe-plastiki-pady-jak-nowe-woreczek-CID99-ID1dLHCV.html?search_reason=search%7Corganic"
+      "model": "Focal Clear MG",
+      "from": 3600,
+      "to": 3900,
+      "url": "https://www.olx.pl/d/oferta/focal-clear-mg-utopia-magnezowe-przetworniki-CID99-ID18QEda.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dOIZ3.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dPqF3.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Sennheiser HD 800",
+      "url": "https://www.olx.pl/d/oferta/kabel-sluchawkowy-dekoni-audio-do-sennheiser-hd-800-xlr-4-pin-CID99-ID1cYCdN.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Sony MDR-M1",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-sony-mdr-m1-nastepca-legendarnych-sony-7506-CID99-ID1dPg0B.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-26T12:54:09.536Z",
+  "refreshedAt": "2026-12-26T21:44:01.642Z",
   "mode": "quick",
-  "runId": "51950477833",
-  "candidates": 500,
+  "runId": "52012965718",
+  "candidates": 496,
   "verifiedAdditions": 0,
-  "observationChanges": 26,
-  "freshnessRenewal": false,
+  "observationChanges": 7,
+  "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 469,
-    "directVerified": 189,
+    "directVerified": 185,
     "accessRestricted": 16,
-    "ambiguous": 15,
-    "dead": 247,
+    "ambiguous": 16,
+    "dead": 251,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 1,
+    "remoteErrors": 0,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
-      "marktplaats-nl": 11
+      "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 19,
-      "selected": 19,
+      "eligible": 2,
+      "selected": 2,
       "skippedOnBoard": 95,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 19,
-    "researchDowngraded": 17,
+    "researchRechecked": 2,
     "researchReverified": 2,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 17,
       "RED_TEAM_BLOCKED": 2
     },
     "researchPromoted": 0
