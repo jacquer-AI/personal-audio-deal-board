@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-26T21:44:01.642Z",
+  "refreshedAt": "2026-12-27T05:35:37.033Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,9 +12,9 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 826.05,
+      "median": 972.1,
       "min": 500,
       "max": 2214.96
     },
@@ -28,7 +28,7 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 21,
+      "n": 22,
       "confidence": "ROBUST",
       "median": 480,
       "min": 250,
