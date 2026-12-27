@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-27T05:35:37.033Z",
+  "refreshedAt": "2026-12-27T09:18:46.342Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 18,
+      "n": 19,
       "confidence": "ROBUST",
-      "median": 469.135,
+      "median": 488.27,
       "min": 280,
       "max": 887.76
     },
@@ -100,10 +100,10 @@
     },
     {
       "key": "Focal Clear MG|USED",
-      "n": 4,
-      "confidence": "PROVISIONAL",
+      "n": 5,
+      "confidence": "ROBUST",
       "median": 3506.65,
-      "min": 3195.94,
+      "min": 1997.46,
       "max": 3900
     },
     {
@@ -196,9 +196,9 @@
     },
     {
       "key": "Bose SoundLink Max|NEW",
-      "n": 6,
+      "n": 7,
       "confidence": "ROBUST",
-      "median": 1125,
+      "median": 1100,
       "min": 972.1,
       "max": 1349
     },
