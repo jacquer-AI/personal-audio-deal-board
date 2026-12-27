@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-27T09:18:46.342Z",
+  "refreshedAt": "2026-12-27T10:46:08.110Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 9454.56,
-      "max": 9454.56
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 5,
@@ -172,10 +164,10 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 921.0550000000001,
-      "min": 700,
+      "median": 976.54,
+      "min": 800,
       "max": 1553.58
     },
     {
@@ -204,7 +196,7 @@
     },
     {
       "key": "Sennheiser HD 800 S|USED",
-      "n": 5,
+      "n": 7,
       "confidence": "ROBUST",
       "median": 4200,
       "min": 250,

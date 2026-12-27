@@ -1,45 +1,56 @@
 {
-  "new": 3,
-  "priceChanged": 0,
+  "new": 2,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 0,
+  "stale": 2,
   "changes": [
     {
-      "type": "NEW",
+      "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9454.56,
+      "to": 9206,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "STALE",
       "model": "Bose SoundLink Max",
-      "price": 976.54,
-      "url": "https://www.subito.it/audio-video/bose-soundlink-max-cassa-bluetooth-nuova-forli-cesena-673145284.htm"
+      "url": "https://www.olx.pl/d/oferta/bose-soundlink-max-CID99-ID1dGy3O.html?search_reason=search%7Corganic"
     },
     {
       "type": "NEW",
-      "model": "Focal Clear MG",
-      "price": 1997.46,
-      "url": "https://www.subito.it/audio-video/cuffie-focal-clear-mg-sassari-673177523.htm"
+      "model": "Sennheiser HD 800 S",
+      "price": 2800,
+      "url": "https://www.olx.pl/d/oferta/sennheiser-hd-800s-CID99-ID1dPE50.html?search_reason=search%7Corganic"
     },
     {
       "type": "NEW",
-      "model": "JBL Charge 6",
-      "price": 554.85,
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-nuova-siena-673138006.htm"
+      "model": "Sennheiser HD 800 S",
+      "price": 4999,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-sennheiser-hd-800-s-dekoni-velour-sheepskin-hybrid-CID99-ID1dQqgJ.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-27T09:18:46.342Z",
-  "mode": "full",
-  "runId": "52086980613",
+  "refreshedAt": "2026-12-27T10:46:08.110Z",
+  "mode": "deep",
+  "runId": "52096830549",
   "candidates": 500,
-  "verifiedAdditions": 3,
-  "observationChanges": 20,
+  "verifiedAdditions": 2,
+  "observationChanges": 23,
   "freshnessRenewal": false,
   "receipt": {
-    "directUrlsAttempted": 469,
-    "directVerified": 185,
+    "directUrlsAttempted": 472,
+    "directVerified": 186,
     "accessRestricted": 16,
     "ambiguous": 15,
-    "dead": 252,
+    "dead": 253,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 3,
@@ -47,20 +58,22 @@
       "marktplaats-nl": 10
     },
     "researchSelection": {
-      "eligible": 2,
-      "selected": 2,
-      "skippedOnBoard": 93,
+      "eligible": 11,
+      "selected": 11,
+      "skippedOnBoard": 96,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 2,
+    "researchRechecked": 11,
+    "researchDowngraded": 9,
     "researchReverified": 2,
     "researchPromotionBlocked": {
+      "NOT_VERIFIED_IN_THIS_RUN": 9,
       "RED_TEAM_BLOCKED": 2
     },
     "researchPromoted": 0,
-    "recentResearchUrlsSkipped": 111,
+    "recentResearchUrlsSkipped": 133,
     "discovery": {
-      "plannedJobs": 300,
+      "plannedJobs": 380,
       "coreSources": [
         "subito-it",
         "marktplaats-nl",
@@ -68,77 +81,76 @@
         "vinted-pl",
         "ebay-de"
       ],
-      "plannedSources": 5,
-      "reachableSources": 4,
+      "plannedSources": 18,
+      "reachableSources": 11,
       "sources": {
         "allegro-pl": {
-          "requested": 0,
+          "requested": 6,
           "reachable": 0,
           "candidateUrls": 0,
-          "restricted": 0,
+          "restricted": 6,
           "errors": 0
         },
         "olx-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
+          "requested": 7,
+          "reachable": 7,
+          "candidateUrls": 2,
           "restricted": 0,
-          "errors": 0
+          "errors": 0,
+          "checkedUrls": 2,
+          "verifiedUrls": 2
         },
         "vinted-pl": {
           "requested": 60,
           "reachable": 30,
-          "candidateUrls": 10,
+          "candidateUrls": 0,
           "restricted": 30,
-          "errors": 0,
-          "checkedUrls": 10,
-          "unverifiedUrls": 10
+          "errors": 0
         },
         "mediaexpert-outlet": {
-          "requested": 0,
+          "requested": 7,
           "reachable": 0,
           "candidateUrls": 0,
-          "restricted": 0,
+          "restricted": 7,
           "errors": 0
         },
         "kleinanzeigen-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
+          "requested": 7,
+          "reachable": 7,
+          "candidateUrls": 13,
           "restricted": 0,
-          "errors": 0
+          "errors": 0,
+          "checkedUrls": 13,
+          "sellerPriceOnly": 13
         },
         "marktplaats-nl": {
           "requested": 60,
           "reachable": 60,
-          "candidateUrls": 12,
+          "candidateUrls": 1,
           "restricted": 0,
           "errors": 0,
-          "checkedUrls": 12,
-          "verifiedUrls": 9,
-          "unverifiedUrls": 2,
-          "sellerPriceOnly": 1
+          "checkedUrls": 1,
+          "unverifiedUrls": 1
         },
         "subito-it": {
           "requested": 60,
           "reachable": 60,
-          "candidateUrls": 7,
+          "candidateUrls": 4,
           "restricted": 0,
           "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 3,
-          "verifiedUrls": 3
+          "checkedUrls": 3,
+          "unverifiedUrls": 3
         },
         "wallapop-es": {
-          "requested": 0,
-          "reachable": 0,
+          "requested": 6,
+          "reachable": 6,
           "candidateUrls": 0,
           "restricted": 0,
           "errors": 0
         },
         "amazon-de-resale": {
-          "requested": 0,
-          "reachable": 0,
+          "requested": 6,
+          "reachable": 6,
           "candidateUrls": 0,
           "restricted": 0,
           "errors": 0
@@ -153,22 +165,72 @@
         "hifishark": {
           "requested": 60,
           "reachable": 60,
-          "candidateUrls": 258,
+          "candidateUrls": 259,
           "restricted": 0,
           "errors": 0,
           "checkedUrls": 6,
           "unverifiedUrls": 6
+        },
+        "geizhals": {
+          "requested": 6,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 6,
+          "errors": 0
+        },
+        "tweakers": {
+          "requested": 6,
+          "reachable": 6,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "tophifi-outlet": {
+          "requested": 6,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 6,
+          "errors": 0
+        },
+        "ebay-uk": {
+          "requested": 6,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 6,
+          "errors": 0
+        },
+        "ceneo-pl": {
+          "requested": 6,
+          "reachable": 6,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "allegro-lokalnie": {
+          "requested": 6,
+          "reachable": 6,
+          "candidateUrls": 0,
+          "restricted": 0,
+          "errors": 0
+        },
+        "idealo-de": {
+          "requested": 5,
+          "reachable": 0,
+          "candidateUrls": 0,
+          "restricted": 5,
+          "errors": 0
         }
       },
-      "indexedPricesRetainedWithoutGoto": 252,
-      "selectedUrls": 34,
+      "indexedPricesRetainedWithoutGoto": 253,
+      "selectedUrls": 25,
       "selectedBySource": {
-        "vinted-pl": 10,
-        "subito-it": 6,
-        "marktplaats-nl": 12,
+        "kleinanzeigen-de": 13,
+        "subito-it": 3,
+        "marktplaats-nl": 1,
+        "olx-pl": 2,
         "hifishark": 6
       },
-      "modelsSelected": 21
+      "modelsSelected": 12
     }
   }
 }
