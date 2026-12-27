@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-27T13:04:30.614Z",
+  "refreshedAt": "2026-12-27T22:10:09.245Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -12,23 +12,23 @@
     },
     {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 4,
-      "confidence": "PROVISIONAL",
-      "median": 826.05,
+      "n": 5,
+      "confidence": "ROBUST",
+      "median": 972.1,
       "min": 500,
       "max": 2214.96
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 18,
+      "n": 16,
       "confidence": "ROBUST",
-      "median": 488.27,
+      "median": 493.635,
       "min": 280,
       "max": 887.76
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 22,
+      "n": 21,
       "confidence": "ROBUST",
       "median": 480,
       "min": 250,
@@ -44,9 +44,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 24,
+      "n": 23,
       "confidence": "ROBUST",
-      "median": 434.72,
+      "median": 439.44,
       "min": 266.33,
       "max": 621.43
     },
@@ -108,11 +108,11 @@
     },
     {
       "key": "Moondrop Blessing 3|USED",
-      "n": 2,
+      "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 976.54,
-      "max": 1200
+      "max": 976.54
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
