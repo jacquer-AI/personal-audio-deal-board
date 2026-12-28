@@ -1,44 +1,42 @@
 {
-  "new": 0,
-  "priceChanged": 0,
+  "new": 1,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 4,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-nowy-CID99-ID1bS2Vv.html?search_reason=search%7Corganic"
+      "type": "NEW",
+      "model": "Beyerdynamic DT 880",
+      "price": 250,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt880-kolekcjonerskie-CID99-ID1dcPkI.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-nowy-nie-uzywany-CID99-ID1dOEs9.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-czarny-stan-idealny-paragon-oryginalne-opakowanie-CID99-ID1dJrrL.html?search_reason=search%7Corganic"
     },
     {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-fioletowy-jak-nowy-CID99-ID1dvqAo.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Moondrop Blessing 3",
-      "url": "https://www.olx.pl/d/oferta/moondrop-blessing-3-iem-sluchawki-douszne-CID99-ID1bXdQH.html?search_reason=search%7Corganic"
+      "type": "PRICE",
+      "model": "Sony MDR-M1",
+      "from": 642.58,
+      "to": 661.38,
+      "url": "https://www.subito.it/audio-video/cuffie-sony-mdr-m1-professional-come-nuove-2cavi-cagliari-670816308.htm"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-27T22:10:09.245Z",
+  "refreshedAt": "2026-12-28T06:11:44.270Z",
   "mode": "quick",
-  "runId": "52178985971",
+  "runId": "52237291207",
   "candidates": 494,
   "verifiedAdditions": 0,
-  "observationChanges": 7,
+  "observationChanges": 3,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 474,
     "directVerified": 182,
     "accessRestricted": 16,
-    "ambiguous": 15,
-    "dead": 260,
+    "ambiguous": 14,
+    "dead": 261,
     "soldOrOut": 1,
     "notDirect": 2,
     "remoteErrors": 0,
@@ -51,7 +49,7 @@
     "researchSelection": {
       "eligible": 2,
       "selected": 2,
-      "skippedOnBoard": 98,
+      "skippedOnBoard": 94,
       "skippedDuplicates": 0
     },
     "researchRechecked": 2,

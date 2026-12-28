@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-27T22:10:09.245Z",
+  "refreshedAt": "2026-12-28T06:11:44.270Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -28,7 +28,7 @@
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 21,
+      "n": 22,
       "confidence": "ROBUST",
       "median": 480,
       "min": 250,
@@ -44,9 +44,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 23,
+      "n": 22,
       "confidence": "ROBUST",
-      "median": 439.44,
+      "median": 441.65999999999997,
       "min": 266.33,
       "max": 621.43
     },
@@ -311,8 +311,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 643.63,
-      "max": 643.63
+      "min": 661.38,
+      "max": 661.38
     },
     {
       "key": "JBL Charge 6|B-STOCK",
