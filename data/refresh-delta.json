@@ -1,114 +1,63 @@
 {
   "new": 0,
-  "priceChanged": 7,
+  "priceChanged": 0,
   "sold": 0,
   "stale": 4,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9427.5,
-      "to": 9206,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
       "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "PRICE",
-      "model": "Technics EAH-AZ100",
-      "from": 999,
-      "to": 899,
-      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1150,
-      "to": 1100,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-CID99-ID1dG1Vh.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1050,
-      "to": 1049,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1050,
-      "to": 1049,
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Cpromoted"
-    },
-    {
-      "type": "STALE",
-      "model": "Bose SoundLink Max",
-      "url": "https://www.subito.it/audio-video/cassa-bose-soundlink-max-frosinone-672734090.htm"
+      "model": "AKG K702",
+      "url": "https://www.olx.pl/d/oferta/akg-k702-kabel-stan-bdb-CID99-ID1dGTjv.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dRUuy.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dSAGg.html?search_reason=search%7Corganic"
     },
     {
-      "type": "PRICE",
+      "type": "STALE",
       "model": "JBL Charge 6",
-      "from": 420,
-      "to": 405,
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-oryginalna-CID99-ID1dyTbd.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "JBL Charge 6",
-      "from": 621.43,
-      "to": 487.44,
-      "url": "https://www.subito.it/audio-video/cassa-jbl-charge-6-nera-terni-673256135.htm"
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-gwarancja-2027-CID99-ID1bBk85.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100e-k-dokanalowe-CID99-ID1dS0xJ.html?search_reason=search%7Corganic"
+      "url": "https://www.olx.pl/d/oferta/technics-az100-czarne-sluchawki-douszne-CID99-ID1d1bAd.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-29T14:55:56.000Z",
+  "refreshedAt": "2026-12-29T23:30:25.254Z",
   "mode": "quick",
-  "runId": "52546271576",
-  "candidates": 499,
+  "runId": "52637070326",
+  "candidates": 470,
   "verifiedAdditions": 0,
-  "observationChanges": 133,
+  "observationChanges": 7,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 494,
-    "directVerified": 189,
-    "accessRestricted": 16,
+    "directVerified": 185,
+    "accessRestricted": 17,
     "ambiguous": 16,
-    "dead": 270,
+    "dead": 272,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 3,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
       "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 21,
-      "selected": 21,
+      "eligible": 11,
+      "selected": 11,
       "skippedOnBoard": 83,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 21,
-    "researchDowngraded": 10,
+    "researchRechecked": 11,
     "researchReverified": 11,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 11,
-      "NOT_VERIFIED_IN_THIS_RUN": 10
+      "RED_TEAM_BLOCKED": 11
     },
     "researchPromoted": 0
   }

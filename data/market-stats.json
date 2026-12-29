@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-29T14:55:56.000Z",
+  "refreshedAt": "2026-12-29T23:30:25.254Z",
   "stats": [
     {
       "key": "Technics EAH-AZ100|NEW",
@@ -12,10 +12,10 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 17,
+      "n": 16,
       "confidence": "ROBUST",
       "median": 487.44,
-      "min": 260,
+      "min": 280,
       "max": 886.26
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 23,
+      "n": 22,
       "confidence": "ROBUST",
       "median": 443.13,
       "min": 265.88,
@@ -60,9 +60,9 @@
     },
     {
       "key": "AKG K702|USED",
-      "n": 10,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 476.365,
+      "median": 487.44,
       "min": 265.88,
       "max": 531.76
     },
@@ -268,10 +268,10 @@
     },
     {
       "key": "Technics EAH-AZ100|USED",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 550,
-      "min": 500,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 550,
       "max": 590
     },
     {
