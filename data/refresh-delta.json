@@ -1,76 +1,83 @@
 {
   "new": 0,
-  "priceChanged": 1,
+  "priceChanged": 3,
   "sold": 0,
-  "stale": 5,
+  "stale": 4,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9454.56,
-      "to": 9427.5,
+      "from": 9427.5,
+      "to": 9206,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
+    },
+    {
+      "type": "PRICE",
       "model": "Beyerdynamic DT 880",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-chrome-special-edition-250-ohm-futeral-jak-nowe-CID99-ID1cPwhH.html?search_reason=search%7Corganic"
+      "from": 490,
+      "to": 470,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-edition-CID99-ID1ckU82.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-karton-gwarancja-CID99-ID1dE13a.html?search_reason=search%7Corganic"
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-pro-250-ohm-CID99-ID1dEJST.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-super-stan-okazja-gwarancja-CID99-ID1dDO5b.html?search_reason=search%7Corganic"
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-beyerdynamic-dt-880-pro-250-ohm-CID99-ID1dEJST.html?search_reason=search%7Cpromoted"
     },
     {
       "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-eah-az100-CID99-ID15Kv8P.html?search_reason=search%7Corganic"
+      "model": "Beyerdynamic DT 880",
+      "url": "https://www.subito.it/audio-video/beyerdynamic-dt-880-pro-roma-629515301.htm"
     },
     {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-az100-czarne-sluchawki-douszne-CID99-ID1d1bAd.html?search_reason=search%7Corganic"
+      "type": "PRICE",
+      "model": "Sennheiser HD 800 S",
+      "from": 4999,
+      "to": 4699,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-sennheiser-hd-800-s-dekoni-velour-sheepskin-hybrid-CID99-ID1dQqgJ.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-28T16:42:37.984Z",
+  "refreshedAt": "2026-12-29T01:48:27.819Z",
   "mode": "quick",
-  "runId": "52339386175",
-  "candidates": 500,
+  "runId": "52427915436",
+  "candidates": 469,
   "verifiedAdditions": 0,
-  "observationChanges": 120,
+  "observationChanges": 10,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 478,
-    "directVerified": 179,
-    "accessRestricted": 14,
+    "directVerified": 176,
+    "accessRestricted": 17,
     "ambiguous": 15,
-    "dead": 267,
+    "dead": 268,
     "soldOrOut": 1,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
+      "allegro-pl": 3,
       "ebay-pl": 1,
-      "allegro-pl": 1,
-      "marktplaats-nl": 10
+      "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 16,
-      "selected": 16,
+      "eligible": 2,
+      "selected": 2,
       "skippedOnBoard": 98,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 16,
-    "researchDowngraded": 14,
+    "researchRechecked": 2,
     "researchReverified": 2,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 14,
       "RED_TEAM_BLOCKED": 2
     },
     "researchPromoted": 0
