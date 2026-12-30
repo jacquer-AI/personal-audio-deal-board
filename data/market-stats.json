@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-30T06:09:05.968Z",
+  "refreshedAt": "2026-12-30T09:46:15.754Z",
   "stats": [
     {
       "key": "64 Audio U12t|NEW",
@@ -20,7 +20,7 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 16,
+      "n": 17,
       "confidence": "ROBUST",
       "median": 487.44,
       "min": 280,
@@ -100,10 +100,10 @@
     },
     {
       "key": "Focal Clear MG|USED",
-      "n": 6,
+      "n": 5,
       "confidence": "ROBUST",
-      "median": 3345.635,
-      "min": 1994.09,
+      "median": 3500.73,
+      "min": 3190.54,
       "max": 3900
     },
     {
@@ -124,9 +124,9 @@
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 8,
+      "n": 9,
       "confidence": "ROBUST",
-      "median": 821.6,
+      "median": 793.2,
       "min": 332.35,
       "max": 1740
     },
@@ -217,6 +217,14 @@
       "median": null,
       "min": 1100,
       "max": 1100
+    },
+    {
+      "key": "AKG K501|USED",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 1250,
+      "max": 1250
     },
     {
       "key": "Neumann NDH 30|USED",
@@ -321,14 +329,6 @@
       "median": null,
       "min": 400,
       "max": 550
-    },
-    {
-      "key": "Etymotic ER2SE|B-STOCK",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 394.39,
-      "max": 394.39
     },
     {
       "key": "Austrian Audio Hi-X65|USED",
