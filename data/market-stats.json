@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-30T14:15:22.901Z",
+  "refreshedAt": "2026-12-30T23:33:35.051Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 9450.3,
-      "max": 9450.3
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 3,
@@ -20,17 +12,17 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 17,
+      "n": 16,
       "confidence": "ROBUST",
-      "median": 488.05,
-      "min": 266.21,
+      "median": 493.525,
+      "min": 280,
       "max": 887.36
     },
     {
       "key": "Beyerdynamic DT 880|USED",
-      "n": 18,
+      "n": 17,
       "confidence": "ROBUST",
-      "median": 475,
+      "median": 470,
       "min": 250,
       "max": 900
     },
@@ -44,9 +36,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 22,
+      "n": 20,
       "confidence": "ROBUST",
-      "median": 443.68,
+      "median": 446.34000000000003,
       "min": 266.21,
       "max": 621.15
     },
@@ -124,7 +116,7 @@
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 9,
+      "n": 7,
       "confidence": "ROBUST",
       "median": 794.19,
       "min": 332.76,
