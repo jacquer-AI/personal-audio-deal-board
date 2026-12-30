@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-29T23:30:25.254Z",
+  "refreshedAt": "2026-12-30T06:09:05.968Z",
   "stats": [
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9438.58,
+      "max": 9438.58
+    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 4,
@@ -209,14 +217,6 @@
       "median": null,
       "min": 1100,
       "max": 1100
-    },
-    {
-      "key": "AKG K501|USED",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1250,
-      "max": 1250
     },
     {
       "key": "Neumann NDH 30|USED",

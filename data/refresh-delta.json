@@ -1,37 +1,29 @@
 {
   "new": 0,
-  "priceChanged": 0,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 4,
+  "stale": 1,
   "changes": [
     {
-      "type": "STALE",
-      "model": "AKG K702",
-      "url": "https://www.olx.pl/d/oferta/akg-k702-kabel-stan-bdb-CID99-ID1dGTjv.html?search_reason=search%7Corganic"
+      "type": "PRICE",
+      "model": "64 Audio U12t",
+      "from": 9206,
+      "to": 9438.58,
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
       "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-CID99-ID1dSAGg.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-gwarancja-2027-CID99-ID1bBk85.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/technics-az100-czarne-sluchawki-douszne-CID99-ID1d1bAd.html?search_reason=search%7Corganic"
+      "model": "AKG K501",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-akg-k501-super-stan-vintage-CID99-ID1cnvRh.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-29T23:30:25.254Z",
+  "refreshedAt": "2026-12-30T06:09:05.968Z",
   "mode": "quick",
-  "runId": "52637070326",
-  "candidates": 470,
+  "runId": "52692120723",
+  "candidates": 466,
   "verifiedAdditions": 0,
-  "observationChanges": 7,
+  "observationChanges": 6,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 494,
@@ -51,7 +43,7 @@
     "researchSelection": {
       "eligible": 11,
       "selected": 11,
-      "skippedOnBoard": 83,
+      "skippedOnBoard": 81,
       "skippedDuplicates": 0
     },
     "researchRechecked": 11,
