@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "refreshedAt": "2026-12-30T09:46:15.754Z",
-  "mode": "full",
+  "refreshedAt": "2026-12-30T14:15:22.901Z",
+  "mode": "quick",
   "candidates": [
     {
       "model": "64 Audio U12t",
@@ -228,7 +228,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -244,14 +244,14 @@
       "itemPlusShippingPln": null,
       "shippingSource": "SELLER_DESCRIPTION",
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
         "PL_SHIPPING_EXCLUDED",
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-24T12:51:41.173Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -352,11 +352,11 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
-      "pricePln": 1285.08,
+      "pricePln": 1286.67,
       "originalPrice": 290,
       "currency": "EUR",
       "availability": "InStock",
@@ -368,7 +368,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": "SELLER_DESCRIPTION",
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "BATTERY_HEALTH_UNVERIFIED",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -376,7 +376,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-08T13:37:55.734Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -437,7 +437,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -453,7 +453,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -461,7 +461,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-09T15:22:34.165Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -669,8 +669,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Svanar Wireless",
@@ -723,36 +723,36 @@
       "sourceId": "subito-it",
       "source": "Subito",
       "region": "UE",
-      "url": "https://www.subito.it/audio-video/cassa-bluetooth-portatile-jbl-charge-6-milano-673523607.htm",
+      "url": "https://www.subito.it/audio-video/jbl-charge-6-roma-672736254.htm",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "PRICE VERIFIED LIVE",
+      "discoveredAt": "2026-12-22T09:27:14.099Z",
+      "status": "VERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
-      "pricePln": 531.76,
-      "originalPrice": 120,
+      "pricePln": 354.94,
+      "originalPrice": 80,
       "currency": "EUR",
       "availability": "InStock",
       "priceBasis": "SELLER_PAGE_PRICE",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingToPoland": "PL_EXPLICITLY_EXCLUDED",
       "shippingRate": null,
       "shippingCurrency": null,
       "shippingRatePln": null,
       "itemPlusShippingPln": null,
-      "shippingSource": null,
+      "shippingSource": "SELLER_DESCRIPTION",
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
+        "PL_SHIPPING_EXCLUDED",
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
-      "firstSeenAt": "2026-12-30T09:46:15.754Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "firstSeenAt": "2026-12-22T09:27:14.099Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -940,7 +940,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -956,7 +956,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -964,7 +964,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1361,7 +1361,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1377,7 +1377,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -1385,7 +1385,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -1481,10 +1481,10 @@
       "sourceId": "subito-it",
       "source": "Subito",
       "region": "UE",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-roma-672736254.htm",
+      "url": "https://www.subito.it/audio-video/cassa-bluetooth-portatile-jbl-charge-6-milano-673523607.htm",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-22T09:27:14.099Z",
-      "status": "VERIFIED LEAD",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "PRICE VERIFIED LIVE",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Włochy",
       "locationEvidence": "LOCAL_MARKETPLACE",
@@ -1492,27 +1492,27 @@
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "NEW",
-      "pricePln": 354.5,
-      "originalPrice": 80,
+      "pricePln": 531.76,
+      "originalPrice": 120,
       "currency": "EUR",
       "availability": "InStock",
       "priceBasis": "SELLER_PAGE_PRICE",
-      "shippingToPoland": "PL_EXPLICITLY_EXCLUDED",
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
       "shippingRate": null,
       "shippingCurrency": null,
       "shippingRatePln": null,
       "itemPlusShippingPln": null,
-      "shippingSource": "SELLER_DESCRIPTION",
+      "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
       "fxEffectiveDate": "2026-12-29",
       "redTeam": [
-        "PL_SHIPPING_EXCLUDED",
+        "PL_SHIPPING_COST_UNKNOWN",
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
-      "firstSeenAt": "2026-12-22T09:27:14.099Z",
+      "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -1863,7 +1863,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -1879,7 +1879,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -1887,7 +1887,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-29T09:56:00.711Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2240,7 +2240,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2256,7 +2256,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -2264,7 +2264,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-11-29T12:43:16.007Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2535,7 +2535,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2551,7 +2551,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -2559,7 +2559,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-19T08:26:58.560Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2787,7 +2787,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2803,7 +2803,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -2811,7 +2811,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -2916,7 +2916,7 @@
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Polska",
       "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
+      "verifiedAt": "2026-12-30T14:15:22.901Z",
       "verificationState": "DIRECT_OFFER_VERIFIED",
       "http": 200,
       "condition": "USED",
@@ -2932,7 +2932,7 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
+      "fxEffectiveDate": "2026-12-30",
       "redTeam": [
         "PRICE_FAR_BELOW_MARKET_CHECK_VARIANT_OR_COUNTERFEIT",
         "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
@@ -2940,7 +2940,7 @@
         "PRICE_EXCLUDES_SHIPPING_AND_FEES"
       ],
       "firstSeenAt": "2026-12-14T17:55:16.025Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -3908,647 +3908,6 @@
       "retained": true
     },
     {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2477610739-nieuw-jbl-charge-6-draagbare-bluetooth",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-16T13:42:10.220Z",
-      "status": "PRICE VERIFIED LIVE",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-16T13:42:10.220Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 446.77,
-      "originalPrice": 100,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "SELLER_PAGE_PRICE",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-16",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES"
-      ],
-      "firstSeenAt": "2026-12-16T13:42:10.220Z",
-      "lastSeenAt": "2026-12-16T13:42:10.220Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Beyerdynamic DT 1990 PRO",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2445083100-beyerdynamic-dt-1990-pro-nooit-gebruikt",
-      "query": "Beyerdynamic DT 1990 PRO",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 1728.21,
-      "originalPrice": 390,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-28T10:14:39.634Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Bowers & Wilkins Pi8",
-      "category": "TWS",
-      "quality": "A-",
-      "fit": 4,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480138164-bowers-wilkins-pi8-in-ear-oortjes-blauw",
-      "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 753.32,
-      "originalPrice": 170,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "BATTERY_HEALTH_UNVERIFIED",
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "HIFIMAN Arya Stealth",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479556488-hifiman-arya-stealth-nieuwstaat-met-garantie",
-      "query": "HIFIMAN Arya Stealth",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 2127.02,
-      "originalPrice": 480,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-22T09:27:14.099Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "HIFIMAN Edition XS",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480071689-hifiman-edition-xs-planar-hoofdtelefoon-z-g-a-n",
-      "query": "HIFIMAN Edition XS",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 731.16,
-      "originalPrice": 165,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480592680-jbl-charge-6-camouflage",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 443.09,
-      "originalPrice": 99.99,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-26T08:57:58.121Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Neumann NDH 30",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2441528598-neumann-ndh-30-professionele-studio-hoofdtelefoon",
-      "query": "Neumann NDH 30",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 2104.87,
-      "originalPrice": 475,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-10-12T00:44:17.767Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Noble FoKus Prestige Encore",
-      "category": "TWS",
-      "quality": "A",
-      "fit": 4,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2450491518-noble-fokus-prestige-encore",
-      "query": "Noble FoKus Prestige Encore",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 2658.78,
-      "originalPrice": 600,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "BATTERY_HEALTH_UNVERIFIED",
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-10-11T16:26:06.671Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Sennheiser HD 540 Reference II",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477596671-sennheiser-hd-540-reference-ii-hoofdtelefoon",
-      "query": "HD 540 Reference II",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "USED",
-      "pricePln": 531.76,
-      "originalPrice": 120,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-16T13:42:10.220Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Sennheiser HD 800",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2459221634-sennheiser-hdvd-800-hoofdtelefoonversterker-hd-800",
-      "query": "Sennheiser HD 800",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 4431.3,
-      "originalPrice": 1000,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-10-30T08:53:45.117Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Beyerdynamic DT 1990 PRO",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2473080452-beyerdynamic-dt-1990-pro-dekoni-velours-pads",
-      "query": "Beyerdynamic DT 1990 PRO",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 1617.42,
-      "originalPrice": 365,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-04T03:30:59.313Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "HIFIMAN Arya Stealth",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482190658-hifiman-arya-stealth-3-maanden-oud",
-      "query": "HIFIMAN Arya Stealth",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 1883.3,
-      "originalPrice": 425,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-30T09:46:15.754Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480605427-jbl-charge-6-donkerblauw",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 443.09,
-      "originalPrice": 99.99,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-26T08:57:58.121Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "Neumann NDH 30",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479951064-neumann-ndh-30-open-ear-studio-headphone-nieuwstaat",
-      "query": "Neumann NDH 30",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "B-STOCK",
-      "pricePln": 1994.09,
-      "originalPrice": 450,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "WARRANTY_AND_ACCESSORIES_UNVERIFIED",
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481515236-jbl-charge-6",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-30T09:46:15.754Z",
-      "status": "VERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": "2026-12-30T09:46:15.754Z",
-      "verificationState": "DIRECT_OFFER_VERIFIED",
-      "http": 200,
-      "condition": "NEW",
-      "pricePln": 576.07,
-      "originalPrice": 130,
-      "currency": "EUR",
-      "availability": "InStock",
-      "priceBasis": "METADATA_MAY_BE_BID",
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-29",
-      "redTeam": [
-        "PL_SHIPPING_COST_UNKNOWN",
-        "PRICE_EXCLUDES_SHIPPING_AND_FEES",
-        "FIXED_ITEM_PRICE_NOT_CONFIRMED"
-      ],
-      "firstSeenAt": "2026-12-28T10:14:39.634Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
-    },
-    {
       "model": "AKG K501",
       "category": "Open",
       "quality": "UNRATED",
@@ -4585,8 +3944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Audio-Technica ATH-AD2000X",
@@ -4665,8 +4024,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Audio-Technica ATH-M70x",
@@ -4705,8 +4064,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -4745,8 +4104,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -4785,8 +4144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -4825,8 +4184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T09:47:34.460Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -4905,8 +4264,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -4945,8 +4304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T09:47:34.460Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -4985,8 +4344,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -5025,8 +4384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio E3",
@@ -5065,8 +4424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio Noire X",
@@ -5105,8 +4464,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -5145,8 +4504,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear OG",
@@ -5185,8 +4544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -5225,8 +4584,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -5265,8 +4624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Edition XS",
@@ -5305,8 +4664,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Svanar Wireless",
@@ -5345,8 +4704,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -5385,8 +4744,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -5425,8 +4784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Moondrop Blessing 3",
@@ -5465,8 +4824,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -5505,8 +4864,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Noble FoKus Prestige Encore",
@@ -5545,8 +4904,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Noble FoKus REX5",
@@ -5625,8 +4984,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -5705,8 +5064,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser IE 600",
@@ -5745,8 +5104,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser IE 900",
@@ -5785,8 +5144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sony MDR-CD900ST",
@@ -5905,8 +5264,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K501",
@@ -5945,8 +5304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -5985,8 +5344,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -6025,8 +5384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -6065,8 +5424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -6145,8 +5504,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -6185,8 +5544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T09:47:34.460Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -6225,8 +5584,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio E3",
@@ -6265,8 +5624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio Noire X",
@@ -6305,8 +5664,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -6345,8 +5704,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -6385,8 +5744,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -6425,8 +5784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Edition XS",
@@ -6465,8 +5824,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Svanar Wireless",
@@ -6545,8 +5904,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -6585,8 +5944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Moondrop Blessing 3",
@@ -6625,8 +5984,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -6665,8 +6024,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Noble FoKus Prestige Encore",
@@ -6745,8 +6104,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800",
@@ -6825,8 +6184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser IE 600",
@@ -6865,8 +6224,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sony MDR-CD900ST",
@@ -6945,8 +6304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K501",
@@ -7025,8 +6384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -7065,8 +6424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -7105,8 +6464,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -7185,8 +6544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T09:47:34.460Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -7225,8 +6584,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -7265,8 +6624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio E3",
@@ -7345,8 +6704,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -7385,8 +6744,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -7425,8 +6784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -7465,8 +6824,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Edition XS",
@@ -7505,8 +6864,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -7545,8 +6904,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -7585,8 +6944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Moondrop Blessing 3",
@@ -7625,8 +6984,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -7665,8 +7024,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 540 Reference II",
@@ -7705,8 +7064,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -7745,8 +7104,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser IE 600",
@@ -7785,8 +7144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Technics EAH-AZ100",
@@ -7825,8 +7184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -7865,8 +7224,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -7905,8 +7264,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -7945,8 +7304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -8025,8 +7384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -8065,8 +7424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -8105,8 +7464,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio Noire X",
@@ -8145,8 +7504,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -8185,8 +7544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -8225,8 +7584,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -8265,8 +7624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Edition XS",
@@ -8305,8 +7664,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -8345,8 +7704,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -8385,8 +7744,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -8425,8 +7784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 540 Reference II",
@@ -8465,8 +7824,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-27T10:46:08.110Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -8505,8 +7864,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser IE 600",
@@ -8585,8 +7944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -8625,8 +7984,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -8665,8 +8024,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -8705,8 +8064,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -8785,8 +8144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -8825,8 +8184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -8865,8 +8224,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio Noire X",
@@ -8945,8 +8304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T09:47:34.460Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -8985,8 +8344,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Arya Stealth",
@@ -9065,8 +8424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -9105,8 +8464,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -9145,8 +8504,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -9185,8 +8544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 540 Reference II",
@@ -9265,8 +8624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Technics EAH-AZ100",
@@ -9305,8 +8664,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -9345,8 +8704,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -9385,8 +8744,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -9425,8 +8784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -9505,8 +8864,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -9545,8 +8904,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -9585,8 +8944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -9625,8 +8984,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-04T03:30:59.313Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -9745,8 +9104,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -9785,8 +9144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -9825,8 +9184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Neumann NDH 30",
@@ -9865,8 +9224,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 540 Reference II",
@@ -9945,8 +9304,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Technics EAH-AZ100",
@@ -9985,8 +9344,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -10025,8 +9384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X65",
@@ -10065,8 +9424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -10185,8 +9544,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -10225,8 +9584,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -10265,8 +9624,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -10425,8 +9784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Marshall Middleton II",
@@ -10545,8 +9904,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-10T10:17:42.511Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Technics EAH-AZ100",
@@ -10585,8 +9944,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -10785,8 +10144,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bose SoundLink Max",
@@ -10825,8 +10184,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-05T11:05:31.635Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -10865,8 +10224,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "HIFIMAN Ananda Nano",
@@ -10985,8 +10344,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -11025,8 +10384,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Technics EAH-AZ100",
@@ -11065,8 +10424,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Austrian Audio Hi-X60",
@@ -11425,8 +10784,8 @@
       "fxEffectiveDate": "2026-12-29",
       "firstSeenAt": "2026-12-15T22:02:15.386Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sennheiser HD 800 S",
@@ -13935,8 +13294,8 @@
       ],
       "firstSeenAt": "2026-12-20T08:40:19.070Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K702",
@@ -13965,8 +13324,8 @@
       ],
       "firstSeenAt": "2026-11-01T09:36:50.527Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Audio-Technica ATH-M70x",
@@ -13993,8 +13352,8 @@
       ],
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -14004,9 +13363,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2445083100-beyerdynamic-dt-1990-pro-mk1-nooit-gebruikt",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2445083100-beyerdynamic-dt-1990-pro-nooit-gebruikt",
       "query": "Beyerdynamic DT 1990 PRO",
-      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -14027,15 +13386,15 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-23",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-11-25T11:39:17.520Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
+      "firstSeenAt": "2026-12-28T10:14:39.634Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -14064,8 +13423,8 @@
       ],
       "firstSeenAt": "2026-11-30T12:08:59.843Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 900 PRO X",
@@ -14146,25 +13505,36 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2475589392-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480138164-bowers-wilkins-pi8-in-ear-oortjes-blauw",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
+      "locationEvidence": "SELLER_LOCATION",
       "verifiedAt": null,
-      "http": 200,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-10T17:11:22.463Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -14277,6 +13647,88 @@
       ],
       "firstSeenAt": "2026-11-05T09:47:22.067Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "HIFIMAN Arya Stealth",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479556488-hifiman-arya-stealth-nieuwstaat-met-garantie",
+      "query": "HIFIMAN Arya Stealth",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-22T09:27:14.099Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
+      "model": "HIFIMAN Edition XS",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480071689-hifiman-edition-xs-planar-hoofdtelefoon-z-g-a-n",
+      "query": "HIFIMAN Edition XS",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -14305,8 +13757,8 @@
       ],
       "firstSeenAt": "2026-11-20T10:22:47.784Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -14316,9 +13768,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478318778-jbl-charge-6-zwart",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480592680-jbl-charge-6-camouflage",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-29T09:56:00.711Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -14326,7 +13778,7 @@
       "verifiedAt": null,
       "verificationState": "RECHECK_HTTP_403",
       "http": 403,
-      "condition": "B-STOCK",
+      "condition": "NEW",
       "pricePln": null,
       "originalPrice": null,
       "currency": null,
@@ -14339,15 +13791,15 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-28",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-19T08:26:58.560Z",
-      "lastSeenAt": "2026-12-29T14:55:56.000Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
+      "firstSeenAt": "2026-12-26T08:57:58.121Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
     },
     {
       "model": "Marshall Middleton II",
@@ -14398,9 +13850,50 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2439597586-neumann-ndh-30-studio-hoofdtelefoon-zo-goed-als-nieuw",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2441528598-neumann-ndh-30-professionele-studio-hoofdtelefoon",
       "query": "Neumann NDH 30",
-      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-10-12T00:44:17.767Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
+      "model": "Noble FoKus Prestige Encore",
+      "category": "TWS",
+      "quality": "A",
+      "fit": 4,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2450491518-noble-fokus-prestige-encore",
+      "query": "Noble FoKus Prestige Encore",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -14421,15 +13914,15 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-23",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-10-12T00:44:17.767Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
+      "firstSeenAt": "2026-10-11T16:26:06.671Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
     },
     {
       "model": "Noble FoKus REX5",
@@ -14460,6 +13953,47 @@
       "retained": true
     },
     {
+      "model": "Sennheiser HD 540 Reference II",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477596671-sennheiser-hd-540-reference-ii-hoofdtelefoon",
+      "query": "HD 540 Reference II",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "USED",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-16T13:42:10.220Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
       "model": "Sennheiser HD 800",
       "category": "Open",
       "quality": "UNRATED",
@@ -14467,25 +14001,36 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2448754487-sennheiser-hd-800-hoofdtelefoon-met-hdvd-800-versterker",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2459221634-sennheiser-hdvd-800-hoofdtelefoonversterker-hd-800",
       "query": "Sennheiser HD 800",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": 200,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-10-13T09:41:39.213Z",
-      "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "firstSeenAt": "2026-10-30T08:53:45.117Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -14544,8 +14089,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sony MDR-M1",
@@ -14600,8 +14145,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K501",
@@ -14686,8 +14231,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 1990 PRO",
@@ -14697,9 +14242,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477787900-beyerdynamic-dt-1990-pro-zwart-250-ohm-aangeboden",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2473080452-beyerdynamic-dt-1990-pro-dekoni-velours-pads",
       "query": "Beyerdynamic DT 1990 PRO",
-      "discoveredAt": "2026-12-21T09:31:11.755Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -14720,15 +14265,15 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-18",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-17T08:47:13.939Z",
-      "lastSeenAt": "2026-12-21T15:00:06.767Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
+      "firstSeenAt": "2026-12-04T03:30:59.313Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -14858,28 +14403,30 @@
       "category": "TWS",
       "quality": "A-",
       "fit": 4,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11241254185-bowers-wilkins-pi8-black?referrer=catalog",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2475589392-bowers-wilkins-pi8-in-ear-oordopjes-zo-goed-als-nieuw",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": null,
+      "http": 200,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-17T08:47:13.939Z",
+      "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -14979,6 +14526,47 @@
       ],
       "firstSeenAt": "2026-12-25T09:24:51.853Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "HIFIMAN Arya Stealth",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482190658-hifiman-arya-stealth-3-maanden-oud",
+      "query": "HIFIMAN Arya Stealth",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-30T09:46:15.754Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
       "researchFreshness": "SCAN_OBSERVED",
       "retained": false
     },
@@ -15007,8 +14595,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -15018,9 +14606,50 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479758184-jbl-charge-6-in-uitstekende-staat",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480605427-jbl-charge-6-donkerblauw",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-29T09:56:00.711Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-29",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-26T08:57:58.121Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
+      "model": "Neumann NDH 30",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2479951064-neumann-ndh-30-open-ear-studio-headphone-nieuwstaat",
+      "query": "Neumann NDH 30",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -15041,43 +14670,45 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-28",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-23T09:00:58.029Z",
-      "lastSeenAt": "2026-12-29T14:55:56.000Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
     },
     {
       "model": "Sennheiser HD 800",
       "category": "Open",
       "quality": "UNRATED",
       "fit": null,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/10532582014-thick-braided-xlr-cable-xlr-adaptor-set-sennheiser-hd800-cable?referrer=catalog",
-      "query": "Sennheiser HD800",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2448754487-sennheiser-hd-800-hoofdtelefoon-met-hdvd-800-versterker",
+      "query": "Sennheiser HD 800",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": null,
+      "http": 200,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-10-28T08:54:59.572Z",
+      "firstSeenAt": "2026-10-13T09:41:39.213Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Sony MDR-CD900ST",
@@ -15132,8 +14763,8 @@
       ],
       "firstSeenAt": "2026-10-21T07:56:54.359Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "AKG K501",
@@ -15229,8 +14860,49 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Beyerdynamic DT 1990 PRO",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2445083100-beyerdynamic-dt-1990-pro-mk1-nooit-gebruikt",
+      "query": "Beyerdynamic DT 1990 PRO",
+      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-23",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-11-25T11:39:17.520Z",
+      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Beyerdynamic DT 880",
@@ -15281,7 +14953,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/9525964209-sluchawki-dokanalowe-bowerswilkins-pi8-anc-czarny?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11241254185-bowers-wilkins-pi8-black?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
@@ -15296,10 +14968,10 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-10-11T16:26:06.671Z",
+      "firstSeenAt": "2026-12-17T08:47:13.939Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Dan Clark Audio AEON 2 Noire",
@@ -15395,8 +15067,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -15406,9 +15078,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481075848-jbl-charge-6",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481515236-jbl-charge-6",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-29T09:56:00.711Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -15429,13 +15101,54 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-28",
+      "fxEffectiveDate": "2026-12-29",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-27T09:18:46.342Z",
-      "lastSeenAt": "2026-12-29T14:55:56.000Z",
+      "firstSeenAt": "2026-12-28T10:14:39.634Z",
+      "lastSeenAt": "2026-12-30T14:15:22.901Z",
+      "researchFreshness": "SCAN_OBSERVED",
+      "retained": false
+    },
+    {
+      "model": "Neumann NDH 30",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2439597586-neumann-ndh-30-studio-hoofdtelefoon-zo-goed-als-nieuw",
+      "query": "Neumann NDH 30",
+      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-23",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-10-12T00:44:17.767Z",
+      "lastSeenAt": "2026-12-26T12:54:09.536Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15444,28 +15157,26 @@
       "category": "Open",
       "quality": "UNRATED",
       "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2480939461-gebalanceerde-hoofdtelefoonkabel-3-5m-xlr4-hd800",
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/10532582014-thick-braided-xlr-cable-xlr-adaptor-set-sennheiser-hd800-cable?referrer=catalog",
       "query": "Sennheiser HD800",
-      "discoveredAt": "2026-12-29T09:56:00.711Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
       "verifiedAt": null,
-      "http": 200,
+      "http": null,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-27T09:18:46.342Z",
-      "lastSeenAt": "2026-12-29T09:56:00.711Z",
+      "firstSeenAt": "2026-10-28T08:54:59.572Z",
+      "lastSeenAt": "2026-12-30T09:46:15.754Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15494,8 +15205,8 @@
       ],
       "firstSeenAt": "2026-11-04T09:44:26.654Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Audio-Technica ATH-M70x",
@@ -15522,8 +15233,49 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Beyerdynamic DT 1990 PRO",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2477787900-beyerdynamic-dt-1990-pro-zwart-250-ohm-aangeboden",
+      "query": "Beyerdynamic DT 1990 PRO",
+      "discoveredAt": "2026-12-21T09:31:11.755Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-18",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-17T08:47:13.939Z",
+      "lastSeenAt": "2026-12-21T15:00:06.767Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -15533,7 +15285,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/9687553745-bowers-wilkins-pi8-hojre-side?referrer=catalog",
+      "url": "https://www.vinted.pl/items/9525964209-sluchawki-dokanalowe-bowerswilkins-pi8-anc-czarny?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
@@ -15550,8 +15302,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Focal Clear MG",
@@ -15602,17 +15354,17 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481083887-jbl-charge-6-nieuw-in-doos",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478318778-jbl-charge-6-zwart",
       "query": "JBL Charge 6",
       "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
+      "locationEvidence": "SELLER_LOCATION",
       "verifiedAt": null,
       "verificationState": "RECHECK_HTTP_403",
       "http": 403,
-      "condition": "NEW",
+      "condition": "B-STOCK",
       "pricePln": null,
       "originalPrice": null,
       "currency": null,
@@ -15630,7 +15382,7 @@
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-27T09:18:46.342Z",
+      "firstSeenAt": "2026-12-19T08:26:58.560Z",
       "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -15640,25 +15392,27 @@
       "category": "Open",
       "quality": "UNRATED",
       "fit": null,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11287518239-sennheiser-horlurar-hd-800-s?referrer=catalog",
-      "query": "Sennheiser HD 800",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2480939461-gebalanceerde-hoofdtelefoonkabel-3-5m-xlr4-hd800",
+      "query": "Sennheiser HD800",
       "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": null,
+      "http": 200,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-25T09:24:51.853Z",
+      "firstSeenAt": "2026-12-27T09:18:46.342Z",
       "lastSeenAt": "2026-12-29T09:56:00.711Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -15688,8 +15442,8 @@
       ],
       "firstSeenAt": "2026-10-12T08:10:00.085Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Audio-Technica ATH-M70x",
@@ -15716,8 +15470,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -15727,7 +15481,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/9763242750-bowers-wilkins-pi8-uusiavaamatontakuu?referrer=catalog",
+      "url": "https://www.vinted.pl/items/9687553745-bowers-wilkins-pi8-hojre-side?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
@@ -15744,8 +15498,8 @@
       ],
       "firstSeenAt": "2026-10-11T16:26:06.671Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "JBL Charge 6",
@@ -15755,25 +15509,36 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481330669-jbl-charge-6-bluetooth-speaker-goede-staat",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479758184-jbl-charge-6-in-uitstekende-staat",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-28T10:14:39.634Z",
+      "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": 200,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-28",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-28T10:14:39.634Z",
-      "lastSeenAt": "2026-12-28T10:14:39.634Z",
+      "firstSeenAt": "2026-12-23T09:00:58.029Z",
+      "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15785,9 +15550,9 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/10843844124-cablu-de-casti-soulwit-pentru-sennheiser-hd800hd800shd820?referrer=catalog",
-      "query": "Sennheiser HD800",
-      "discoveredAt": "2026-12-28T10:14:39.634Z",
+      "url": "https://www.vinted.pl/items/11287518239-sennheiser-horlurar-hd-800-s?referrer=catalog",
+      "query": "Sennheiser HD 800",
+      "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
@@ -15800,8 +15565,8 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-11-20T10:22:47.784Z",
-      "lastSeenAt": "2026-12-28T10:14:39.634Z",
+      "firstSeenAt": "2026-12-25T09:24:51.853Z",
+      "lastSeenAt": "2026-12-29T09:56:00.711Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15858,47 +15623,34 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
       "category": "TWS",
       "quality": "A-",
       "fit": 4,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2470894863-bowers-wilkins-pi8",
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/9763242750-bowers-wilkins-pi8-uusiavaamatontakuu?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-29T09:56:00.711Z",
+      "discoveredAt": "2026-12-30T09:46:15.754Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
-      "condition": "B-STOCK",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
+      "http": null,
       "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-28",
       "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-11-28T10:47:08.112Z",
-      "lastSeenAt": "2026-12-29T14:55:56.000Z",
+      "firstSeenAt": "2026-10-11T16:26:06.671Z",
+      "lastSeenAt": "2026-12-30T09:46:15.754Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15910,9 +15662,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480189200-jbl-charge-6-nieuw",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481075848-jbl-charge-6",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -15933,13 +15685,13 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-23",
+      "fxEffectiveDate": "2026-12-28",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "firstSeenAt": "2026-12-27T09:18:46.342Z",
+      "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -15951,9 +15703,9 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/11051222886-sennheiser-hd-800-s-hovedtelefoner-og-hdv-820-forstaerker?referrer=catalog",
-      "query": "Sennheiser HD 800",
-      "discoveredAt": "2026-12-27T09:18:46.342Z",
+      "url": "https://www.vinted.pl/items/10843844124-cablu-de-casti-soulwit-pentru-sennheiser-hd800hd800shd820?referrer=catalog",
+      "query": "Sennheiser HD800",
+      "discoveredAt": "2026-12-28T10:14:39.634Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
@@ -15966,8 +15718,8 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-03T00:58:46.976Z",
-      "lastSeenAt": "2026-12-27T09:18:46.342Z",
+      "firstSeenAt": "2026-11-20T10:22:47.784Z",
+      "lastSeenAt": "2026-12-28T10:14:39.634Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16024,8 +15776,8 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
@@ -16035,13 +15787,13 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2481847403-bowers-wilkins-pi8-draadloze-oordopjes-midnight-blue",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2470894863-bowers-wilkins-pi8",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
+      "locationEvidence": "LOCAL_MARKETPLACE",
       "verifiedAt": null,
       "verificationState": "RECHECK_HTTP_403",
       "http": 403,
@@ -16063,7 +15815,7 @@
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-29T09:56:00.711Z",
+      "firstSeenAt": "2026-11-28T10:47:08.112Z",
       "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -16076,13 +15828,13 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480591992-jbl-charge-6-zwart",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481083887-jbl-charge-6-nieuw-in-doos",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
+      "locationEvidence": "LOCAL_MARKETPLACE",
       "verifiedAt": null,
       "verificationState": "RECHECK_HTTP_403",
       "http": 403,
@@ -16099,13 +15851,13 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-23",
+      "fxEffectiveDate": "2026-12-28",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-26T08:57:58.121Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "firstSeenAt": "2026-12-27T09:18:46.342Z",
+      "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16114,39 +15866,26 @@
       "category": "Open",
       "quality": "UNRATED",
       "fit": null,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2479324643-forza-audioworks-noir-hybrid-verzilverd-sennheiser-hd-800-2m",
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/11051222886-sennheiser-hd-800-s-hovedtelefoner-og-hdv-820-forstaerker?referrer=catalog",
       "query": "Sennheiser HD 800",
-      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "discoveredAt": "2026-12-27T09:18:46.342Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
-      "condition": "B-STOCK",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
+      "http": null,
       "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-23",
       "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "firstSeenAt": "2026-12-03T00:58:46.976Z",
+      "lastSeenAt": "2026-12-27T09:18:46.342Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16203,34 +15942,47 @@
       ],
       "firstSeenAt": "2026-10-12T00:44:17.767Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "model": "Bowers & Wilkins Pi8",
       "category": "TWS",
       "quality": "A-",
       "fit": 4,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11047305727-bowers-wilkins-pi8-blue?referrer=catalog",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2481847403-bowers-wilkins-pi8-draadloze-oordopjes-midnight-blue",
       "query": "Bowers & Wilkins Pi8",
-      "discoveredAt": "2026-12-28T10:14:39.634Z",
+      "discoveredAt": "2026-12-29T09:56:00.711Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
       "verifiedAt": null,
-      "http": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-28",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-01T19:49:40.798Z",
-      "lastSeenAt": "2026-12-28T10:14:39.634Z",
+      "firstSeenAt": "2026-12-29T09:56:00.711Z",
+      "lastSeenAt": "2026-12-29T14:55:56.000Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16239,20 +15991,50 @@
       "category": "Głośniki BT",
       "quality": "B+",
       "fit": 3,
-      "sourceId": "olx-pl",
-      "source": "OLX",
-      "region": "Polska",
-      "url": "https://www.olx.pl/d/oferta/puste-pudelko-po-jbl-charge-6-CID628-ID1dtoJC.html?search_reason=search%7Corganic",
-      "query": "JBL Charge 6 używane",
-      "discoveredAt": "2026-12-14T17:55:16.025Z",
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2481330669-jbl-charge-6-bluetooth-speaker-goede-staat",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-28T10:14:39.634Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Polska",
+      "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_202",
-      "http": 202,
-      "condition": "NEW",
+      "http": 200,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-12-28T10:14:39.634Z",
+      "lastSeenAt": "2026-12-28T10:14:39.634Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Sennheiser HD 800",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/audiokabels-en-televisiekabels/m2479324643-forza-audioworks-noir-hybrid-verzilverd-sennheiser-hd-800-2m",
+      "query": "Sennheiser HD 800",
+      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
       "pricePln": null,
       "originalPrice": null,
       "currency": null,
@@ -16270,38 +16052,8 @@
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-11-29T12:43:16.007Z",
-      "lastSeenAt": "2026-12-25T22:48:19.701Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Sennheiser HD 800",
-      "category": "Open",
-      "quality": "UNRATED",
-      "fit": null,
-      "sourceId": "kleinanzeigen-de",
-      "source": "Kleinanzeigen",
-      "region": "UE",
-      "url": "https://www.kleinanzeigen.de/s-anzeige/suche-sennheiser-hd-800-kopfhoerer/3583442346-172-1764",
-      "query": "Sennheiser HD 800 gebraucht",
-      "discoveredAt": "2026-12-25T09:24:51.853Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Niemcy",
-      "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
-      "verifiedAt": null,
-      "http": 200,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-12-25T09:24:51.853Z",
-      "lastSeenAt": "2026-12-25T09:24:51.853Z",
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-26T12:54:09.536Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16369,7 +16121,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/11121737460-sluchatka-bowers-wilkins-pi8-dove-white?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11047305727-bowers-wilkins-pi8-blue?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-28T10:14:39.634Z",
       "status": "UNVERIFIED LEAD",
@@ -16384,7 +16136,7 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-07T11:59:13.766Z",
+      "firstSeenAt": "2026-12-01T19:49:40.798Z",
       "lastSeenAt": "2026-12-28T10:14:39.634Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -16397,13 +16149,13 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475530152-jbl-charge-6-draagbare-bluetooth-speaker-nieuw-in-doos",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480189200-jbl-charge-6-nieuw",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-25T09:24:51.853Z",
+      "discoveredAt": "2026-12-26T08:57:58.121Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "LOCAL_MARKETPLACE",
+      "locationEvidence": "SELLER_LOCATION",
       "verifiedAt": null,
       "verificationState": "RECHECK_HTTP_403",
       "http": 403,
@@ -16425,8 +16177,8 @@
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-10T17:11:22.463Z",
-      "lastSeenAt": "2026-12-25T13:37:13.338Z",
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-26T12:54:09.536Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16435,26 +16187,28 @@
       "category": "Open",
       "quality": "UNRATED",
       "fit": null,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/8491029487-sennheiser-hd800-horlurar?referrer=catalog",
-      "query": "Sennheiser HD800",
-      "discoveredAt": "2026-12-24T09:14:01.557Z",
+      "sourceId": "kleinanzeigen-de",
+      "source": "Kleinanzeigen",
+      "region": "UE",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/suche-sennheiser-hd-800-kopfhoerer/3583442346-172-1764",
+      "query": "Sennheiser HD 800 gebraucht",
+      "discoveredAt": "2026-12-25T09:24:51.853Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "country": "Niemcy",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": null,
+      "http": 200,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-10-12T12:20:37.872Z",
-      "lastSeenAt": "2026-12-24T09:14:01.557Z",
+      "firstSeenAt": "2026-12-25T09:24:51.853Z",
+      "lastSeenAt": "2026-12-25T09:24:51.853Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16522,6 +16276,131 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
+      "url": "https://www.vinted.pl/items/11121737460-sluchatka-bowers-wilkins-pi8-dove-white?referrer=catalog",
+      "query": "Bowers & Wilkins Pi8",
+      "discoveredAt": "2026-12-28T10:14:39.634Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-12-07T11:59:13.766Z",
+      "lastSeenAt": "2026-12-28T10:14:39.634Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "JBL Charge 6",
+      "category": "Głośniki BT",
+      "quality": "B+",
+      "fit": 3,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480591992-jbl-charge-6-zwart",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-26T08:57:58.121Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-23",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-26T08:57:58.121Z",
+      "lastSeenAt": "2026-12-26T12:54:09.536Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Sennheiser HD 800",
+      "category": "Open",
+      "quality": "UNRATED",
+      "fit": null,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/8491029487-sennheiser-hd800-horlurar?referrer=catalog",
+      "query": "Sennheiser HD800",
+      "discoveredAt": "2026-12-24T09:14:01.557Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-10-12T12:20:37.872Z",
+      "lastSeenAt": "2026-12-24T09:14:01.557Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Technics EAH-AZ100",
+      "category": "TWS",
+      "quality": "A",
+      "fit": 3,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/10983062386-elado-technics-eah-az100-vezetek-nelkuli-fulhallgato?referrer=catalog",
+      "query": "Technics EAH-AZ100",
+      "discoveredAt": "2026-12-27T09:18:46.342Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-11-27T11:18:46.675Z",
+      "lastSeenAt": "2026-12-27T09:18:46.342Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Bowers & Wilkins Pi8",
+      "category": "TWS",
+      "quality": "A-",
+      "fit": 4,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
       "url": "https://www.vinted.pl/items/11249253179-bowers-wilkins-pi8-mclaren-edition?referrer=catalog",
       "query": "Bowers & Wilkins Pi8",
       "discoveredAt": "2026-12-27T09:18:46.342Z",
@@ -16547,19 +16426,19 @@
       "category": "Głośniki BT",
       "quality": "B+",
       "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475229074-jbl-charge-6-rode-draagbare-bluetooth-speaker-nieuw",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-24T09:14:01.557Z",
+      "sourceId": "olx-pl",
+      "source": "OLX",
+      "region": "Polska",
+      "url": "https://www.olx.pl/d/oferta/puste-pudelko-po-jbl-charge-6-CID628-ID1dtoJC.html?search_reason=search%7Corganic",
+      "query": "JBL Charge 6 używane",
+      "discoveredAt": "2026-12-14T17:55:16.025Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
+      "country": "Polska",
       "locationEvidence": "LOCAL_MARKETPLACE",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
+      "verificationState": "RECHECK_HTTP_202",
+      "http": 202,
       "condition": "NEW",
       "pricePln": null,
       "originalPrice": null,
@@ -16578,8 +16457,8 @@
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-09T15:22:34.165Z",
-      "lastSeenAt": "2026-12-24T13:43:46.820Z",
+      "firstSeenAt": "2026-11-29T12:43:16.007Z",
+      "lastSeenAt": "2026-12-25T22:48:19.701Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16632,7 +16511,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/10983062386-elado-technics-eah-az100-vezetek-nelkuli-fulhallgato?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11155008821-bezdratova-sluchatka-technics-eah-az100-cerna?referrer=catalog",
       "query": "Technics EAH-AZ100",
       "discoveredAt": "2026-12-27T09:18:46.342Z",
       "status": "UNVERIFIED LEAD",
@@ -16647,7 +16526,7 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-11-27T11:18:46.675Z",
+      "firstSeenAt": "2026-12-10T17:11:22.463Z",
       "lastSeenAt": "2026-12-27T09:18:46.342Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -16688,25 +16567,36 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479498015-ruilen-voor-een-gebruikte-charge-6-of-een-xtreme-3",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475530152-jbl-charge-6-draagbare-bluetooth-speaker-nieuw-in-doos",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-24T09:14:01.557Z",
+      "discoveredAt": "2026-12-25T09:24:51.853Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": 200,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-23",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-22T09:27:14.099Z",
-      "lastSeenAt": "2026-12-24T09:14:01.557Z",
+      "firstSeenAt": "2026-12-10T17:11:22.463Z",
+      "lastSeenAt": "2026-12-25T13:37:13.338Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16718,7 +16608,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/11155008821-bezdratova-sluchatka-technics-eah-az100-cerna?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11293894663-casti-wireless-technics-eah-az100-argintii?referrer=catalog",
       "query": "Technics EAH-AZ100",
       "discoveredAt": "2026-12-27T09:18:46.342Z",
       "status": "UNVERIFIED LEAD",
@@ -16733,7 +16623,7 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-10T17:11:22.463Z",
+      "firstSeenAt": "2026-12-23T09:00:58.029Z",
       "lastSeenAt": "2026-12-27T09:18:46.342Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
@@ -16774,25 +16664,36 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480251230-jbl-charge-6-bluetooth-speaker",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2475229074-jbl-charge-6-rode-draagbare-bluetooth-speaker-nieuw",
       "query": "JBL Charge 6",
       "discoveredAt": "2026-12-24T09:14:01.557Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
-      "verificationState": "SELLER_PRICE_NOT_READABLE",
-      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "http": 200,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
       "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-23",
       "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-24T09:14:01.557Z",
-      "lastSeenAt": "2026-12-24T09:14:01.557Z",
+      "firstSeenAt": "2026-12-09T15:22:34.165Z",
+      "lastSeenAt": "2026-12-24T13:43:46.820Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16804,7 +16705,7 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/11293894663-casti-wireless-technics-eah-az100-argintii?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11295599704-casti-technics-eah-az100?referrer=catalog",
       "query": "Technics EAH-AZ100",
       "discoveredAt": "2026-12-27T09:18:46.342Z",
       "status": "UNVERIFIED LEAD",
@@ -16860,105 +16761,25 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478229323-jbl-charge-6-draagbare-bluetooth-speaker-nieuw-geseald",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479498015-ruilen-voor-een-gebruikte-charge-6-of-een-xtreme-3",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-23T09:00:58.029Z",
+      "discoveredAt": "2026-12-24T09:14:01.557Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
-      "condition": "NEW",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
-      "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-22",
-      "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
-      ],
-      "firstSeenAt": "2026-12-19T08:26:58.560Z",
-      "lastSeenAt": "2026-12-23T13:38:11.305Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Technics EAH-AZ100",
-      "category": "TWS",
-      "quality": "A",
-      "fit": 3,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11295599704-casti-technics-eah-az100?referrer=catalog",
-      "query": "Technics EAH-AZ100",
-      "discoveredAt": "2026-12-27T09:18:46.342Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
+      "http": 200,
       "availability": null,
       "redTeam": [
         "SELLER_NOT_VERIFIED",
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-23T09:00:58.029Z",
-      "lastSeenAt": "2026-12-27T09:18:46.342Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "JBL Charge 6",
-      "category": "Głośniki BT",
-      "quality": "B+",
-      "fit": 3,
-      "sourceId": "marktplaats-nl",
-      "source": "Marktplaats",
-      "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2474540579-nieuwe-jbl-charge-6-draagbare-bluetooth-speaker",
-      "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-19T08:26:58.560Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "country": "Holandia",
-      "locationEvidence": "SELLER_LOCATION",
-      "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
-      "condition": "NEW",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
-      "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-18",
-      "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
-      ],
-      "firstSeenAt": "2026-12-08T13:37:55.734Z",
-      "lastSeenAt": "2026-12-19T11:56:05.449Z",
+      "firstSeenAt": "2026-12-22T09:27:14.099Z",
+      "lastSeenAt": "2026-12-24T09:14:01.557Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -16998,36 +16819,25 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2476104536-jbl-charge-6-red-bluetooth-speaker",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2480251230-jbl-charge-6-bluetooth-speaker",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-19T08:26:58.560Z",
+      "discoveredAt": "2026-12-24T09:14:01.557Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
       "locationEvidence": "LOCAL_MARKETPLACE",
+      "verificationState": "SELLER_PRICE_NOT_READABLE",
+      "lastVerificationFailure": "SELLER_PRICE_NOT_READABLE",
       "verifiedAt": null,
-      "verificationState": "RECHECK_HTTP_403",
-      "http": 403,
-      "condition": "B-STOCK",
-      "pricePln": null,
-      "originalPrice": null,
-      "currency": null,
+      "http": 200,
       "availability": null,
-      "priceBasis": null,
-      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
-      "shippingRate": null,
-      "shippingCurrency": null,
-      "shippingRatePln": null,
-      "itemPlusShippingPln": null,
-      "shippingSource": null,
-      "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-18",
       "redTeam": [
-        "REVERIFY_REQUIRED",
-        "NO_LANDED_COST"
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-12T17:14:44.285Z",
-      "lastSeenAt": "2026-12-19T11:56:05.449Z",
+      "firstSeenAt": "2026-12-24T09:14:01.557Z",
+      "lastSeenAt": "2026-12-24T09:14:01.557Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -17080,9 +16890,9 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2472031301-te-koop-jbl-charge-6",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2478229323-jbl-charge-6-draagbare-bluetooth-speaker-nieuw-geseald",
       "query": "JBL Charge 6",
-      "discoveredAt": "2026-12-18T08:41:35.924Z",
+      "discoveredAt": "2026-12-23T09:00:58.029Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "country": "Holandia",
@@ -17103,13 +16913,13 @@
       "itemPlusShippingPln": null,
       "shippingSource": null,
       "fxSource": "NBP_TABLE_A",
-      "fxEffectiveDate": "2026-12-17",
+      "fxEffectiveDate": "2026-12-22",
       "redTeam": [
         "REVERIFY_REQUIRED",
         "NO_LANDED_COST"
       ],
-      "firstSeenAt": "2026-12-01T19:49:40.798Z",
-      "lastSeenAt": "2026-12-18T12:34:15.700Z",
+      "firstSeenAt": "2026-12-19T08:26:58.560Z",
+      "lastSeenAt": "2026-12-23T13:38:11.305Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -17162,6 +16972,213 @@
       "sourceId": "marktplaats-nl",
       "source": "Marktplaats",
       "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2474540579-nieuwe-jbl-charge-6-draagbare-bluetooth-speaker",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-19T08:26:58.560Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-18",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-08T13:37:55.734Z",
+      "lastSeenAt": "2026-12-19T11:56:05.449Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Technics EAH-AZ100",
+      "category": "TWS",
+      "quality": "A",
+      "fit": 3,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/11249956938-casti-wireless-technics-eah-az100-argintii?referrer=catalog",
+      "query": "Technics EAH-AZ100",
+      "discoveredAt": "2026-12-22T09:27:14.099Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-12-18T08:41:35.924Z",
+      "lastSeenAt": "2026-12-22T09:27:14.099Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "JBL Charge 6",
+      "category": "Głośniki BT",
+      "quality": "B+",
+      "fit": 3,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2476104536-jbl-charge-6-red-bluetooth-speaker",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-19T08:26:58.560Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "LOCAL_MARKETPLACE",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "B-STOCK",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-18",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-12T17:14:44.285Z",
+      "lastSeenAt": "2026-12-19T11:56:05.449Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Technics EAH-AZ100",
+      "category": "TWS",
+      "quality": "A",
+      "fit": 3,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/11276757266-sluchawki-technics-eah-az100-granatowe-pudelko?referrer=catalog",
+      "query": "Technics EAH-AZ100",
+      "discoveredAt": "2026-12-21T09:31:11.755Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-12-21T09:31:11.755Z",
+      "lastSeenAt": "2026-12-21T09:31:11.755Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "JBL Charge 6",
+      "category": "Głośniki BT",
+      "quality": "B+",
+      "fit": 3,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2472031301-te-koop-jbl-charge-6",
+      "query": "JBL Charge 6",
+      "discoveredAt": "2026-12-18T08:41:35.924Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "country": "Holandia",
+      "locationEvidence": "SELLER_LOCATION",
+      "verifiedAt": null,
+      "verificationState": "RECHECK_HTTP_403",
+      "http": 403,
+      "condition": "NEW",
+      "pricePln": null,
+      "originalPrice": null,
+      "currency": null,
+      "availability": null,
+      "priceBasis": null,
+      "shippingToPoland": "PL_SHIPPING_UNKNOWN",
+      "shippingRate": null,
+      "shippingCurrency": null,
+      "shippingRatePln": null,
+      "itemPlusShippingPln": null,
+      "shippingSource": null,
+      "fxSource": "NBP_TABLE_A",
+      "fxEffectiveDate": "2026-12-17",
+      "redTeam": [
+        "REVERIFY_REQUIRED",
+        "NO_LANDED_COST"
+      ],
+      "firstSeenAt": "2026-12-01T19:49:40.798Z",
+      "lastSeenAt": "2026-12-18T12:34:15.700Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "Technics EAH-AZ100",
+      "category": "TWS",
+      "quality": "A",
+      "fit": 3,
+      "sourceId": "vinted-pl",
+      "source": "Vinted",
+      "region": "Polska",
+      "url": "https://www.vinted.pl/items/11279705151-technics-eah-az100-premium-vezetek-nelkuli-fulhallgato?referrer=catalog",
+      "query": "Technics EAH-AZ100",
+      "discoveredAt": "2026-12-21T09:31:11.755Z",
+      "status": "UNVERIFIED LEAD",
+      "evidence": "ITEM_URL_OR_ANCHOR",
+      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
+      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
+      "verifiedAt": null,
+      "http": null,
+      "availability": null,
+      "redTeam": [
+        "SELLER_NOT_VERIFIED",
+        "AVAILABILITY_UNKNOWN",
+        "SHIPPING_UNKNOWN"
+      ],
+      "firstSeenAt": "2026-12-21T09:31:11.755Z",
+      "lastSeenAt": "2026-12-21T09:31:11.755Z",
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
+    },
+    {
+      "model": "JBL Charge 6",
+      "category": "Głośniki BT",
+      "quality": "B+",
+      "fit": 3,
+      "sourceId": "marktplaats-nl",
+      "source": "Marktplaats",
+      "region": "UE",
       "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2473554102-jbl-charge-6-draagbare-bluetooth-speaker-nieuw",
       "query": "JBL Charge 6",
       "discoveredAt": "2026-12-18T08:41:35.924Z",
@@ -17203,9 +17220,9 @@
       "sourceId": "vinted-pl",
       "source": "Vinted",
       "region": "Polska",
-      "url": "https://www.vinted.pl/items/11249956938-casti-wireless-technics-eah-az100-argintii?referrer=catalog",
+      "url": "https://www.vinted.pl/items/11161471261-eah-az100?referrer=catalog",
       "query": "Technics EAH-AZ100",
-      "discoveredAt": "2026-12-22T09:27:14.099Z",
+      "discoveredAt": "2026-12-19T08:26:58.560Z",
       "status": "UNVERIFIED LEAD",
       "evidence": "ITEM_URL_OR_ANCHOR",
       "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
@@ -17218,8 +17235,8 @@
         "AVAILABILITY_UNKNOWN",
         "SHIPPING_UNKNOWN"
       ],
-      "firstSeenAt": "2026-12-18T08:41:35.924Z",
-      "lastSeenAt": "2026-12-22T09:27:14.099Z",
+      "firstSeenAt": "2026-12-10T17:11:22.463Z",
+      "lastSeenAt": "2026-12-19T08:26:58.560Z",
       "researchFreshness": "RECHECK_REQUIRED",
       "retained": true
     },
@@ -17265,90 +17282,6 @@
       "retained": true
     },
     {
-      "model": "Technics EAH-AZ100",
-      "category": "TWS",
-      "quality": "A",
-      "fit": 3,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11276757266-sluchawki-technics-eah-az100-granatowe-pudelko?referrer=catalog",
-      "query": "Technics EAH-AZ100",
-      "discoveredAt": "2026-12-21T09:31:11.755Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-12-21T09:31:11.755Z",
-      "lastSeenAt": "2026-12-21T09:31:11.755Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Technics EAH-AZ100",
-      "category": "TWS",
-      "quality": "A",
-      "fit": 3,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11279705151-technics-eah-az100-premium-vezetek-nelkuli-fulhallgato?referrer=catalog",
-      "query": "Technics EAH-AZ100",
-      "discoveredAt": "2026-12-21T09:31:11.755Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-12-21T09:31:11.755Z",
-      "lastSeenAt": "2026-12-21T09:31:11.755Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
-      "model": "Technics EAH-AZ100",
-      "category": "TWS",
-      "quality": "A",
-      "fit": 3,
-      "sourceId": "vinted-pl",
-      "source": "Vinted",
-      "region": "Polska",
-      "url": "https://www.vinted.pl/items/11161471261-eah-az100?referrer=catalog",
-      "query": "Technics EAH-AZ100",
-      "discoveredAt": "2026-12-19T08:26:58.560Z",
-      "status": "UNVERIFIED LEAD",
-      "evidence": "ITEM_URL_OR_ANCHOR",
-      "verificationState": "SELLER_PAGE_NOT_SUPPORTED",
-      "lastVerificationFailure": "SELLER_PAGE_NOT_SUPPORTED",
-      "verifiedAt": null,
-      "http": null,
-      "availability": null,
-      "redTeam": [
-        "SELLER_NOT_VERIFIED",
-        "AVAILABILITY_UNKNOWN",
-        "SHIPPING_UNKNOWN"
-      ],
-      "firstSeenAt": "2026-12-10T17:11:22.463Z",
-      "lastSeenAt": "2026-12-19T08:26:58.560Z",
-      "researchFreshness": "RECHECK_REQUIRED",
-      "retained": true
-    },
-    {
       "url": "https://www.hifishark.com/goto/21_c116067/22b337f6-0436-11f2-be4f-306136613364",
       "model": "64 Audio U12t",
       "site": "Head-fi",
@@ -17386,8 +17319,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_471671836/24737e98-0436-11f2-bef7-306136613364",
@@ -17427,8 +17360,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1cmn0d/253a5928-0436-11f2-8e6b-363466616530",
@@ -17468,8 +17401,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1cnvRh/2299a6a6-0436-11f2-bae2-326139316633",
@@ -17509,8 +17442,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_4010a30d-ae4c-4cdc-a53a-277c1351a27c/25dff3ba-0436-11f2-82fc-306136613364",
@@ -17550,8 +17483,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dLDES/23ad77ca-0436-11f2-9d9c-363466616530",
@@ -17591,8 +17524,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/17_258767/21d77266-0436-11f2-a914-326139316633",
@@ -17632,8 +17565,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/346_audio-technica-ath-adx5000/bd60e9e6-f9f6-11f1-8d5d-646631636333",
@@ -17714,8 +17647,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_b62f445d-cbd3-412a-846f-9c2ff0d06cf2/2256d9d4-0436-11f2-ae69-326139316633",
@@ -17755,8 +17688,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1afSTh/2214341c-0436-11f2-8efe-326139316633",
@@ -17796,8 +17729,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/10_8550011795/25759074-0436-11f2-a735-363466616530",
@@ -17837,8 +17770,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/34_m1668486504/509c7fc4-036e-11f2-97b6-653831396164",
@@ -17919,8 +17852,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dHzGZ/25888972-0436-11f2-b5dc-326139316633",
@@ -17960,8 +17893,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/241_54046041/25fb4732-0436-11f2-a99f-363466616530",
@@ -18001,8 +17934,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dEDXF/23cd6774-0436-11f2-8492-363466616530",
@@ -18042,8 +17975,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dBBnI/230ec58a-0436-11f2-b238-306136613364",
@@ -18083,8 +18016,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_4b002075-a475-44aa-a9cf-2f7bfc99223d/23a97dfa-0436-11f2-a1d8-363466616530",
@@ -18124,8 +18057,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1bNO32/24ae13f0-0436-11f2-b3e6-306136613364",
@@ -18165,8 +18098,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/222_1767357811/239f5262-0436-11f2-abf1-306136613364",
@@ -18206,8 +18139,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/ebay_407432810535/452e3d36-fc51-11f1-ab89-633430346161",
@@ -18288,8 +18221,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c119575/8cb45340-fd21-11f1-b9a3-313265643832",
@@ -18370,8 +18303,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/10_9515822643/24eadd26-0436-11f2-a123-306136613364",
@@ -18411,8 +18344,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_f5e77fe0-7362-4ff4-81e2-09333e29af49/2266ce3e-0436-11f2-ad91-363466616530",
@@ -18452,8 +18385,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1br9yM/25b32ff6-0436-11f2-a193-363466616530",
@@ -18493,8 +18426,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_482080183/24a6d8f6-0436-11f2-9265-326139316633",
@@ -18534,8 +18467,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_474003479/25c83054-0436-11f2-9b35-363466616530",
@@ -18575,8 +18508,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID19mRRc/23492414-0436-11f2-aca2-326139316633",
@@ -18616,8 +18549,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_4ab4c377-dabe-491c-bb88-e2d9d7f38643/23e6fa7c-0436-11f2-84b4-326139316633",
@@ -18657,8 +18590,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dLi7z/23e1e1cc-0436-11f2-96a4-306136613364",
@@ -18698,8 +18631,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_479586716/25389e6c-0436-11f2-91c7-363466616530",
@@ -18739,8 +18672,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/ebay_376754513904/248a2bd4-0436-11f2-9d52-326139316633",
@@ -18780,8 +18713,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/152_c7b497b5-724c-4576-bb52-d12fbab30938/2263e07a-0436-11f2-82e6-306136613364",
@@ -18821,8 +18754,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/264_11LHhD/238c1a9e-0436-11f2-b2cb-363466616530",
@@ -18862,8 +18795,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c115762/23667168-0436-11f2-8b1d-363466616530",
@@ -18903,8 +18836,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_2770506589-172-4383/21d8f6ea-0436-11f2-9039-363466616530",
@@ -18944,8 +18877,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID13hnmg/22a27cd6-0436-11f2-8f5d-363466616530",
@@ -18985,8 +18918,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID13hnmg/25a8958c-0436-11f2-8246-363466616530",
@@ -19026,8 +18959,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dRxUT/243a79d6-0436-11f2-98c6-326139316633",
@@ -19067,8 +19000,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID19XxJL/245d2f12-0436-11f2-c092-363466616530",
@@ -19108,8 +19041,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/37_m2474300557/24624b32-0436-11f2-b407-326139316633",
@@ -19149,8 +19082,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/239_3582304648-172-1902/22118262-0436-11f2-91e4-326139316633",
@@ -19190,8 +19123,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_482835940/22119b9e-0436-11f2-853d-326139316633",
@@ -19231,8 +19164,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dF0kR/21cf69ea-0436-11f2-b4c2-306136613364",
@@ -19272,8 +19205,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/102_CID99-ID1dRnyQ/22f5beaa-0436-11f2-87e3-326139316633",
@@ -19313,8 +19246,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/12_478962441/242392a2-0436-11f2-885a-363466616530",
@@ -19354,8 +19287,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/273_Iddwl/242aa8ee-0436-11f2-b30d-363466616530",
@@ -19395,8 +19328,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/21_c120558/254b0cdc-0436-11f2-9d6b-306136613364",
@@ -19436,8 +19369,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/34_m2479205891/22b337f6-0436-11f2-be4f-306136613364",
@@ -19477,8 +19410,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     },
     {
       "url": "https://www.hifishark.com/goto/45_29263956/24737e98-0436-11f2-bef7-306136613364",
@@ -19518,8 +19451,8 @@
       ],
       "firstSeenAt": "2026-12-30T09:46:15.754Z",
       "lastSeenAt": "2026-12-30T09:46:15.754Z",
-      "researchFreshness": "SCAN_OBSERVED",
-      "retained": false
+      "researchFreshness": "RECHECK_REQUIRED",
+      "retained": true
     }
   ]
 }
