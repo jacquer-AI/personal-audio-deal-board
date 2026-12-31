@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-31T06:08:19.415Z",
+  "refreshedAt": "2026-12-31T09:47:25.240Z",
   "stats": [
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9450.3,
+      "max": 9450.3
+    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 3,
@@ -12,9 +20,9 @@
     },
     {
       "key": "JBL Charge 6|NEW",
-      "n": 16,
+      "n": 15,
       "confidence": "ROBUST",
-      "median": 493.525,
+      "median": 499,
       "min": 280,
       "max": 887.36
     },
@@ -175,7 +183,7 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1242.3,
+      "min": 1153.57,
       "max": 1552.88
     },
     {
@@ -425,6 +433,14 @@
       "median": null,
       "min": 832.99,
       "max": 832.99
+    },
+    {
+      "key": "Etymotic ER2SE|B-STOCK",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 394.88,
+      "max": 394.88
     }
   ]
 }
