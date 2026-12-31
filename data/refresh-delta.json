@@ -1,180 +1,85 @@
 {
-  "new": 1,
+  "new": 0,
   "priceChanged": 2,
   "sold": 0,
-  "stale": 1,
+  "stale": 5,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9206,
-      "to": 9450.3,
+      "from": 9450.3,
+      "to": 9206,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1242.86,
-      "to": 1153.57,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480618607-beyerdynamic-dt1990-pro-mk1"
+      "type": "STALE",
+      "model": "64 Audio U12t",
+      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
     },
     {
-      "type": "NEW",
-      "model": "Etymotic ER2SE",
-      "price": 394.88,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482469082-etymotic-er2se-oortjes-zwart"
+      "type": "STALE",
+      "model": "Beyerdynamic DT 900 PRO X",
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-CID99-ID1dHzGZ.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "HIFIMAN Edition XS",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482072413-hifiman-edition-xs-over-ear-open-hoofdtelefoon"
     },
     {
       "type": "STALE",
       "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/sprzedam-jbl-charge-6-nowy-caly-komplet-CID99-ID1d2VK2.html?search_reason=search%7Corganic"
+      "url": "https://www.marktplaats.nl/v/computers-en-software/pc-speakers/m2450565666-jbl-charge-6"
+    },
+    {
+      "type": "PRICE",
+      "model": "Sennheiser HD 800 S",
+      "from": 4699,
+      "to": 4299,
+      "url": "https://www.olx.pl/d/oferta/sluchawki-sennheiser-hd-800-s-dekoni-velour-sheepskin-hybrid-CID99-ID1dQqgJ.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Technics EAH-AZ100",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100-CID99-ID1dRnyQ.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-31T09:47:25.240Z",
-  "mode": "full",
-  "runId": "52942262929",
-  "candidates": 500,
-  "verifiedAdditions": 1,
-  "observationChanges": 25,
-  "freshnessRenewal": false,
+  "refreshedAt": "2026-12-31T14:27:19.985Z",
+  "mode": "quick",
+  "runId": "52981520836",
+  "candidates": 499,
+  "verifiedAdditions": 0,
+  "observationChanges": 122,
+  "freshnessRenewal": true,
   "receipt": {
-    "directUrlsAttempted": 496,
-    "directVerified": 175,
-    "accessRestricted": 17,
+    "directUrlsAttempted": 497,
+    "directVerified": 173,
+    "accessRestricted": 23,
     "ambiguous": 16,
-    "dead": 284,
-    "soldOrOut": 4,
+    "dead": 280,
+    "soldOrOut": 3,
     "notDirect": 2,
-    "remoteErrors": 0,
+    "remoteErrors": 2,
     "sourcesRestricted": {
       "ebay-de": 2,
-      "allegro-pl": 3,
+      "allegro-pl": 2,
       "ebay-pl": 1,
-      "marktplaats-nl": 11
+      "marktplaats-nl": 18
     },
     "researchSelection": {
-      "eligible": 11,
-      "selected": 11,
-      "skippedOnBoard": 82,
+      "eligible": 23,
+      "selected": 23,
+      "skippedOnBoard": 83,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 11,
-    "researchReverified": 11,
+    "researchRechecked": 23,
+    "researchDowngraded": 14,
+    "researchReverified": 9,
     "researchPromotionBlocked": {
-      "RED_TEAM_BLOCKED": 11
+      "NOT_VERIFIED_IN_THIS_RUN": 14,
+      "RED_TEAM_BLOCKED": 9
     },
-    "researchPromoted": 0,
-    "recentResearchUrlsSkipped": 240,
-    "discovery": {
-      "plannedJobs": 300,
-      "coreSources": [
-        "subito-it",
-        "marktplaats-nl",
-        "hifishark",
-        "vinted-pl",
-        "mediaexpert-outlet"
-      ],
-      "plannedSources": 5,
-      "reachableSources": 4,
-      "sources": {
-        "allegro-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "olx-pl": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "vinted-pl": {
-          "requested": 60,
-          "reachable": 30,
-          "candidateUrls": 8,
-          "restricted": 30,
-          "errors": 0,
-          "checkedUrls": 8,
-          "unverifiedUrls": 8
-        },
-        "mediaexpert-outlet": {
-          "requested": 60,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 60,
-          "errors": 0
-        },
-        "kleinanzeigen-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "marktplaats-nl": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 23,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 22,
-          "unverifiedUrls": 8,
-          "verifiedUrls": 13,
-          "sellerPriceOnly": 1
-        },
-        "subito-it": {
-          "requested": 60,
-          "reachable": 60,
-          "candidateUrls": 2,
-          "restricted": 0,
-          "errors": 0,
-          "checkedUrls": 2,
-          "unverifiedUrls": 2
-        },
-        "wallapop-es": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "amazon-de-resale": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "ebay-de": {
-          "requested": 0,
-          "reachable": 0,
-          "candidateUrls": 0,
-          "restricted": 0,
-          "errors": 0
-        },
-        "hifishark": {
-          "requested": 60,
-          "reachable": 50,
-          "candidateUrls": 215,
-          "restricted": 10,
-          "errors": 0,
-          "checkedUrls": 6,
-          "unverifiedUrls": 6
-        }
-      },
-      "indexedPricesRetainedWithoutGoto": 209,
-      "selectedUrls": 38,
-      "selectedBySource": {
-        "vinted-pl": 8,
-        "marktplaats-nl": 22,
-        "subito-it": 2,
-        "hifishark": 6
-      },
-      "modelsSelected": 23
-    }
+    "researchPromoted": 0
   }
 }
