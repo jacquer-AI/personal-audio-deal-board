@@ -1,59 +1,16 @@
 {
   "new": 0,
-  "priceChanged": 1,
-  "sold": 2,
-  "stale": 5,
-  "changes": [
-    {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9450.3,
-      "to": 9206,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "SOLD",
-      "model": "Beyerdynamic DT 880",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2471001624-beyerdynamic-dt-880-pro-studio-hoofdtelefoon-etui"
-    },
-    {
-      "type": "SOLD",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482072413-hifiman-edition-xs-over-ear-open-hoofdtelefoon"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.olx.pl/d/oferta/sluchawkihifiman-edition-xs-edition-xs-referencyjne-audiofilskie-sluchawki-planarne-ortodynamiczne-stealth-magnets-nsd-CID99-ID1anVnl.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-bergamo-670676626.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.olx.pl/d/oferta/glosnik-jbl-charge-6-gwarancja-3-lata-CID99-ID1dcb9K.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.subito.it/audio-video/jbl-charge-6-palermo-672840164.htm"
-    }
-  ],
+  "priceChanged": 0,
+  "sold": 0,
+  "stale": 0,
+  "changes": [],
   "schema": 1,
-  "refreshedAt": "2026-12-30T23:33:35.051Z",
+  "refreshedAt": "2026-12-31T06:08:19.415Z",
   "mode": "quick",
-  "runId": "52862714566",
+  "runId": "52913404587",
   "candidates": 499,
   "verifiedAdditions": 0,
-  "observationChanges": 8,
+  "observationChanges": 0,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 496,
