@@ -1,83 +1,79 @@
 {
   "new": 0,
-  "priceChanged": 2,
+  "priceChanged": 1,
   "sold": 0,
-  "stale": 5,
+  "stale": 6,
   "changes": [
     {
       "type": "PRICE",
       "model": "64 Audio U12t",
-      "from": 9450.3,
-      "to": 9206,
+      "from": 9206,
+      "to": 9458.18,
       "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "STALE",
-      "model": "Beyerdynamic DT 900 PRO X",
-      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-900-pro-x-CID99-ID1dHzGZ.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2482072413-hifiman-edition-xs-over-ear-open-hoofdtelefoon"
-    },
-    {
-      "type": "STALE",
-      "model": "JBL Charge 6",
-      "url": "https://www.marktplaats.nl/v/computers-en-software/pc-speakers/m2450565666-jbl-charge-6"
-    },
-    {
-      "type": "PRICE",
-      "model": "Sennheiser HD 800 S",
-      "from": 4699,
-      "to": 4299,
-      "url": "https://www.olx.pl/d/oferta/sluchawki-sennheiser-hd-800-s-dekoni-velour-sheepskin-hybrid-CID99-ID1dQqgJ.html?search_reason=search%7Corganic"
     },
     {
       "type": "STALE",
       "model": "Technics EAH-AZ100",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-technics-eah-az100-CID99-ID1dRnyQ.html?search_reason=search%7Corganic"
+      "url": "https://pl.technics.com/technics-eah-az100-douszne-sluchawki-tws-z-anc-przetwornik-magnetic-fluid-driver-ladowanie-indukcyjne-voice-focus-ai-multipoint-3-szt-granatowe/"
+    },
+    {
+      "type": "STALE",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Corganic"
+    },
+    {
+      "type": "STALE",
+      "model": "Beyerdynamic DT 1990 PRO",
+      "url": "https://www.olx.pl/d/oferta/beyerdynamic-dt-1990-pro-pelny-komplet-etui-CID99-ID1dMtIH.html?search_reason=search%7Cpromoted"
+    },
+    {
+      "type": "STALE",
+      "model": "Bose SoundLink Max",
+      "url": "https://www.subito.it/audio-video/bose-soundlink-max-cassa-audio-bluetooth-portatile-treviso-667276742.htm"
+    },
+    {
+      "type": "STALE",
+      "model": "HIFIMAN Edition XS",
+      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2476438665-hifiman-edition-xs-planar-magnetic-hoofdtelefoon"
+    },
+    {
+      "type": "STALE",
+      "model": "JBL Charge 6",
+      "url": "https://www.olx.pl/d/oferta/jbl-charge-6-nowy-CID99-ID1dQfQ0.html?search_reason=search%7Corganic"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2026-12-31T14:27:19.985Z",
+  "refreshedAt": "2026-12-31T23:29:53.165Z",
   "mode": "quick",
-  "runId": "52981520836",
+  "runId": "53055576134",
   "candidates": 499,
   "verifiedAdditions": 0,
-  "observationChanges": 122,
+  "observationChanges": 14,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 497,
-    "directVerified": 173,
-    "accessRestricted": 23,
-    "ambiguous": 16,
-    "dead": 280,
-    "soldOrOut": 3,
+    "directVerified": 170,
+    "accessRestricted": 16,
+    "ambiguous": 17,
+    "dead": 291,
+    "soldOrOut": 2,
     "notDirect": 2,
-    "remoteErrors": 2,
+    "remoteErrors": 1,
     "sourcesRestricted": {
       "ebay-de": 2,
       "allegro-pl": 2,
       "ebay-pl": 1,
-      "marktplaats-nl": 18
+      "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 23,
-      "selected": 23,
+      "eligible": 9,
+      "selected": 9,
       "skippedOnBoard": 83,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 23,
-    "researchDowngraded": 14,
+    "researchRechecked": 9,
     "researchReverified": 9,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 14,
       "RED_TEAM_BLOCKED": 9
     },
     "researchPromoted": 0

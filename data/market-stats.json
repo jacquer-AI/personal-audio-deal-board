@@ -1,7 +1,15 @@
 {
   "schema": 1,
-  "refreshedAt": "2026-12-31T14:27:19.985Z",
+  "refreshedAt": "2026-12-31T23:29:53.165Z",
   "stats": [
+    {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9458.18,
+      "max": 9458.18
+    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 3,
@@ -9,6 +17,14 @@
       "median": 972.47,
       "min": 500,
       "max": 2215.81
+    },
+    {
+      "key": "JBL Charge 6|NEW",
+      "n": 14,
+      "confidence": "ROBUST",
+      "median": 515.9300000000001,
+      "min": 280,
+      "max": 888.1
     },
     {
       "key": "Beyerdynamic DT 880|USED",
@@ -25,14 +41,6 @@
       "median": 906.2149999999999,
       "min": 666.08,
       "max": 1243.34
-    },
-    {
-      "key": "JBL Charge 6|NEW",
-      "n": 14,
-      "confidence": "ROBUST",
-      "median": 515.9300000000001,
-      "min": 280,
-      "max": 888.1
     },
     {
       "key": "JBL Charge 6|USED",
@@ -108,17 +116,17 @@
     },
     {
       "key": "Beyerdynamic DT 1990 PRO|USED",
-      "n": 13,
+      "n": 11,
       "confidence": "ROBUST",
-      "median": 1400,
+      "median": 1500,
       "min": 976.91,
       "max": 1950
     },
     {
       "key": "HIFIMAN Edition XS|USED",
-      "n": 7,
+      "n": 6,
       "confidence": "ROBUST",
-      "median": 794.85,
+      "median": 841.475,
       "min": 333.04,
       "max": 1740
     },
@@ -164,9 +172,9 @@
     },
     {
       "key": "Bose SoundLink Max|USED",
-      "n": 4,
+      "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 921.405,
+      "median": 976.91,
       "min": 800,
       "max": 1554.18
     },
