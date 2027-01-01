@@ -1,15 +1,7 @@
 {
   "schema": 1,
-  "refreshedAt": "2027-01-01T10:06:40.700Z",
+  "refreshedAt": "2027-01-01T19:46:53.488Z",
   "stats": [
-    {
-      "key": "64 Audio U12t|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 9458.18,
-      "max": 9458.18
-    },
     {
       "key": "Technics EAH-AZ100|NEW",
       "n": 3,
@@ -68,9 +60,9 @@
     },
     {
       "key": "AKG K702|USED",
-      "n": 9,
+      "n": 8,
       "confidence": "ROBUST",
-      "median": 488.46,
+      "median": 490.67999999999995,
       "min": 266.43,
       "max": 532.86
     },
@@ -183,7 +175,7 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1154.53,
+      "min": 1065.72,
       "max": 1554.18
     },
     {
@@ -209,14 +201,6 @@
       "median": 4200,
       "min": 250,
       "max": 5000
-    },
-    {
-      "key": "Sony MDR-CD900ST|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1100,
-      "max": 1100
     },
     {
       "key": "AKG K501|USED",
@@ -260,11 +244,11 @@
     },
     {
       "key": "HIFIMAN Edition XS|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 819,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
       "min": 759,
-      "max": 888.1
+      "max": 819
     },
     {
       "key": "Technics EAH-AZ100|USED",
@@ -377,14 +361,6 @@
       "median": null,
       "min": 7326.83,
       "max": 7326.83
-    },
-    {
-      "key": "HIFIMAN Arya Stealth|NEW",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1860.57,
-      "max": 1860.57
     },
     {
       "key": "Dan Clark Audio AEON 2 Noire|USED",
