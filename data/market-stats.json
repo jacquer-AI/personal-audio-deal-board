@@ -1,13 +1,21 @@
 {
   "schema": 1,
-  "refreshedAt": "2027-01-02T09:31:20.021Z",
+  "refreshedAt": "2027-01-02T13:33:01.840Z",
   "stats": [
     {
+      "key": "64 Audio U12t|NEW",
+      "n": 1,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 9458.18,
+      "max": 9458.18
+    },
+    {
       "key": "Technics EAH-AZ100|NEW",
-      "n": 3,
-      "confidence": "PROVISIONAL",
-      "median": 972.47,
-      "min": 500,
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 972.47,
       "max": 2215.81
     },
     {
@@ -23,7 +31,7 @@
       "n": 17,
       "confidence": "ROBUST",
       "median": 470,
-      "min": 250,
+      "min": 200,
       "max": 900
     },
     {
@@ -36,7 +44,7 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 19,
+      "n": 17,
       "confidence": "ROBUST",
       "median": 444.05,
       "min": 266.43,
@@ -248,7 +256,7 @@
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
       "min": 759,
-      "max": 819
+      "max": 799
     },
     {
       "key": "Technics EAH-AZ100|USED",
