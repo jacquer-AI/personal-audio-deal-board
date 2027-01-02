@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2027-01-01T19:46:53.488Z",
+  "refreshedAt": "2027-01-02T05:58:51.050Z",
   "stats": [
     {
       "key": "Technics EAH-AZ100|NEW",
@@ -28,9 +28,9 @@
     },
     {
       "key": "Bowers & Wilkins Pi8|USED",
-      "n": 4,
+      "n": 3,
       "confidence": "PROVISIONAL",
-      "median": 906.2149999999999,
+      "median": 1012.43,
       "min": 666.08,
       "max": 1243.34
     },
@@ -267,6 +267,14 @@
       "max": 883.66
     },
     {
+      "key": "HIFIMAN Ananda Nano|USED",
+      "n": 2,
+      "confidence": "INSUFFICIENT MARKET SAMPLE",
+      "median": null,
+      "min": 1199,
+      "max": 1300
+    },
+    {
       "key": "Marshall Middleton II|USED",
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
@@ -313,14 +321,6 @@
       "median": null,
       "min": 630,
       "max": 650
-    },
-    {
-      "key": "HIFIMAN Ananda Nano|USED",
-      "n": 1,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
-      "min": 1199,
-      "max": 1199
     },
     {
       "key": "Bowers & Wilkins Pi8|B-STOCK",

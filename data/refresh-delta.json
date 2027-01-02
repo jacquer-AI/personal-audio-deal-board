@@ -1,63 +1,29 @@
 {
   "new": 0,
-  "priceChanged": 2,
+  "priceChanged": 0,
   "sold": 0,
-  "stale": 5,
+  "stale": 1,
   "changes": [
     {
-      "type": "PRICE",
-      "model": "64 Audio U12t",
-      "from": 9458.18,
-      "to": 9206,
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
       "type": "STALE",
-      "model": "64 Audio U12t",
-      "url": "https://www.muzix.eu/de/64-Audio/Headphones/In-ear/64AUDIO-U12T-V2/64-AUDIO-U12T-High-End-12-driver-reference-In-Ear-Monitor"
-    },
-    {
-      "type": "STALE",
-      "model": "AKG K702",
-      "url": "https://www.olx.pl/d/oferta/sluchawki-akg-k702-CID99-ID1dPxXQ.html?search_reason=search%7Corganic"
-    },
-    {
-      "type": "PRICE",
-      "model": "Beyerdynamic DT 1990 PRO",
-      "from": 1153.57,
-      "to": 1065.72,
-      "url": "https://www.marktplaats.nl/v/audio-tv-en-foto/koptelefoons/m2480618607-beyerdynamic-dt1990-pro-mk1"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Arya Stealth",
-      "url": "https://www.subito.it/audio-video/hifiman-arya-stealth-magnets-cuffie-hi-fi-nuove-milano-672826572.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "HIFIMAN Edition XS",
-      "url": "https://www.subito.it/audio-video/hifiman-edition-xs-milano-672164609.htm"
-    },
-    {
-      "type": "STALE",
-      "model": "Sony MDR-CD900ST",
-      "url": "https://www.olx.pl/d/oferta/nowe-sluchawki-studyjne-sony-cd-900-stz-japonii-lata-90-CID99-ID1d4E6q.html?search_reason=search%7Corganic"
+      "model": "Bowers & Wilkins Pi8",
+      "url": "https://www.olx.pl/d/oferta/sluchawki-bluetooth-bowers-wilkins-pi8-CID99-ID1d3SID.html?search_reason=search%7Cpromoted"
     }
   ],
   "schema": 1,
-  "refreshedAt": "2027-01-01T19:46:53.488Z",
+  "refreshedAt": "2027-01-02T05:58:51.050Z",
   "mode": "quick",
-  "runId": "53190038942",
-  "candidates": 498,
+  "runId": "53257105323",
+  "candidates": 497,
   "verifiedAdditions": 0,
-  "observationChanges": 21,
+  "observationChanges": 3,
   "freshnessRenewal": true,
   "receipt": {
     "directUrlsAttempted": 499,
     "directVerified": 167,
     "accessRestricted": 17,
-    "ambiguous": 16,
-    "dead": 295,
+    "ambiguous": 15,
+    "dead": 296,
     "soldOrOut": 3,
     "notDirect": 2,
     "remoteErrors": 1,
@@ -68,16 +34,14 @@
       "marktplaats-nl": 11
     },
     "researchSelection": {
-      "eligible": 22,
-      "selected": 22,
+      "eligible": 9,
+      "selected": 9,
       "skippedOnBoard": 83,
       "skippedDuplicates": 0
     },
-    "researchRechecked": 22,
-    "researchDowngraded": 13,
+    "researchRechecked": 9,
     "researchReverified": 9,
     "researchPromotionBlocked": {
-      "NOT_VERIFIED_IN_THIS_RUN": 13,
       "RED_TEAM_BLOCKED": 9
     },
     "researchPromoted": 0
