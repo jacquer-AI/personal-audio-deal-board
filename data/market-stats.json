@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "refreshedAt": "2027-01-02T05:58:51.050Z",
+  "refreshedAt": "2027-01-02T09:31:20.021Z",
   "stats": [
     {
       "key": "Technics EAH-AZ100|NEW",
@@ -36,9 +36,9 @@
     },
     {
       "key": "JBL Charge 6|USED",
-      "n": 20,
+      "n": 19,
       "confidence": "ROBUST",
-      "median": 446.525,
+      "median": 444.05,
       "min": 266.43,
       "max": 621.67
     },
@@ -316,11 +316,11 @@
     },
     {
       "key": "Austrian Audio Hi-X65|USED",
-      "n": 2,
-      "confidence": "INSUFFICIENT MARKET SAMPLE",
-      "median": null,
+      "n": 3,
+      "confidence": "PROVISIONAL",
+      "median": 650,
       "min": 630,
-      "max": 650
+      "max": 932.51
     },
     {
       "key": "Bowers & Wilkins Pi8|B-STOCK",
@@ -335,8 +335,8 @@
       "n": 2,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 1249.99,
-      "max": 1249.99
+      "min": 1107.99,
+      "max": 1107.99
     },
     {
       "key": "Sony MDR-SA5000|USED",
@@ -407,8 +407,8 @@
       "n": 1,
       "confidence": "INSUFFICIENT MARKET SAMPLE",
       "median": null,
-      "min": 832.99,
-      "max": 832.99
+      "min": 813.99,
+      "max": 813.99
     },
     {
       "key": "Etymotic ER2SE|B-STOCK",
